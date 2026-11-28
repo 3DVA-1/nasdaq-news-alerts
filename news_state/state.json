@@ -27,46 +27,6 @@
     }
   },
   "seen": {
-    "a9549311748a24a708422df6": {
-      "normalized": "russia bound ship attacked in gulf of finland",
-      "observed": 1795290197.8134093
-    },
-    "1a29eed862a720390cf79193": {
-      "normalized": "trump says there could be a positive spin from the latest fbi database hack",
-      "observed": 1795290197.8134093
-    },
-    "cec58308aee3d9ea4ac56769": {
-      "normalized": "vance stops short of endorsing trump s claim that iran was close to nuclear weapon",
-      "observed": 1795290197.8134093
-    },
-    "79cd512bb2c482337ad1ca16": {
-      "normalized": "alleged mexican drug cartel boss el chapo isidro arrested in special forces raid",
-      "observed": 1795290197.8134093
-    },
-    "845e0e2664f10f6827c5ab22": {
-      "normalized": "trump orders contractors to check with white house over any congressional inquiries",
-      "observed": 1795290197.8134093
-    },
-    "42aba892441cca8b79d261c9": {
-      "normalized": "suffolk village votes to leave the uk over plans to house asylum seekers nearby",
-      "observed": 1795290197.8134093
-    },
-    "b98cf42bb3b7c3186182dfae": {
-      "normalized": "louisiana man charged with killing woman on hiking trail and murdering co worker with crossbow",
-      "observed": 1795290197.8134093
-    },
-    "ec9d5eefa2e7d1a1980a1f74": {
-      "normalized": "australian neo nazis among far right groups raising hundreds of thousands via global crowdfunding platform",
-      "observed": 1795290197.8134093
-    },
-    "b34ea3f8e176eda94b698ad6": {
-      "normalized": "cigarettes on silver platters at bondi clean beauty business lip gloss launch referred for investigation",
-      "observed": 1795290197.8134093
-    },
-    "a8864e53bc32e61a2cb9e134": {
-      "normalized": "six seven maybe more preventable deaths queensland s lnp faces reckoning over broken health system",
-      "observed": 1795290197.8134093
-    },
     "cb359ef79f859005c9836ad8": {
       "normalized": "lock of former us president george washington s hair sells for 4 000",
       "observed": 1795306581.6178184
@@ -1398,6 +1358,34 @@
     "e1cf2c7d4fbbdd952daf3f21": {
       "normalized": "trump crackdown shatters us hopes for guatemalans displaced by climate crisis",
       "observed": 1795882947.9191706
+    },
+    "15ce134c6132ab29efbd3a7c": {
+      "normalized": "department for work and pensions confirms cyber attack on its systems",
+      "observed": 1795905288.6825554
+    },
+    "1ccf54e00de5764eb10d5b32": {
+      "normalized": "eisenkot invites netanyahu to talks after caretaker pm proposes unity government",
+      "observed": 1795905288.6825554
+    },
+    "d4302f871c510b6bd156a3b2": {
+      "normalized": "school explosion in eastern afghanistan kills 10 and wounds 110",
+      "observed": 1795905288.6825554
+    },
+    "fdd8d25fd7ffcdeed319804a": {
+      "normalized": "myanmar military airstrikes on wedding and market kill at least 30",
+      "observed": 1795905288.6825554
+    },
+    "6fe9907f84cc9683170e39a8": {
+      "normalized": "cair minnesota mourns death of somali american uber driver after brutal attack",
+      "observed": 1795905288.6825554
+    },
+    "60660a10bf9ad47b6e7b7537": {
+      "normalized": "rivers overflow in peru and ecuador as powerful el niño drenches region",
+      "observed": 1795905288.6825554
+    },
+    "49978f76feae77fcd64b6302": {
+      "normalized": "victorian election 2026 live results labor counts cost as jess wilson celebrates historic liberal victory",
+      "observed": 1795905288.6825554
     }
   },
   "pending": []
