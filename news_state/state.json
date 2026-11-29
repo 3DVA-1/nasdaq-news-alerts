@@ -27,26 +27,6 @@
     }
   },
   "seen": {
-    "cb359ef79f859005c9836ad8": {
-      "normalized": "lock of former us president george washington s hair sells for 4 000",
-      "observed": 1795306581.6178184
-    },
-    "22fb2e1c9c9b5eb829261028": {
-      "normalized": "mexican drug lord on fbi s 10 most wanted list arrested in shoot out",
-      "observed": 1795306581.6178184
-    },
-    "733fbec0db72e151acda2e0a": {
-      "normalized": "how a teen gamer and his mother helped rescue a missing girl",
-      "observed": 1795306581.6178184
-    },
-    "4656dc5e01c075f4f2116b56": {
-      "normalized": "nigerian youth have shown their power in the past why aren t they shaping this election",
-      "observed": 1795306581.6178184
-    },
-    "ff3cdc2b90eaca0aafee3588": {
-      "normalized": "man found dead on flinders island linked to shooting of police officer tasmanian authorities say",
-      "observed": 1795306581.6178184
-    },
     "15adda032ce10c6b63601ffd": {
       "normalized": "dozens missing after fire at indonesian factory",
       "observed": 1795332133.9327059
@@ -1386,6 +1366,14 @@
     "49978f76feae77fcd64b6302": {
       "normalized": "victorian election 2026 live results labor counts cost as jess wilson celebrates historic liberal victory",
       "observed": 1795905288.6825554
+    },
+    "77ff4a0650397d9dda11dbb2": {
+      "normalized": "greens could become victoria s official opposition leader says as party doubles its numbers",
+      "observed": 1795922031.8540907
+    },
+    "eb6d44ba32802952baa44112": {
+      "normalized": "victorian election 2026 live results greens leader says election result is a fundamental reshaping of politics socialists hail funding win",
+      "observed": 1795922031.8540907
     }
   },
   "pending": []
