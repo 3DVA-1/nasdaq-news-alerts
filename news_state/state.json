@@ -27,42 +27,6 @@
     }
   },
   "seen": {
-    "15adda032ce10c6b63601ffd": {
-      "normalized": "dozens missing after fire at indonesian factory",
-      "observed": 1795332133.9327059
-    },
-    "d2484740109813d682204957": {
-      "normalized": "new draft deal aims to avert collapse of talks at climate summit",
-      "observed": 1795332133.9327059
-    },
-    "7328a233644fba590616aedf": {
-      "normalized": "quantum computing s first real world payoff may come in energy not drug discovery",
-      "observed": 1795332133.9327059
-    },
-    "971830e8521cd72562b887ef": {
-      "normalized": "south korea education minister resigns after ai cheating scandal engulfs university exams",
-      "observed": 1795332133.9327059
-    },
-    "7cf5da67d90a7ac9d325da0e": {
-      "normalized": "police say man whose body lay undiscovered in sydney bushland for 12 days was killed in suspected hit and run",
-      "observed": 1795332133.9327059
-    },
-    "ed5dcd312d62aeeb9d03e4a1": {
-      "normalized": "europe is entering a supercycle of national elections their outcomes could shake the eu s foundations",
-      "observed": 1795332133.9327059
-    },
-    "9e4cdb198537cae17dd93524": {
-      "normalized": "serious error of judgment outrage over military ai event at berlin arts complex",
-      "observed": 1795332133.9327059
-    },
-    "cf00125cd1de049f4dbd6577": {
-      "normalized": "labour mps sign up for leadership course to counter rightwing populism",
-      "observed": 1795332133.9327059
-    },
-    "8fd19ee0ce9b3129a7e1594c": {
-      "normalized": "fire at confectionary factory in indonesia leaves at least three dead and dozens missing",
-      "observed": 1795332133.9327059
-    },
     "e86e2ac87f3e324c03770158": {
       "normalized": "centrica boss says he is hugely concerned over impact of soaring energy bills",
       "observed": 1795361861.7199028
@@ -1374,6 +1338,46 @@
     "eb6d44ba32802952baa44112": {
       "normalized": "victorian election 2026 live results greens leader says election result is a fundamental reshaping of politics socialists hail funding win",
       "observed": 1795922031.8540907
+    },
+    "ef1fa21ab84872cb44aee0f1": {
+      "normalized": "table for one why my self care treat is a fancy meal on my own",
+      "observed": 1795955319.0459547
+    },
+    "62b7613c94cc2acbca5b72ed": {
+      "normalized": "who will reap the riches of the ai gilded age",
+      "observed": 1795955319.0459547
+    },
+    "d27dfc442cddba9631ab5987": {
+      "normalized": "kremlin using sport to legitimise aggression says estonia pm as he pushes for eu ban on russian athletes",
+      "observed": 1795955319.0459547
+    },
+    "ea112d6b9a76a74f63321542": {
+      "normalized": "spain voting in election that could put far right in power for first time since franco",
+      "observed": 1795955319.0459547
+    },
+    "1ee39e63747144b61dc50d11": {
+      "normalized": "channel 4 s decision to platform huw edwards disappointing lucy powell says",
+      "observed": 1795955319.0459547
+    },
+    "b644a9c3f3ca60ffe935640c": {
+      "normalized": "trump s nvidia intervention shows disdain for voters corruption concerns",
+      "observed": 1795955319.0459547
+    },
+    "8f3ae1a83da1df804cd94e10": {
+      "normalized": "senior minister warns of risk of more cyber attacks amid dwp hack fallout",
+      "observed": 1795955319.0459547
+    },
+    "8b542a05a78e3695a161d128": {
+      "normalized": "are britain s railways becoming less safe",
+      "observed": 1795955319.0459547
+    },
+    "1091f9aaccc40d5dcbfb4f87": {
+      "normalized": "top maga figures lead new rightwing group seeking recruits for cold civil war",
+      "observed": 1795955319.0459547
+    },
+    "7b17af34dc1e6dfc4cb4c745": {
+      "normalized": "labour consider charging licence fee to netflix viewers reports say as it happened",
+      "observed": 1795955319.0459547
     }
   },
   "pending": []
