@@ -27,66 +27,6 @@
     }
   },
   "seen": {
-    "e86e2ac87f3e324c03770158": {
-      "normalized": "centrica boss says he is hugely concerned over impact of soaring energy bills",
-      "observed": 1795361861.7199028
-    },
-    "9c4867259765997012bd61a6": {
-      "normalized": "centrica boss hugely concerned over impact of soaring energy bills",
-      "observed": 1795361861.7199028
-    },
-    "7010c4fc060c163199552362": {
-      "normalized": "three killed and dozens missing after fire at indonesian factory",
-      "observed": 1795361861.7199028
-    },
-    "78ac40b2ac365b7bc3f27a5c": {
-      "normalized": "uk politics burnham should move on from brexit says theresa may as critics hit out over closer eu ties as it happened",
-      "observed": 1795361861.7199028
-    },
-    "d9ef00680a3c8ad6e11d7b6d": {
-      "normalized": "cop31 climate talks break down as key deal rejected",
-      "observed": 1795361861.7199028
-    },
-    "058d0891248375707c4ebbc0": {
-      "normalized": "the life death and improbable rebirth of la s most beloved diner",
-      "observed": 1795361861.7199028
-    },
-    "d45ae250ebb32f7addd56655": {
-      "normalized": "man who killed three during psychotic episode had been released after catalogue of failures",
-      "observed": 1795361861.7199028
-    },
-    "3485e27fffbbac85f3231cf6": {
-      "normalized": "nfl s jaylen harrell reportedly assaulted driver before crash that left player seriously injured",
-      "observed": 1795361861.7199028
-    },
-    "9627359d26894a2e9eba2f68": {
-      "normalized": "briton swims length of strait of hormuz to highlight environmental cost of war",
-      "observed": 1795361861.7199028
-    },
-    "f52037b28dc312e1013206c0": {
-      "normalized": "miley cyrus weds drummer maxx morando in california reports",
-      "observed": 1795361861.7199028
-    },
-    "31bbcb6fcc9a4af158a1934a": {
-      "normalized": "australia urged to wean off imported fossil fuels amid global supply shocks",
-      "observed": 1795361861.7199028
-    },
-    "da73b446e33fc35193f9072d": {
-      "normalized": "potty mouthed mps ranked as australian parliament sets new swearing record",
-      "observed": 1795361861.7199028
-    },
-    "5f92444870ddb9498bb0cdbd": {
-      "normalized": "experts say trusted messengers critical as amish grapple with measles outbreak",
-      "observed": 1795361861.7199028
-    },
-    "634b4e8644c99507afc94423": {
-      "normalized": "rivals author jilly cooper accused of extensive and deliberate plagiarism",
-      "observed": 1795361861.7199028
-    },
-    "161fc571db6a1953d77e5a5c": {
-      "normalized": "netanyahu rival condemns settler arson attacks on palestinian villages in west bank",
-      "observed": 1795361861.7199028
-    },
     "9c224db926c42383e0de7b4d": {
       "normalized": "what s next after no deal at cop31 climate talks",
       "observed": 1795383688.9332356
@@ -1378,6 +1318,34 @@
     "7b17af34dc1e6dfc4cb4c745": {
       "normalized": "labour consider charging licence fee to netflix viewers reports say as it happened",
       "observed": 1795955319.0459547
+    },
+    "2cc5119835b906000034a497": {
+      "normalized": "musk s spacex denies post report iran used starlink against u s forces demands retraction",
+      "observed": 1795985421.3406594
+    },
+    "8e99cfb509ad076b47483ca5": {
+      "normalized": "switzerland votes to ease strict restrictions on arms exports",
+      "observed": 1795985421.3406594
+    },
+    "9b6dd21bfc7c9450f0fd46ee": {
+      "normalized": "chris van hollen says he has north of 15 votes days before senate leader election",
+      "observed": 1795985421.3406594
+    },
+    "90488484f7ffa624b6cebf59": {
+      "normalized": "fresh plagiarism claims made against jilly cooper over her bestseller riders",
+      "observed": 1795985421.3406594
+    },
+    "ae81d832ce70bd93e85ac77c": {
+      "normalized": "no 10 says it still intends to bring in law to strip peter mandelson of peerage",
+      "observed": 1795985421.3406594
+    },
+    "07deb75d8aecaa5af4d8ff2d": {
+      "normalized": "spanish general election 2026 live results",
+      "observed": 1795985421.3406594
+    },
+    "62d516b8de0492ca9b0dffad": {
+      "normalized": "voting closes in spain as poll puts rightwing parties on course for potential majority europe live",
+      "observed": 1795985421.3406594
     }
   },
   "pending": []
