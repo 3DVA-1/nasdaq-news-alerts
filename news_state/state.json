@@ -27,86 +27,6 @@
     }
   },
   "seen": {
-    "9face13844ff181689ab519b": {
-      "normalized": "nvidia value climbs by almost 1tn and tech stocks rally after jensen huang returns",
-      "observed": 1795474372.1776068
-    },
-    "61e9bbf2523c262e32c119e8": {
-      "normalized": "a comeback for the ages trump s influence on huang s return to nvidia",
-      "observed": 1795474372.1776068
-    },
-    "0f57935a2fd713b35354952c": {
-      "normalized": "what strike on russian ship in libya says about spread of ukraine war",
-      "observed": 1795474372.1776068
-    },
-    "4585b1a20ef7fb79147852d6": {
-      "normalized": "us to blacklist asian ai firm megaspeed after nvidia scandal",
-      "observed": 1795474372.1776068
-    },
-    "d00d7c180b207b03ccf915f5": {
-      "normalized": "congress shreds nvidia s outrageous decision to bring back huang failure of character",
-      "observed": 1795474372.1776068
-    },
-    "277b278e1c8f630aa10ef0a8": {
-      "normalized": "jensen huang cheered by nvidia employees after return pledges to be a better ceo",
-      "observed": 1795474372.1776068
-    },
-    "8b4085450c649dd1a450ef98": {
-      "normalized": "crowdstrike to buy zscaler in 44 billion deal as ai supercharges cyberattacks",
-      "observed": 1795474372.1776068
-    },
-    "346c0889777bfca5a1faa3cb": {
-      "normalized": "jensen huang reinstated as nvidia ceo stock skyrockets 31",
-      "observed": 1795474372.1776068
-    },
-    "2d28b0df7b312aa5c44cca84": {
-      "normalized": "tech stocks see monster rally after jensen huang returns as nvidia ceo",
-      "observed": 1795474372.1776068
-    },
-    "61dbae868717ab46ecd03b22": {
-      "normalized": "exclusive cnbc transcript see how trump made the deal to reinstate huang as nvidia ceo",
-      "observed": 1795474372.1776068
-    },
-    "77e1e614c25739be60da9cf9": {
-      "normalized": "what jensen huang s return means for nvidia s colette kress",
-      "observed": 1795474372.1776068
-    },
-    "9bea7bb8fe5ba7061a784766": {
-      "normalized": "nvidia s value jumped by 950bn as shares close at 165 05 after surprise return of ceo jensen huang as it happened",
-      "observed": 1795474372.1776068
-    },
-    "620050505843698b3ad8ad14": {
-      "normalized": "metropolitan police seize 893kg of cocaine hidden in boxes of oranges",
-      "observed": 1795474372.1776068
-    },
-    "e9e088f3029d0e05cbcbc099": {
-      "normalized": "iranian singer and four others receive lashes after performance without hijab",
-      "observed": 1795474372.1776068
-    },
-    "0532beb8332b79e761790ff9": {
-      "normalized": "republican senators criticize nvidia s decision to reinstate jensen huang",
-      "observed": 1795474372.1776068
-    },
-    "5b69f0b1b9128c6d5d7f1492": {
-      "normalized": "jimmy gomez to resign after house ethics panel finds evidence of sexual misconduct",
-      "observed": 1795474372.1776068
-    },
-    "a9db3b2b45cb844d98dbfe45": {
-      "normalized": "trump defers to appeals court over army plan to detonate bomb making material in iowa",
-      "observed": 1795474372.1776068
-    },
-    "d29b4933588ef468c6faf694": {
-      "normalized": "jensen huang reinstated as nvidia ceo after trump intervenes",
-      "observed": 1795474372.1776068
-    },
-    "a26d112f99fb8be02ff00a47": {
-      "normalized": "top democrats raise corruption concerns after trump involvement in jensen huang s nvidia reinstatement live",
-      "observed": 1795474372.1776068
-    },
-    "5313580f567106023d549d6a": {
-      "normalized": "australian politics live labor to save more than we spend in budget update chalmers says rental affordability plummets to 14 year low",
-      "observed": 1795474372.1776068
-    },
     "a45e4df47247c5eb14f397f4": {
       "normalized": "trump faces backlash after saying he convinced nvidia to reinstate ceo jensen huang",
       "observed": 1795503268.0574908
@@ -1314,6 +1234,58 @@
     "d679a41ba2e31b3abf07fdde": {
       "normalized": "pedro sánchez resigns as leader of spain s socialist party after election defeat europe live",
       "observed": 1796044931.3037393
+    },
+    "f48d021ffb2c00fe20d85877": {
+      "normalized": "us issues rare warning over risks of doing business in china",
+      "observed": 1796098116.0164278
+    },
+    "756c563fc1b6538b3bfa3ad0": {
+      "normalized": "north korea s kim jong un heads to china for state visit",
+      "observed": 1796098116.0164278
+    },
+    "43d88f0b19ff6b3ba6420c71": {
+      "normalized": "los angeles braces for life threatening storms and flash floods",
+      "observed": 1796098116.0164278
+    },
+    "a9ad40de5238b23d9cbb2bba": {
+      "normalized": "china tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "observed": 1796098116.0164278
+    },
+    "a0c86d725f34787e6f7671dc": {
+      "normalized": "nvidia names new compliance chief role reporting to jensen huang",
+      "observed": 1796098116.0164278
+    },
+    "b1a444ab95500aee8b70da92": {
+      "normalized": "china restricts exports of humanoid robots and underlying tech",
+      "observed": 1796098116.0164278
+    },
+    "1705940c8ff729c4d70ce068": {
+      "normalized": "race to save chainsawed king jarrah south of perth could involve transplanting sapwood from another tree",
+      "observed": 1796098116.0164278
+    },
+    "9847b54cbb01f1321b78a399": {
+      "normalized": "albanese distances himself from victorian labor and says election disaster a referendum on state government",
+      "observed": 1796098116.0164278
+    },
+    "371be88108a110aff6e97790": {
+      "normalized": "us driver pleads guilty to killing nhl star johnny gaudreau and brother",
+      "observed": 1796098116.0164278
+    },
+    "70c6168336d2aa196cfbe4b0": {
+      "normalized": "us military kills six people in latest strike on boat in caribbean",
+      "observed": 1796098116.0164278
+    },
+    "904e68c22890f51573173cb4": {
+      "normalized": "former rfk jr adviser sara brenner named acting fda commissioner",
+      "observed": 1796098116.0164278
+    },
+    "23dcab030a49ce1ebe9d85ab": {
+      "normalized": "van hollen says he wants to reform anti democratic filibuster as senate democrats prepare to elect majority leader as it happened",
+      "observed": 1796098116.0164278
+    },
+    "bf4f507e62ce3a079b0b5e4a": {
+      "normalized": "canada warns some public websites may go offline after detecting ai enabled cyber attack",
+      "observed": 1796098116.0164278
     }
   },
   "pending": []
