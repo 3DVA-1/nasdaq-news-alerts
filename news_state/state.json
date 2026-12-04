@@ -27,86 +27,6 @@
     }
   },
   "seen": {
-    "190ddb9bc32e68209c126240": {
-      "normalized": "rare turtles found inside baggage at amsterdam airport",
-      "observed": 1795793428.681765
-    },
-    "17732114d52f601689a5d3c9": {
-      "normalized": "canada s top court largely upholds quebec ban on religious symbols for public servants",
-      "observed": 1795793428.681765
-    },
-    "0705ffa169b5e41a79ad76f2": {
-      "normalized": "marching bands scramble to cover costs after thanksgiving parade rearranged",
-      "observed": 1795793428.681765
-    },
-    "ebc31cb4b822a62e09ac1e80": {
-      "normalized": "german software firm sap is reportedly cutting at least 10 000 jobs in ai push",
-      "observed": 1795793428.681765
-    },
-    "d1b582cc538ec945dec3b030": {
-      "normalized": "antisemitism adviser to launch inquiry into hostile work environment at bbc",
-      "observed": 1795793428.681765
-    },
-    "c6dfb4805d6011f88141d3ed": {
-      "normalized": "trump medicaid cuts will hit the most vulnerable americans officials say",
-      "observed": 1795793428.681765
-    },
-    "5b8a6725aa1b5405796ff3b5": {
-      "normalized": "bigfoot enthusiasts hope government s us sightings files are just the beginning of proving the creature real",
-      "observed": 1795793428.681765
-    },
-    "3d7d00e9375842e7abe20773": {
-      "normalized": "uk s taste for cow s milk sours as sales hit record low",
-      "observed": 1795793428.681765
-    },
-    "d351c54d52fedc1f74890fdb": {
-      "normalized": "thanksgiving meal in florida leads to mass food poisoning incident",
-      "observed": 1795793428.681765
-    },
-    "8d477bee241961602b73c56e": {
-      "normalized": "nsw labor is trampling over party principles with preselections by captain s call members say",
-      "observed": 1795793428.681765
-    },
-    "f6838a1851e37c483fbee369": {
-      "normalized": "labor faces prospect of electoral wipeout in victoria as voters turn to liberals and one nation",
-      "observed": 1795793428.681765
-    },
-    "869907b7c997a7bc80f3d6ac": {
-      "normalized": "jess wilson s plan for melbourne sewage plants risks water and wetlands without bringing debt down experts say",
-      "observed": 1795793428.681765
-    },
-    "bb4180f2d7fcbdd1cbc7dd34": {
-      "normalized": "dwp cyber incident knocks almost all pensions and benefits systems offline",
-      "observed": 1795793428.681765
-    },
-    "4281c18d7cf92ac2b0149815": {
-      "normalized": "mass casualty event in europe possible amid rise in russian sabotage says thinktank",
-      "observed": 1795793428.681765
-    },
-    "481aecbb9252c59a1a6e05b2": {
-      "normalized": "hackers reportedly breach us air force s flagship cloud computing platform",
-      "observed": 1795793428.681765
-    },
-    "c8a0f07cceb49521aa8a72da": {
-      "normalized": "british gas owner seeks urgent government talks over future of storage faciity",
-      "observed": 1795793428.681765
-    },
-    "127dbe2bc0a2b42e20a2a64b": {
-      "normalized": "spanish prime minister pedro sánchez confident of election victory despite polls europe live",
-      "observed": 1795793428.681765
-    },
-    "5e24e244691d752e24f88379": {
-      "normalized": "three studies link glyphosate to cancer contradicting claims of trump epa",
-      "observed": 1795793428.681765
-    },
-    "f9b61160893d1c0fccb88381": {
-      "normalized": "uk pensions department hit by serious cyber incident minister says uk politics live",
-      "observed": 1795793428.681765
-    },
-    "11c3672757851835de62900f": {
-      "normalized": "too old for soft toys tell that to kidults booking up harrods jellycat cafe",
-      "observed": 1795793428.681765
-    },
     "cbe0621e611a680e10eea05f": {
       "normalized": "spanish pm and rivals rally supporters in final pitch for votes",
       "observed": 1795822892.6730328
@@ -906,6 +826,118 @@
     "b55a8daa5a78fc748cedca87": {
       "normalized": "uk foreign secretary says russia s claims over fake phone call are ridiculous nonsense europe live",
       "observed": 1796379190.9339025
+    },
+    "b911abd460ee14bfb1bcd108": {
+      "normalized": "race to find new home for town centre post office",
+      "observed": 1796412257.844019
+    },
+    "6152eb4eaf8b1f9780035c07": {
+      "normalized": "nvidia shares tumble and us markets slide on ongoing ai concerns",
+      "observed": 1796412257.844019
+    },
+    "b8fcff58e2dd48856ac653a5": {
+      "normalized": "state pension and child maintenance sites back online after cyber attack",
+      "observed": 1796412257.844019
+    },
+    "303c5af3a07e15cfb71b97d9": {
+      "normalized": "five killed in explosion at russian nuclear centre officials say",
+      "observed": 1796412257.844019
+    },
+    "94b440036588165ff558e9d4": {
+      "normalized": "trump defends jensen huang day after nvidia ceo s grilling in congress",
+      "observed": 1796412257.844019
+    },
+    "03f8a8bd9a06de5deb554621": {
+      "normalized": "russia s claims of burnham macron call a new low say uk and france",
+      "observed": 1796412257.844019
+    },
+    "ff43088ad4a07a68f2cb239c": {
+      "normalized": "ex trump adviser john bolton jailed for mishandling classified material",
+      "observed": 1796412257.844019
+    },
+    "640e39a3eb35092acc876481": {
+      "normalized": "pretty foolish elon musk s 2026 election donations topped 500 million fec filings reveal",
+      "observed": 1796412257.844019
+    },
+    "41c6be9e393423932c0afbc4": {
+      "normalized": "how cryptography guards what matters most visualization",
+      "observed": 1796412257.844019
+    },
+    "2fb98f21e01df3f0bf6062d3": {
+      "normalized": "bitcoin drops below 50 000 for the first time in 2 years on fears ai will crack its encryption",
+      "observed": 1796412257.844019
+    },
+    "bf4ba18df2483e448095bb8f": {
+      "normalized": "bitcoin faces a race against time to prepare for quantum threat",
+      "observed": 1796412257.844019
+    },
+    "5064c59745238c5878882059": {
+      "normalized": "jensen huang had high level security clearance until november rep meeks",
+      "observed": 1796412257.844019
+    },
+    "4390c9f54a99b1df2e9126db": {
+      "normalized": "tim cook lisa su join trump for tsmc groundbreaking at next phase of arizona chip campus",
+      "observed": 1796412257.844019
+    },
+    "f1df67c5b9f1e2863514da32": {
+      "normalized": "vance faces scrutiny over role in huang s return as nvidia ceo",
+      "observed": 1796412257.844019
+    },
+    "be94952850e4d33a82eea4db": {
+      "normalized": "we need to be far more innovative louise haigh outlines plans to reshape british state",
+      "observed": 1796412257.844019
+    },
+    "eb74beee5a86b527f3e676de": {
+      "normalized": "gallery s gaza disclaimer outrageous and unnecessary says nan goldin",
+      "observed": 1796412257.844019
+    },
+    "156fe0a3d5e54b8614974cd5": {
+      "normalized": "british people are ready to talk about closer eu ties says louise haigh",
+      "observed": 1796412257.844019
+    },
+    "4ac699ef396fb5618b54738f": {
+      "normalized": "last minute scramble to inject more ai policies into burnham s 10 year plan",
+      "observed": 1796412257.844019
+    },
+    "baf451ac31e13daf094ecbb3": {
+      "normalized": "swedish climate academic andreas malm expelled from france after arrest",
+      "observed": 1796412257.844019
+    },
+    "bba1f764dd31ce134ba66562": {
+      "normalized": "oil firms warned they could be liable for damages syria owes marie colvin family",
+      "observed": 1796412257.844019
+    },
+    "45bbae359a6313ef6c550bd1": {
+      "normalized": "cliff richard becomes oldest man to have a uk no 1 album i m definitely not stopping here",
+      "observed": 1796412257.844019
+    },
+    "9465818277133cf0849d8c72": {
+      "normalized": "girl dies after incident on small boat trying to cross channel",
+      "observed": 1796412257.844019
+    },
+    "6b0e86487e3617a7f67f74fc": {
+      "normalized": "mps say burnham s bbc licence fee plan could turn into winter fuel style crisis",
+      "observed": 1796412257.844019
+    },
+    "87a2a2d9772ef749a8df5223": {
+      "normalized": "thousands flock to cuban beach in search of shipwreck s washed up goods",
+      "observed": 1796412257.844019
+    },
+    "0a74ee796f028d0d4682a9ef": {
+      "normalized": "burnham and macron rebuke russia for crude disinformation over supposed kaliningrad plot",
+      "observed": 1796412257.844019
+    },
+    "d9ba83a3a72adcafd53301e7": {
+      "normalized": "john bolton sentenced to six months in prison for mishandling classified information",
+      "observed": 1796412257.844019
+    },
+    "14fe5601b1d5893f993f8da9": {
+      "normalized": "immigrant detainees in wisconsin on hunger strike to protest against harsh conditions",
+      "observed": 1796412257.844019
+    },
+    "916d46287632d82a626a162a": {
+      "normalized": "federal judge issues order allowing kennedy center to close for two year renovation project us politics live",
+      "observed": 1796412257.844019
     }
   },
   "pending": []
