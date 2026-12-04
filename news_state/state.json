@@ -27,70 +27,6 @@
     }
   },
   "seen": {
-    "9f261a23dadd15a366790edf": {
-      "normalized": "two italians killed in strike in kuwait as iran denies responsibility",
-      "observed": 1795734910.3695385
-    },
-    "e82b4a7f929728d066646408": {
-      "normalized": "zelensky questions strange trump putin friendship in bbc interview",
-      "observed": 1795734910.3695385
-    },
-    "3ec48dff80b1778bfb41fb62": {
-      "normalized": "us too focused on middle east and not pushing russia hard enough zelensky tells bbc",
-      "observed": 1795734910.3695385
-    },
-    "809cf2dcdce8d0a1bf616048": {
-      "normalized": "israeli strikes kill 16 schoolchildren so far this month gaza ministry says",
-      "observed": 1795734910.3695385
-    },
-    "39f5a708bcace74fae376555": {
-      "normalized": "coalition teams up with labor to pass 20 gas reservation scheme for australia s largest exporters",
-      "observed": 1795734910.3695385
-    },
-    "569da874f0048cb1a7c29404": {
-      "normalized": "southern and central australia face summer of heightened bushfire risk and heatwaves",
-      "observed": 1795734910.3695385
-    },
-    "e958c53dba42fd83fbd9a527": {
-      "normalized": "strobe talbott time magazine reporter and deputy us secretary of state dies aged 80",
-      "observed": 1795734910.3695385
-    },
-    "1661607c6d0934d01af39e3c": {
-      "normalized": "chance of snow forecast for northern england and scotland in next few days",
-      "observed": 1795734910.3695385
-    },
-    "c0f7cdcec87e4758c2019624": {
-      "normalized": "new zealand s ruling coalition falls short of parliamentary majority by one seat",
-      "observed": 1795756701.5077887
-    },
-    "70ae5a941d8cca44540daf3c": {
-      "normalized": "major thanksgiving storm brings flooding flight delays across us",
-      "observed": 1795756701.5077887
-    },
-    "0fc1bc6fa435a57667a97105": {
-      "normalized": "spacex shares jump on alternative trading platform after musk says he will expand share donations",
-      "observed": 1795756701.5077887
-    },
-    "a497e254373156c8543c69c3": {
-      "normalized": "new zealand election final results show ruling coalition needs minor party to govern",
-      "observed": 1795756701.5077887
-    },
-    "59adb8a0c3779fb1b9695086": {
-      "normalized": "heatwaves floods fires and rain weekend of weather extremes expected across australia",
-      "observed": 1795756701.5077887
-    },
-    "f2d1948e3591163d63480a22": {
-      "normalized": "former raaf pilot convicted of murder after staging wife s death as lawnmower accident",
-      "observed": 1795756701.5077887
-    },
-    "090859121b2f2e4e455d64b6": {
-      "normalized": "race hate exploded in this spanish town last year now its residents are bracing for more",
-      "observed": 1795756701.5077887
-    },
-    "8c39ab55add6e7b3e94a2901": {
-      "normalized": "alan jones defence opens and closes in space of a few hours as indecent assault trial draws to a close",
-      "observed": 1795756701.5077887
-    },
     "190ddb9bc32e68209c126240": {
       "normalized": "rare turtles found inside baggage at amsterdam airport",
       "observed": 1795793428.681765
@@ -906,6 +842,70 @@
     "67ff422c609242ed11c1eb0a": {
       "normalized": "bipartisan fury as senators grill jensen huang over affair with alleged chinese spy and nvidia chip smuggling live",
       "observed": 1796327749.9960098
+    },
+    "fb97d770b2f23a7186e4b4f6": {
+      "normalized": "jensen huang says ai chips were smuggled into china in bruising senate hearing",
+      "observed": 1796379190.9339025
+    },
+    "10c09b07ae98c917fc0bff36": {
+      "normalized": "uk growth forecast upgraded for next year by oecd",
+      "observed": 1796379190.9339025
+    },
+    "b1c1f40656714653ab807352": {
+      "normalized": "bitcoin hits two year low over ai encryption fears",
+      "observed": 1796379190.9339025
+    },
+    "c71beb22c1d09b2272144f93": {
+      "normalized": "five dead in serious incident at russian nuclear centre officials say",
+      "observed": 1796379190.9339025
+    },
+    "d53eff498136a033e5b935f2": {
+      "normalized": "from adidas to the un why mosaic art is fuelling a row between morocco and algeria",
+      "observed": 1796379190.9339025
+    },
+    "d52a43bc3d4d2311cc6a67ca": {
+      "normalized": "ai quantum computing and encryption security explained",
+      "observed": 1796379190.9339025
+    },
+    "7cf17384c375086d462e5406": {
+      "normalized": "neocloud stocks plunge as wsj reports openai fourth quarter revenue weakness",
+      "observed": 1796379190.9339025
+    },
+    "6fefdc13168eed80996241df": {
+      "normalized": "global economy to add 89 million net new jobs by 2032 but worker skills gap looms",
+      "observed": 1796379190.9339025
+    },
+    "b3c2ea89a80b5160924c5b22": {
+      "normalized": "riots linked to papua independence movement kill at least 62 in indonesia",
+      "observed": 1796379190.9339025
+    },
+    "2ec68afa2b77d36e04c56474": {
+      "normalized": "big build royal commission ex daniel andrews staffer describes sleazy lunch with cfmeu",
+      "observed": 1796379190.9339025
+    },
+    "3a5cbda0ee4d87160126e902": {
+      "normalized": "fears over openai missing revenue targets prompt tech sell off",
+      "observed": 1796379190.9339025
+    },
+    "edec70c7653ab98e0826e78a": {
+      "normalized": "number of youth mobility scheme places in uk for each eu country revealed",
+      "observed": 1796379190.9339025
+    },
+    "96cdc5aa1b208e7a68fec321": {
+      "normalized": "record rainfall in california triggers widespread flooding and mudslides",
+      "observed": 1796379190.9339025
+    },
+    "220d5800e144b5091d7535b0": {
+      "normalized": "five killed in fire at russian nuclear research centre",
+      "observed": 1796379190.9339025
+    },
+    "e2163d556579c4a401003c6a": {
+      "normalized": "i haven t been able to chew since august the pains of uk dentistry",
+      "observed": 1796379190.9339025
+    },
+    "b55a8daa5a78fc748cedca87": {
+      "normalized": "uk foreign secretary says russia s claims over fake phone call are ridiculous nonsense europe live",
+      "observed": 1796379190.9339025
     }
   },
   "pending": []
