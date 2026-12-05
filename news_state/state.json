@@ -27,66 +27,6 @@
     }
   },
   "seen": {
-    "5f2de795a8d10b416b9e79c6": {
-      "normalized": "being scammed is such a challenge to overcome",
-      "observed": 1795882947.9191706
-    },
-    "0b177e7026aed33c88844a66": {
-      "normalized": "argentina s bid to stop falklands oil drilling rejected",
-      "observed": 1795882947.9191706
-    },
-    "45ba32d6ac450d64208a71c9": {
-      "normalized": "afghanistan explosion kills 10 students and injures more than 100 official says",
-      "observed": 1795882947.9191706
-    },
-    "dc78da6ef6dc6fd4255d39ba": {
-      "normalized": "a clinic is offering to reassess adhd and autism diagnoses and hundreds of people are interested",
-      "observed": 1795882947.9191706
-    },
-    "d9e393a98f2dacc227e7affa": {
-      "normalized": "ai data center boom strains construction labor across the u s",
-      "observed": 1795882947.9191706
-    },
-    "e0bc23497b902fa2a51d1c4f": {
-      "normalized": "jess wilson s rapid rise is hard to believe but victorian labor s collapse has been years in the making",
-      "observed": 1795882947.9191706
-    },
-    "f8a096a2a3ce78ab43cf0b5e": {
-      "normalized": "us regulators eye kratom as overdose deaths mount",
-      "observed": 1795882947.9191706
-    },
-    "576b5830150ef17ba37017b6": {
-      "normalized": "costa rica bars un rapporteur on palestinian territories from entering the country",
-      "observed": 1795882947.9191706
-    },
-    "e30b3ce786e8819c3ec3ef9c": {
-      "normalized": "high security prisoner used soap to escape despite being handcuffed and chained to officer",
-      "observed": 1795882947.9191706
-    },
-    "ad4147912153aa6e32141e8e": {
-      "normalized": "woman 21 killed in car crash in staffordshire after police pursuit",
-      "observed": 1795882947.9191706
-    },
-    "5733c669ff00248c25cb7882": {
-      "normalized": "police make 33 arrests as part of child sexual abuse inquiry in southampton",
-      "observed": 1795882947.9191706
-    },
-    "cb09c1055270b2c443858ec8": {
-      "normalized": "storms clear for first ever postponed macy s thanksgiving day parade",
-      "observed": 1795882947.9191706
-    },
-    "e02922f633968657bdc9c52b": {
-      "normalized": "victory for democracy taiwan s ruling party secures best result in a decade",
-      "observed": 1795882947.9191706
-    },
-    "ea55a29bcdb21264c77d6e53": {
-      "normalized": "judges should always tell jurors to disregard rape myths new guidance for england and wales says",
-      "observed": 1795882947.9191706
-    },
-    "e1cf2c7d4fbbdd952daf3f21": {
-      "normalized": "trump crackdown shatters us hopes for guatemalans displaced by climate crisis",
-      "observed": 1795882947.9191706
-    },
     "15ce134c6132ab29efbd3a7c": {
       "normalized": "department for work and pensions confirms cyber attack on its systems",
       "observed": 1795905288.6825554
@@ -934,6 +874,54 @@
     "039cd8d2c5784c3bc29bbe68": {
       "normalized": "city of broken glass kharkiv s clear up becomes daily toil amid russian bombs",
       "observed": 1796466714.3772914
+    },
+    "49803e5c0bc949aa32156916": {
+      "normalized": "cuba condemns plane dropping leaflets over violation of its airspace",
+      "observed": 1796496899.3535626
+    },
+    "20db1dd937f78626ca8b820f": {
+      "normalized": "trump renames california forest after film star john wayne",
+      "observed": 1796496899.3535626
+    },
+    "608f7a7bf161625f824197a6": {
+      "normalized": "three foreigners among eight killed in militant attack on pakistan mine",
+      "observed": 1796496899.3535626
+    },
+    "70c4d33b7dd93af984716534": {
+      "normalized": "russian drones target people gathering round christmas tree in zaporizhzhia",
+      "observed": 1796496899.3535626
+    },
+    "dc49ab9e731a1dc9e419b49e": {
+      "normalized": "texas democrat elected to state house declared ineligible to serve over financial felonies",
+      "observed": 1796496899.3535626
+    },
+    "70fe5a02f82c20e49d9a339e": {
+      "normalized": "iran may reopen strait of hormuz if us accepts its nuclear rights says un secretary general",
+      "observed": 1796496899.3535626
+    },
+    "b0ea65b56df79fe898e02f84": {
+      "normalized": "luigi mangione asks us judge for no more than 25 year sentence for healthcare ceo killing",
+      "observed": 1796496899.3535626
+    },
+    "2c26c650bcd540bc87695b2a": {
+      "normalized": "ohio officials approve democrat s state house victory after discovery of uncounted ballots",
+      "observed": 1796496899.3535626
+    },
+    "6e16390c73054bfae267ad7d": {
+      "normalized": "girl 11 dies after incident on small boat trying to cross channel",
+      "observed": 1796496899.3535626
+    },
+    "63f818f974411614470afe88": {
+      "normalized": "person shot by ice officer in texas amid scrutiny of immigration enforcement",
+      "observed": 1796496899.3535626
+    },
+    "ecbc90f97db15879f3021a4d": {
+      "normalized": "fears of rural revolt as farmers paid to protect nature in england could see funding cut",
+      "observed": 1796496899.3535626
+    },
+    "6513aab3f2309d9368bf3f6f": {
+      "normalized": "new york city chef dies after being beaten by youths in subway station",
+      "observed": 1796496899.3535626
     }
   },
   "pending": []
