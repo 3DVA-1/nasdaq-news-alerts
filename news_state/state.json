@@ -27,34 +27,6 @@
     }
   },
   "seen": {
-    "76aa43ff20449cf598f5ffaf": {
-      "normalized": "butcher blames costs for closure after 127 years",
-      "observed": 1795851244.1431932
-    },
-    "bf6f86fca20c14da65021f8a": {
-      "normalized": "la succession france s wealthiest family said to be battling over who will take over lvmh",
-      "observed": 1795851244.1431932
-    },
-    "7fe04b65ab1b7a64d87a21f3": {
-      "normalized": "yuri and i used to play football together then i spotted his name among russia s war dead",
-      "observed": 1795851244.1431932
-    },
-    "5ac4d463c65234a94e4bda07": {
-      "normalized": "palestinian tells of devastating struggle after being made redundant by eu in gaza",
-      "observed": 1795851244.1431932
-    },
-    "ae288ac632f6fbaf03c11dde": {
-      "normalized": "stunted sprouts heatwaves and drought take toll on festive vegetable",
-      "observed": 1795851244.1431932
-    },
-    "654e61033b8d694203918b90": {
-      "normalized": "mental health patients refusing nhs treatment over shared therapy notes",
-      "observed": 1795851244.1431932
-    },
-    "fcc4825901358879a6c943a1": {
-      "normalized": "victorian election 2026 live updates polls point to coalition win over labor in state election results latest news",
-      "observed": 1795851244.1431932
-    },
     "5f2de795a8d10b416b9e79c6": {
       "normalized": "being scammed is such a challenge to overcome",
       "observed": 1795882947.9191706
@@ -938,6 +910,30 @@
     "25dfb9b708dddc43f15573cb": {
       "normalized": "trump signs order to rename national forest for john wayne after airport dispute",
       "observed": 1796436089.668849
+    },
+    "5594c3bb59966fc1993e01fa": {
+      "normalized": "five killed and foreign hostages seized in militant attack on pakistan mine",
+      "observed": 1796466714.3772914
+    },
+    "777d58cd6580bce4df57cd22": {
+      "normalized": "pilot rescued after us fighter jet downed in strait of hormuz",
+      "observed": 1796466714.3772914
+    },
+    "ffdfcfaab2bc91d283778b65": {
+      "normalized": "there s no way to prepare the americans who have witnessed firing squad executions",
+      "observed": 1796466714.3772914
+    },
+    "86b642842dfe3caf60567490": {
+      "normalized": "tory selections in chaos activists say with only 18 of 635 candidates in place",
+      "observed": 1796466714.3772914
+    },
+    "724206018b1f79fe72c467ad": {
+      "normalized": "fire chiefs in england call for funding to tackle floods amid big rise in callouts",
+      "observed": 1796466714.3772914
+    },
+    "039cd8d2c5784c3bc29bbe68": {
+      "normalized": "city of broken glass kharkiv s clear up becomes daily toil amid russian bombs",
+      "observed": 1796466714.3772914
     }
   },
   "pending": []
