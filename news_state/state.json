@@ -27,46 +27,6 @@
     }
   },
   "seen": {
-    "ef1fa21ab84872cb44aee0f1": {
-      "normalized": "table for one why my self care treat is a fancy meal on my own",
-      "observed": 1795955319.0459547
-    },
-    "62b7613c94cc2acbca5b72ed": {
-      "normalized": "who will reap the riches of the ai gilded age",
-      "observed": 1795955319.0459547
-    },
-    "d27dfc442cddba9631ab5987": {
-      "normalized": "kremlin using sport to legitimise aggression says estonia pm as he pushes for eu ban on russian athletes",
-      "observed": 1795955319.0459547
-    },
-    "ea112d6b9a76a74f63321542": {
-      "normalized": "spain voting in election that could put far right in power for first time since franco",
-      "observed": 1795955319.0459547
-    },
-    "1ee39e63747144b61dc50d11": {
-      "normalized": "channel 4 s decision to platform huw edwards disappointing lucy powell says",
-      "observed": 1795955319.0459547
-    },
-    "b644a9c3f3ca60ffe935640c": {
-      "normalized": "trump s nvidia intervention shows disdain for voters corruption concerns",
-      "observed": 1795955319.0459547
-    },
-    "8f3ae1a83da1df804cd94e10": {
-      "normalized": "senior minister warns of risk of more cyber attacks amid dwp hack fallout",
-      "observed": 1795955319.0459547
-    },
-    "8b542a05a78e3695a161d128": {
-      "normalized": "are britain s railways becoming less safe",
-      "observed": 1795955319.0459547
-    },
-    "1091f9aaccc40d5dcbfb4f87": {
-      "normalized": "top maga figures lead new rightwing group seeking recruits for cold civil war",
-      "observed": 1795955319.0459547
-    },
-    "7b17af34dc1e6dfc4cb4c745": {
-      "normalized": "labour consider charging licence fee to netflix viewers reports say as it happened",
-      "observed": 1795955319.0459547
-    },
     "2cc5119835b906000034a497": {
       "normalized": "musk s spacex denies post report iran used starlink against u s forces demands retraction",
       "observed": 1795985421.3406594
@@ -974,6 +934,46 @@
     "b7b1d587954943985a1c7ea0": {
       "normalized": "you do not stand alone albanese addresses crowd gathered at sydney s bondi beach to honour terror attack victims",
       "observed": 1796546669.435454
+    },
+    "f181b136df0bcf4361733818": {
+      "normalized": "democratic senate leader chuck schumer will not seek re election in 2028",
+      "observed": 1796579285.54044
+    },
+    "b6ff428abd7421cbf84f338b": {
+      "normalized": "new yorkers march to honour immigrant chef killed in subway attack",
+      "observed": 1796579285.54044
+    },
+    "fc151a1095528864e54aac02": {
+      "normalized": "iran says women can ride motorcycles but only if they wear a hijab",
+      "observed": 1796579285.54044
+    },
+    "b911b73e69efe70e5e2de1c0": {
+      "normalized": "dozens killed in attacks in nigerian plateau local group says",
+      "observed": 1796579285.54044
+    },
+    "8693b9b4165d974bc2f6e9f4": {
+      "normalized": "french presidential hopeful le pen joins italy s meloni for right wing festival",
+      "observed": 1796579285.54044
+    },
+    "e05c532dbedcd2c99e5b11d0": {
+      "normalized": "new york police search for man who punched one year old at brooklyn mall",
+      "observed": 1796579285.54044
+    },
+    "b130d439ab287e39b768867b": {
+      "normalized": "chuck schumer to retire in 2028 after bid to oust him as senate leader",
+      "observed": 1796579285.54044
+    },
+    "f23d44d1481771962d1a23c7": {
+      "normalized": "gulf mediators urge us democrats not to let iran think pressure is lifting",
+      "observed": 1796579285.54044
+    },
+    "fd25b697c2a3c49b188e984b": {
+      "normalized": "targeted neighbourhood recovery teams in england would stop billions in waste report says",
+      "observed": 1796579285.54044
+    },
+    "1b298ae4854493659fa7c3f9": {
+      "normalized": "nearly 5 million under tornado watch in us amid severe weather in south",
+      "observed": 1796579285.54044
     }
   },
   "pending": []
