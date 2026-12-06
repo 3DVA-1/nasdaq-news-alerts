@@ -27,14 +27,6 @@
     }
   },
   "seen": {
-    "77ff4a0650397d9dda11dbb2": {
-      "normalized": "greens could become victoria s official opposition leader says as party doubles its numbers",
-      "observed": 1795922031.8540907
-    },
-    "eb6d44ba32802952baa44112": {
-      "normalized": "victorian election 2026 live results greens leader says election result is a fundamental reshaping of politics socialists hail funding win",
-      "observed": 1795922031.8540907
-    },
     "ef1fa21ab84872cb44aee0f1": {
       "normalized": "table for one why my self care treat is a fancy meal on my own",
       "observed": 1795955319.0459547
@@ -922,6 +914,66 @@
     "8b53749724ddef3e922d73d9": {
       "normalized": "new york city activists rally against plan to raze and rebuild public housing",
       "observed": 1796518436.8573954
+    },
+    "d9249370f2cd014716751700": {
+      "normalized": "mixed emotions as bed poverty charity makes 20 000th delivery",
+      "observed": 1796546669.435454
+    },
+    "d4e9abd7807cf43f0629c6e2": {
+      "normalized": "two british men freed after 18 years in dubai prison",
+      "observed": 1796546669.435454
+    },
+    "e49c5e64c3f0b225e82d60f9": {
+      "normalized": "hamas military chief killed in overnight gaza strike says idf",
+      "observed": 1796546669.435454
+    },
+    "6c9f1ee200a816e713708558": {
+      "normalized": "ai is changing engineering s grunt work could that help solve its skills shortage",
+      "observed": 1796546669.435454
+    },
+    "19dfd98f0775f16d5e899fb0": {
+      "normalized": "from drugmakers to ivf clinics cyberattacks put sensitive patient data at risk",
+      "observed": 1796546669.435454
+    },
+    "fb48c197e6eb699d1587aa6d": {
+      "normalized": "uk s israel sanctions will not work pro palestinian experts warn ed miliband",
+      "observed": 1796546669.435454
+    },
+    "af169e2a34d3c4ba6ddf7c46": {
+      "normalized": "more than 1 5m meta accounts removed in first year of australia s under 16s social media ban company says",
+      "observed": 1796546669.435454
+    },
+    "52b6a70c1ed7e102e0e77954": {
+      "normalized": "fortnum mason boss vows to double down on absolutely critical diversity initiatives",
+      "observed": 1796546669.435454
+    },
+    "fd9b452f0e7a8eacd32d2559": {
+      "normalized": "heatwaves intensify in queensland and wa as bushfire risk spikes in australia s south east",
+      "observed": 1796546669.435454
+    },
+    "68b74baaf2b75a7a46723f67": {
+      "normalized": "uk prosecution of ousted myanmar ambassador undermines icj genocide ruling",
+      "observed": 1796546669.435454
+    },
+    "7c96043f9941c1937e202114": {
+      "normalized": "surfer in his 20s killed in suspected shark attack on nsw south coast",
+      "observed": 1796546669.435454
+    },
+    "037c57e328f1ba54a193a374": {
+      "normalized": "marlyne barrett chicago med actor dies at 48",
+      "observed": 1796546669.435454
+    },
+    "b831e5d379b48c279bffecc8": {
+      "normalized": "stab in the back sellers close shops on etsy in key christmas period over new ai policy",
+      "observed": 1796546669.435454
+    },
+    "1eea691b6917de997615b18b": {
+      "normalized": "it s a money making scheme campaigners welcome investigation into birmingham supported housing",
+      "observed": 1796546669.435454
+    },
+    "b7b1d587954943985a1c7ea0": {
+      "normalized": "you do not stand alone albanese addresses crowd gathered at sydney s bondi beach to honour terror attack victims",
+      "observed": 1796546669.435454
     }
   },
   "pending": []
