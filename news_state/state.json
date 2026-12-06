@@ -27,34 +27,6 @@
     }
   },
   "seen": {
-    "15ce134c6132ab29efbd3a7c": {
-      "normalized": "department for work and pensions confirms cyber attack on its systems",
-      "observed": 1795905288.6825554
-    },
-    "1ccf54e00de5764eb10d5b32": {
-      "normalized": "eisenkot invites netanyahu to talks after caretaker pm proposes unity government",
-      "observed": 1795905288.6825554
-    },
-    "d4302f871c510b6bd156a3b2": {
-      "normalized": "school explosion in eastern afghanistan kills 10 and wounds 110",
-      "observed": 1795905288.6825554
-    },
-    "fdd8d25fd7ffcdeed319804a": {
-      "normalized": "myanmar military airstrikes on wedding and market kill at least 30",
-      "observed": 1795905288.6825554
-    },
-    "6fe9907f84cc9683170e39a8": {
-      "normalized": "cair minnesota mourns death of somali american uber driver after brutal attack",
-      "observed": 1795905288.6825554
-    },
-    "60660a10bf9ad47b6e7b7537": {
-      "normalized": "rivers overflow in peru and ecuador as powerful el niño drenches region",
-      "observed": 1795905288.6825554
-    },
-    "49978f76feae77fcd64b6302": {
-      "normalized": "victorian election 2026 live results labor counts cost as jess wilson celebrates historic liberal victory",
-      "observed": 1795905288.6825554
-    },
     "77ff4a0650397d9dda11dbb2": {
       "normalized": "greens could become victoria s official opposition leader says as party doubles its numbers",
       "observed": 1795922031.8540907
@@ -922,6 +894,34 @@
     "6513aab3f2309d9368bf3f6f": {
       "normalized": "new york city chef dies after being beaten by youths in subway station",
       "observed": 1796496899.3535626
+    },
+    "d36517626c909db023605f5a": {
+      "normalized": "people going without heating due to diabolical price of oil",
+      "observed": 1796518436.8573954
+    },
+    "d7bdbd39db72d817cbb6824b": {
+      "normalized": "watch what we know about attack on pakistan mine",
+      "observed": 1796518436.8573954
+    },
+    "6883d7dec0cfd4c3fa4320ed": {
+      "normalized": "two men die during channel crossing taking toll to three in two days",
+      "observed": 1796518436.8573954
+    },
+    "4af3a7e2cf02f79c6467c092": {
+      "normalized": "his life was not cheap new york city march honors chef slain in subway attack",
+      "observed": 1796518436.8573954
+    },
+    "cdaed7a101fc174a574e6ea8": {
+      "normalized": "british businessman released after 18 years imprisonment in dubai",
+      "observed": 1796518436.8573954
+    },
+    "d1296c0093dd952bf08b03a0": {
+      "normalized": "human remains found in search for missing surfer after suspected shark attack on nsw south coast",
+      "observed": 1796518436.8573954
+    },
+    "8b53749724ddef3e922d73d9": {
+      "normalized": "new york city activists rally against plan to raze and rebuild public housing",
+      "observed": 1796518436.8573954
     }
   },
   "pending": []
