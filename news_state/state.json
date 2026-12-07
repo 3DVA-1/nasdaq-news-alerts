@@ -27,110 +27,6 @@
     }
   },
   "seen": {
-    "3f2095d9d24499a0294c5384": {
-      "normalized": "some scots in higher council tax bands to get 100 energy payment",
-      "observed": 1796044931.3037393
-    },
-    "b947c70d118ced2a1f7fcd09": {
-      "normalized": "chancellor to advise households to consider fixing energy prices ahead of january increase",
-      "observed": 1796044931.3037393
-    },
-    "6cfd1eaf9fd1c7bb4e2685ac": {
-      "normalized": "more than 100 aftershocks so far recorded after los angeles earthquake",
-      "observed": 1796044931.3037393
-    },
-    "1e45248d37823f0fdb09b3fa": {
-      "normalized": "why senegal s president is threatening to dissolve parliament",
-      "observed": 1796044931.3037393
-    },
-    "1c81a8b5c08171f2901e7bed": {
-      "normalized": "pregnant inmate who took police vehicle recaptured in new mexico",
-      "observed": 1796044931.3037393
-    },
-    "5844f220ebc358dd8bbf8e86": {
-      "normalized": "ghana limits bank withdrawals over cyber attack targeting financial system",
-      "observed": 1796044931.3037393
-    },
-    "4efcee8e263de1956c675738": {
-      "normalized": "jensen huang faces congress this week the embattled ceo is in for a rough ride",
-      "observed": 1796044931.3037393
-    },
-    "68e23b8a7e4eea24ffaed718": {
-      "normalized": "tech on a tear but nvidia ceo testimony looms over the ai trade",
-      "observed": 1796044931.3037393
-    },
-    "37491e1109bce7d18aa7106a": {
-      "normalized": "trump backed world liberty had a 105 million crypto pool that now leaves lenders with almost nothing",
-      "observed": 1796044931.3037393
-    },
-    "1460b38cf9143cb87bd16625": {
-      "normalized": "nvidia s jensen huang to face house questioning after affair with alleged chinese spy",
-      "observed": 1796044931.3037393
-    },
-    "fa5f5f7e18763013716a05bf": {
-      "normalized": "almost impossible to escape how amazon won millions of customers then ensnared them",
-      "observed": 1796044931.3037393
-    },
-    "0592d4242a57676c6d6f6b80": {
-      "normalized": "stock markets head for worst month since march iraq considers suspending opec membership business live",
-      "observed": 1796044931.3037393
-    },
-    "8139d2478262039f7947e33f": {
-      "normalized": "el niño drives drought in amazon as parts of europe brace for 15c cold snap",
-      "observed": 1796044931.3037393
-    },
-    "5a01aef61ff19fbfe839fc0e": {
-      "normalized": "cia accused of decades long cover up over jfk assassination in new house report",
-      "observed": 1796044931.3037393
-    },
-    "82fc04d1d0415dc020d97c45": {
-      "normalized": "democrats prepare to question nvidia ceo over china chip affair first thing",
-      "observed": 1796044931.3037393
-    },
-    "0cb7916305c2cd89e42f4c58": {
-      "normalized": "spain s rightwing parties win majority ending sánchez era",
-      "observed": 1796044931.3037393
-    },
-    "92c91d25ee99a2ef32776752": {
-      "normalized": "burnham must change ai strategy to protect british people and jobs says kendall",
-      "observed": 1796044931.3037393
-    },
-    "b27385f041ffcc56633d3122": {
-      "normalized": "rodrigo duterte trial begins at icc over killings during philippine war on drugs",
-      "observed": 1796044931.3037393
-    },
-    "87a42e7e8e0cf33144a9357d": {
-      "normalized": "chancellor to write to households advising them to fix energy bill tariffs",
-      "observed": 1796044931.3037393
-    },
-    "f0a88d87359b9a5596c7e67c": {
-      "normalized": "vistry shares plunge as housebuilder seeks 500m cash injection",
-      "observed": 1796044931.3037393
-    },
-    "0633cf70f0677b349bbc5564": {
-      "normalized": "train delays and cancellations as heavy rain warnings issued across uk",
-      "observed": 1796044931.3037393
-    },
-    "3390146a9b449f0b73d63fba": {
-      "normalized": "burnham to face liaison committee as report says tactical voting could deliver 300 seat progressive majority uk politics live",
-      "observed": 1796044931.3037393
-    },
-    "67a9d1dd9d36cd5db0d8b194": {
-      "normalized": "australia records largest and fastest fall in house prices in 40 years as buyers flee market",
-      "observed": 1796044931.3037393
-    },
-    "c52984f36c5b3b1d3b94eacc": {
-      "normalized": "wilson government needs to plug 500 megawatt power shortfall by mid 2029 energy market operator says",
-      "observed": 1796044931.3037393
-    },
-    "da4f43bc14484be0e9098e6c": {
-      "normalized": "congress returns ahead of nvidia hearings and democrats vote for senate leader us politics live",
-      "observed": 1796044931.3037393
-    },
-    "d679a41ba2e31b3abf07fdde": {
-      "normalized": "pedro sánchez resigns as leader of spain s socialist party after election defeat europe live",
-      "observed": 1796044931.3037393
-    },
     "f48d021ffb2c00fe20d85877": {
       "normalized": "us issues rare warning over risks of doing business in china",
       "observed": 1796098116.0164278
@@ -1018,6 +914,78 @@
     "8ae3e2c46d2ef09dd5a716e6": {
       "normalized": "man charged with murdering partner 23 in brisbane cbd was subject to domestic violence order",
       "observed": 1796630137.3184218
+    },
+    "396c5a44e22086f33a286fed": {
+      "normalized": "nvidia shares fall further as huang s affair delays financial filing",
+      "observed": 1796679877.055197
+    },
+    "aa7ed06ca778dd980652d460": {
+      "normalized": "what we know about new york subway killing of chef liang jie cai",
+      "observed": 1796679877.055197
+    },
+    "2eebab53609d690b637cf43b": {
+      "normalized": "white house uses 300m in settlement funds for trump s dc projects",
+      "observed": 1796679877.055197
+    },
+    "cf1e55acb005c8f91816411e": {
+      "normalized": "amd is under scrutiny over china but analysts say it s not another nvidia",
+      "observed": 1796679877.055197
+    },
+    "a8f58dbc810f98a64e8f180e": {
+      "normalized": "vance says jensen huang hearing shows congress should strengthen export controls",
+      "observed": 1796679877.055197
+    },
+    "1551970cb455ee999f14af87": {
+      "normalized": "micron has become a battleground stock here s what s dividing bulls and bears",
+      "observed": 1796679877.055197
+    },
+    "02cec520f22763cb348eaafe": {
+      "normalized": "spacex and tesla terminate merger talks after valuation clash",
+      "observed": 1796679877.055197
+    },
+    "6a71b0c12768b2acc07fecd1": {
+      "normalized": "will andy burnham hand thames water over to customers podcast",
+      "observed": 1796679877.055197
+    },
+    "8c1285ea4f3792977082a6c9": {
+      "normalized": "wes streeting says burnham must attend g20 despite trump excluding zelenskyy",
+      "observed": 1796679877.055197
+    },
+    "cdab663482ac3de915eeb63a": {
+      "normalized": "deported academic andreas malm says french police s claims against him are slander and fabrication",
+      "observed": 1796679877.055197
+    },
+    "7961c01d4a31c211bd31dbad": {
+      "normalized": "counter terrorism police return to oxfordshire barracks after more suspicious packages found",
+      "observed": 1796679877.055197
+    },
+    "c2cd82e2c695c0ca9d50a147": {
+      "normalized": "new york sues to block ice from opening upstate detention center",
+      "observed": 1796679877.055197
+    },
+    "0c5e98164e442be5fcc5e404": {
+      "normalized": "nsw man tests negative for ebola after returning from trip to democratic republic of congo with symptoms",
+      "observed": 1796679877.055197
+    },
+    "4f7ddcf8f7122c0ed96cb9b1": {
+      "normalized": "trump threatens to withdraw ukraine aid and us troops if congress doesn t avert shutdown",
+      "observed": 1796679877.055197
+    },
+    "bc0ae360b9216802fcd479ed": {
+      "normalized": "blue mountains crash boy dies and teenage girl critical as woman rescued after car plunges off cliff",
+      "observed": 1796679877.055197
+    },
+    "670ae49d31f7368e29ccb41d": {
+      "normalized": "teen 17 charged with murder over killing of chef in new york subway",
+      "observed": 1796679877.055197
+    },
+    "47eeb53daba3afbd932ff119": {
+      "normalized": "trump threatens to withdraw troops and halt foreign aid if government funding lapses us politics live",
+      "observed": 1796679877.055197
+    },
+    "20b68d705b4f37a6ca1d497a": {
+      "normalized": "ice agent pretended to be outraged over killing of alex pretti to join activist group audio reveals",
+      "observed": 1796679877.055197
     }
   },
   "pending": []
