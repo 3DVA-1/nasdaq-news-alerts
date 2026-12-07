@@ -27,50 +27,6 @@
     }
   },
   "seen": {
-    "063598f88218e4e358f7def1": {
-      "normalized": "what s a tax code and why you should check yours",
-      "observed": 1796006285.288934
-    },
-    "f98ffcf67e5be78d0fff76e1": {
-      "normalized": "graduates from poor backgrounds earn thousands less over their careers think tank says",
-      "observed": 1796006285.288934
-    },
-    "5677271c9021003d5faec420": {
-      "normalized": "sánchez says it is a sad night for spain as he concedes defeat to rightwing parties as it happened",
-      "observed": 1796006285.288934
-    },
-    "3b0eaff443161829aa68fce4": {
-      "normalized": "victorian labor to pay back millions to electoral commission after election disaster a financial existential crisis",
-      "observed": 1796006285.288934
-    },
-    "1fb0f88b26084566b49de6c5": {
-      "normalized": "triumph of the right in spain will send shockwaves across europe",
-      "observed": 1796006285.288934
-    },
-    "2ecbd29c9e5c91c8118260ae": {
-      "normalized": "children as young as five to learn digital skills in national curriculum revamp in england",
-      "observed": 1796006285.288934
-    },
-    "57a41203b4287d04cd8551ee": {
-      "normalized": "harry styles fan taken to hospital after fall from balcony at melbourne concert",
-      "observed": 1796006285.288934
-    },
-    "55320de21260fad0ed0baeea": {
-      "normalized": "beau lamarre condon s mother visited son in jail more than 80 times and spoke with him in code court hears",
-      "observed": 1796006285.288934
-    },
-    "3dd11bcbf0fc138bd9dee264": {
-      "normalized": "pauline hanson names liberal party defector colleen harkin as new one nation victoria leader",
-      "observed": 1796006285.288934
-    },
-    "a3efa158d28f49c399f158dd": {
-      "normalized": "at least give us some evidence family heartbroken as macau jails one of its few major pro democracy figures",
-      "observed": 1796006285.288934
-    },
-    "b785f22a41f928f7a316f0e3": {
-      "normalized": "jess wilson sworn in as victoria s 51st premier after historic election victory",
-      "observed": 1796006285.288934
-    },
     "3f2095d9d24499a0294c5384": {
       "normalized": "some scots in higher council tax bands to get 100 energy payment",
       "observed": 1796044931.3037393
@@ -1002,6 +958,66 @@
     "a77cbb120b68dfe3b2b1f7d9": {
       "normalized": "nsw man with possible ebola to be transported to biocontainment facility for testing",
       "observed": 1796601959.919839
+    },
+    "acd3563d46ccf1371a0788bb": {
+      "normalized": "i save 10k a year in childcare by crossing the border",
+      "observed": 1796630137.3184218
+    },
+    "9535a05e1cd87ac1b1eeae34": {
+      "normalized": "you do you three ways to stop overspending in december",
+      "observed": 1796630137.3184218
+    },
+    "398a77af620c9e9140f6df40": {
+      "normalized": "search for missing mh370 plane resumes as families cling to hope for answers",
+      "observed": 1796630137.3184218
+    },
+    "20a5f789a1f6822b2c713bba": {
+      "normalized": "zelensky warns uk that russia hates you",
+      "observed": 1796630137.3184218
+    },
+    "72b71afb04bb33afbcb33203": {
+      "normalized": "china has the world s highest carbon emissions it s also the world s biggest exporter of green technology by miles",
+      "observed": 1796630137.3184218
+    },
+    "7e2e201e5f0a3784ffdad440": {
+      "normalized": "growing health inequalities in england cost 100bn a year marmot review finds",
+      "observed": 1796630137.3184218
+    },
+    "3e3dd431c9debccc7eb9134e": {
+      "normalized": "hugely troubling decline in england s health sadly comes as no surprise",
+      "observed": 1796630137.3184218
+    },
+    "919cb1cbfaa0a5c7ae7cf952": {
+      "normalized": "north korea calls on its citizens to crowdfund warship construction",
+      "observed": 1796630137.3184218
+    },
+    "127ed09ea67edba815660746": {
+      "normalized": "overseas prison officers in england and wales facing anxious wait over right to work union says",
+      "observed": 1796630137.3184218
+    },
+    "2f569bdfb38f7e18904bcf35": {
+      "normalized": "australia s unemployment rate to creep only slightly higher myefo predicts despite pretty soft economy",
+      "observed": 1796630137.3184218
+    },
+    "98b70bf771117151b192f5b5": {
+      "normalized": "witness to french history napoleon s sword goes under the hammer in paris",
+      "observed": 1796630137.3184218
+    },
+    "d254195144d0597480999428": {
+      "normalized": "row over hillsborough law amendment breaks out as bill enters final stages",
+      "observed": 1796630137.3184218
+    },
+    "8f063bdfb663b0fdfd304097": {
+      "normalized": "wilson government pledges law change after death of woman and unborn child in melbourne car crash",
+      "observed": 1796630137.3184218
+    },
+    "16244368534792dd322d4b01": {
+      "normalized": "a monumental day couples to get the chance to marry at stonehenge",
+      "observed": 1796630137.3184218
+    },
+    "8ae3e2c46d2ef09dd5a716e6": {
+      "normalized": "man charged with murdering partner 23 in brisbane cbd was subject to domestic violence order",
+      "observed": 1796630137.3184218
     }
   },
   "pending": []
