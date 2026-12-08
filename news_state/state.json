@@ -27,58 +27,6 @@
     }
   },
   "seen": {
-    "f48d021ffb2c00fe20d85877": {
-      "normalized": "us issues rare warning over risks of doing business in china",
-      "observed": 1796098116.0164278
-    },
-    "756c563fc1b6538b3bfa3ad0": {
-      "normalized": "north korea s kim jong un heads to china for state visit",
-      "observed": 1796098116.0164278
-    },
-    "43d88f0b19ff6b3ba6420c71": {
-      "normalized": "los angeles braces for life threatening storms and flash floods",
-      "observed": 1796098116.0164278
-    },
-    "a9ad40de5238b23d9cbb2bba": {
-      "normalized": "china tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "observed": 1796098116.0164278
-    },
-    "a0c86d725f34787e6f7671dc": {
-      "normalized": "nvidia names new compliance chief role reporting to jensen huang",
-      "observed": 1796098116.0164278
-    },
-    "b1a444ab95500aee8b70da92": {
-      "normalized": "china restricts exports of humanoid robots and underlying tech",
-      "observed": 1796098116.0164278
-    },
-    "1705940c8ff729c4d70ce068": {
-      "normalized": "race to save chainsawed king jarrah south of perth could involve transplanting sapwood from another tree",
-      "observed": 1796098116.0164278
-    },
-    "9847b54cbb01f1321b78a399": {
-      "normalized": "albanese distances himself from victorian labor and says election disaster a referendum on state government",
-      "observed": 1796098116.0164278
-    },
-    "371be88108a110aff6e97790": {
-      "normalized": "us driver pleads guilty to killing nhl star johnny gaudreau and brother",
-      "observed": 1796098116.0164278
-    },
-    "70c6168336d2aa196cfbe4b0": {
-      "normalized": "us military kills six people in latest strike on boat in caribbean",
-      "observed": 1796098116.0164278
-    },
-    "904e68c22890f51573173cb4": {
-      "normalized": "former rfk jr adviser sara brenner named acting fda commissioner",
-      "observed": 1796098116.0164278
-    },
-    "23dcab030a49ce1ebe9d85ab": {
-      "normalized": "van hollen says he wants to reform anti democratic filibuster as senate democrats prepare to elect majority leader as it happened",
-      "observed": 1796098116.0164278
-    },
-    "bf4f507e62ce3a079b0b5e4a": {
-      "normalized": "canada warns some public websites may go offline after detecting ai enabled cyber attack",
-      "observed": 1796098116.0164278
-    },
     "e47ac8c6e16fdc05dc691351": {
       "normalized": "jensen huang tells us congress he doesn t believe he gave sensitive information to alleged china spy",
       "observed": 1796166134.7497435
@@ -986,6 +934,70 @@
     "20b68d705b4f37a6ca1d497a": {
       "normalized": "ice agent pretended to be outraged over killing of alex pretti to join activist group audio reveals",
       "observed": 1796679877.055197
+    },
+    "23a20423e574454486ae6db0": {
+      "normalized": "retail giant woolworths websites down after new suspected cyberattack",
+      "observed": 1796715308.3341708
+    },
+    "2f3979886c4f64fc8750637f": {
+      "normalized": "ethiopian athlete frehiwot gesese found dead at 20",
+      "observed": 1796715308.3341708
+    },
+    "f1d094c9e78b5c596a29093d": {
+      "normalized": "two years after assad optimism gives way to realism in syria",
+      "observed": 1796715308.3341708
+    },
+    "53392199386382731a163a7c": {
+      "normalized": "please don t get angry south korea s banks struggle to keep up with demand for free calendars",
+      "observed": 1796715308.3341708
+    },
+    "6187a3d8dfa3f2c38d52c782": {
+      "normalized": "alan jones introduced young athlete he allegedly assaulted to high profile people including john howard court hears",
+      "observed": 1796715308.3341708
+    },
+    "55e616043590e25eb8484dc3": {
+      "normalized": "more than half of eu residents now face curbs on speech and protest report finds",
+      "observed": 1796715308.3341708
+    },
+    "06be931f8edf8296128ec2c1": {
+      "normalized": "my goal is to get to saudi arabia the east africans trapped in yemen",
+      "observed": 1796715308.3341708
+    },
+    "cdec6b27d72c70e979fa48ae": {
+      "normalized": "more than half of asylum seekers in uk said to have been targeted by far right",
+      "observed": 1796715308.3341708
+    },
+    "bbc886d1239868be5c4c8a42": {
+      "normalized": "sydney accountant suspected of spying for china allegedly compiled dossier on australian leaders",
+      "observed": 1796715308.3341708
+    },
+    "314e4d5490c4c4554253d641": {
+      "normalized": "like a giant sponge restoring uk temperate rainforests may reduce downstream flood risk",
+      "observed": 1796715308.3341708
+    },
+    "e942c831c9029139c4a820e9": {
+      "normalized": "rba interest rates pre christmas relief for mortgage holders as reserve bank leaves cash rate on hold",
+      "observed": 1796715308.3341708
+    },
+    "1188e30a3d9f60efd7f3cff6": {
+      "normalized": "a presidential serenade in a sports arena trump appears at a kennedy center honors like no other",
+      "observed": 1796715308.3341708
+    },
+    "5dc15b3017f1d5710088288b": {
+      "normalized": "woolworths apologises to customers as online shopping shut down after second cyber attack",
+      "observed": 1796715308.3341708
+    },
+    "7a551cc8f89de8b4f36dff89": {
+      "normalized": "new york times sues elon musk s ai company for copyright infringement",
+      "observed": 1796715308.3341708
+    },
+    "fc709225df17cfd68b9d8e22": {
+      "normalized": "more than 50 people a day caught ignoring red x signs on england s smart motorways last year",
+      "observed": 1796715308.3341708
+    },
+    "84f0be640ebfc6865391b0dd": {
+      "normalized": "british fbi may fall outside freedom of information laws rights groups warn",
+      "observed": 1796715308.3341708
     }
   },
   "pending": []
