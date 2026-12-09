@@ -27,74 +27,6 @@
     }
   },
   "seen": {
-    "e47ac8c6e16fdc05dc691351": {
-      "normalized": "jensen huang tells us congress he doesn t believe he gave sensitive information to alleged china spy",
-      "observed": 1796166134.7497435
-    },
-    "d3e1d595e902847d91f1c8a4": {
-      "normalized": "discount retailer poundstretcher up for sale boss tells staff",
-      "observed": 1796166134.7497435
-    },
-    "1cd680f6dc20345240991d5e": {
-      "normalized": "mass trial of more than 560 alleged gang members begins in el salvador",
-      "observed": 1796166134.7497435
-    },
-    "28ee8b247f78d9128d2da3c7": {
-      "normalized": "cerebras stock soars 17 on nvidia ai inference partnership",
-      "observed": 1796166134.7497435
-    },
-    "d449fb345a241f195b787106": {
-      "normalized": "okta sinks 8 as q3 earnings beat but guidance comes in light",
-      "observed": 1796166134.7497435
-    },
-    "658aabf0953e7c1baf5f514c": {
-      "normalized": "crypto may have grown up but the trump token crash shows a wild west flavor remains",
-      "observed": 1796166134.7497435
-    },
-    "b0f34bc819d8894cafbd0af3": {
-      "normalized": "gop sen says he d subpoena lutnick if he refuses to testify on nvidia",
-      "observed": 1796166134.7497435
-    },
-    "9821e3188d44bde7ddd94131": {
-      "normalized": "baaja permitting bill speeds toward trump s desk after crucial house vote",
-      "observed": 1796166134.7497435
-    },
-    "ed39809ab3cf926b662810ef": {
-      "normalized": "microsoft outlook outage could cost nearly 500 million in lost revenue exec says",
-      "observed": 1796166134.7497435
-    },
-    "036e8fda28497b348378fc3a": {
-      "normalized": "democrats pick chuck schumer for senate leader despite progressive challenge",
-      "observed": 1796166134.7497435
-    },
-    "cfc3c7b766e3af6e3f8821d1": {
-      "normalized": "sandra bullock anthony hopkins and more pay tribute to michael caine he was a god in my house",
-      "observed": 1796166134.7497435
-    },
-    "14f75eeed19200cb7015b769": {
-      "normalized": "dezi freeman hid in nsw cave and was helped by multiple people during time on the run court hears",
-      "observed": 1796166134.7497435
-    },
-    "ee7bcfc90a27d3df54e59434": {
-      "normalized": "a heavy responsibility chuck schumer vows to fight dark cloud of trump after winning senate majority leader live",
-      "observed": 1796166134.7497435
-    },
-    "2f48eac3dd84c1f5ac8a838f": {
-      "normalized": "california officials vote to drop john wayne s name from airport over racist remarks",
-      "observed": 1796166134.7497435
-    },
-    "36fd81fb257fc52793372d6f": {
-      "normalized": "channel 4 withdraws huw edwards documentary",
-      "observed": 1796166134.7497435
-    },
-    "9b4491ea46990d7a7e849d26": {
-      "normalized": "one person presumed dead in ventura county as storm causes flooding and prompts rescues throughout southern california live",
-      "observed": 1796166134.7497435
-    },
-    "f25b06187c4e859331068d8e": {
-      "normalized": "storm battering los angeles threatens tens of thousands of unhoused people",
-      "observed": 1796166134.7497435
-    },
     "e2463301b3b9753cea3f1160": {
       "normalized": "inside billionaire buffett s frugal lifestyle from mcdonald s breakfasts to modest cars",
       "observed": 1796234884.2785947
@@ -1098,6 +1030,62 @@
     "39c5defafd624a3fe5c1898f": {
       "normalized": "mps vote on spending 3bn on first stage of restoring parliament uk politics live",
       "observed": 1796759092.704811
+    },
+    "6182c5277c1a31678354454c": {
+      "normalized": "anthropic restricts new ai models over hacking fears as cyber security warnings grow",
+      "observed": 1796791314.5275693
+    },
+    "29fb1977cf372221f0d4511c": {
+      "normalized": "ferrari boss says controversial ev was launched in wrong colour",
+      "observed": 1796791314.5275693
+    },
+    "736cdd82018420e0f5644935": {
+      "normalized": "jensen huang spotlight hides bigger shift in u s china tech race",
+      "observed": 1796791314.5275693
+    },
+    "4e4bd4a72112c005c052abf6": {
+      "normalized": "samsung shares fall after 14 5 billion modexus buyout deal to expand ai cooling business",
+      "observed": 1796791314.5275693
+    },
+    "2d2a380263ab3d965bb0a32c": {
+      "normalized": "megaspeed executives reportedly linked to china spy agency as u s brings chip diversion charges",
+      "observed": 1796791314.5275693
+    },
+    "2d5679207e72cfa18a461868": {
+      "normalized": "australian man accused of murdering thai teenager to take stand after chaotic day in court",
+      "observed": 1796791314.5275693
+    },
+    "933f563b1bcb067dd74b383e": {
+      "normalized": "woolworths cyber attack customers refunded for online orders amid second data breach in a week",
+      "observed": 1796791314.5275693
+    },
+    "1d9e4dfcd12c82c3465fc523": {
+      "normalized": "tasmanian salmon farms granted emergency permit for florfenicol to manage disease",
+      "observed": 1796791314.5275693
+    },
+    "99d1bc1dfe673d53eec0edfa": {
+      "normalized": "nancy pelosi delivers clarion call for fellow democrats in farewell speech",
+      "observed": 1796791314.5275693
+    },
+    "94cd8b362aed90600f30460c": {
+      "normalized": "alexandria ocasio cortez senate run gets backing of prominent democrats as it happened",
+      "observed": 1796791314.5275693
+    },
+    "2d025c90e2cbc14474595af2": {
+      "normalized": "new white house press secretary urged republican voters in 2016 to stop trump now",
+      "observed": 1796791314.5275693
+    },
+    "a1e49dddb974f3767ee235bd": {
+      "normalized": "houthis hit saudi arabia s landmark kingdom tower in latest attack on riyadh",
+      "observed": 1796791314.5275693
+    },
+    "41b04f6eb83254899f803c69": {
+      "normalized": "alan jones s graphic texts about alleged victim s genitals were not just meaningless banter prosecutor says",
+      "observed": 1796791314.5275693
+    },
+    "0fb240783a61b6c8b10c6f0e": {
+      "normalized": "new zealand s vague plan to cut emissions is unlawful high court rules",
+      "observed": 1796791314.5275693
     }
   },
   "pending": []
