@@ -27,70 +27,6 @@
     }
   },
   "seen": {
-    "fb97d770b2f23a7186e4b4f6": {
-      "normalized": "jensen huang says ai chips were smuggled into china in bruising senate hearing",
-      "observed": 1796379190.9339025
-    },
-    "10c09b07ae98c917fc0bff36": {
-      "normalized": "uk growth forecast upgraded for next year by oecd",
-      "observed": 1796379190.9339025
-    },
-    "b1c1f40656714653ab807352": {
-      "normalized": "bitcoin hits two year low over ai encryption fears",
-      "observed": 1796379190.9339025
-    },
-    "c71beb22c1d09b2272144f93": {
-      "normalized": "five dead in serious incident at russian nuclear centre officials say",
-      "observed": 1796379190.9339025
-    },
-    "d53eff498136a033e5b935f2": {
-      "normalized": "from adidas to the un why mosaic art is fuelling a row between morocco and algeria",
-      "observed": 1796379190.9339025
-    },
-    "d52a43bc3d4d2311cc6a67ca": {
-      "normalized": "ai quantum computing and encryption security explained",
-      "observed": 1796379190.9339025
-    },
-    "7cf17384c375086d462e5406": {
-      "normalized": "neocloud stocks plunge as wsj reports openai fourth quarter revenue weakness",
-      "observed": 1796379190.9339025
-    },
-    "6fefdc13168eed80996241df": {
-      "normalized": "global economy to add 89 million net new jobs by 2032 but worker skills gap looms",
-      "observed": 1796379190.9339025
-    },
-    "b3c2ea89a80b5160924c5b22": {
-      "normalized": "riots linked to papua independence movement kill at least 62 in indonesia",
-      "observed": 1796379190.9339025
-    },
-    "2ec68afa2b77d36e04c56474": {
-      "normalized": "big build royal commission ex daniel andrews staffer describes sleazy lunch with cfmeu",
-      "observed": 1796379190.9339025
-    },
-    "3a5cbda0ee4d87160126e902": {
-      "normalized": "fears over openai missing revenue targets prompt tech sell off",
-      "observed": 1796379190.9339025
-    },
-    "edec70c7653ab98e0826e78a": {
-      "normalized": "number of youth mobility scheme places in uk for each eu country revealed",
-      "observed": 1796379190.9339025
-    },
-    "96cdc5aa1b208e7a68fec321": {
-      "normalized": "record rainfall in california triggers widespread flooding and mudslides",
-      "observed": 1796379190.9339025
-    },
-    "220d5800e144b5091d7535b0": {
-      "normalized": "five killed in fire at russian nuclear research centre",
-      "observed": 1796379190.9339025
-    },
-    "e2163d556579c4a401003c6a": {
-      "normalized": "i haven t been able to chew since august the pains of uk dentistry",
-      "observed": 1796379190.9339025
-    },
-    "b55a8daa5a78fc748cedca87": {
-      "normalized": "uk foreign secretary says russia s claims over fake phone call are ridiculous nonsense europe live",
-      "observed": 1796379190.9339025
-    },
     "b911abd460ee14bfb1bcd108": {
       "normalized": "race to find new home for town centre post office",
       "observed": 1796412257.844019
@@ -1122,6 +1058,82 @@
     "e9996c2ed353c37dc5e361e5": {
       "normalized": "house passes war powers act directing trump to withdraw us forces from iran conflict us politics live",
       "observed": 1796954210.8342645
+    },
+    "0cbb199e9e1ea81dbff1f1c1": {
+      "normalized": "children allowed to keep gold jewellery worth 28 000 found in german woods",
+      "observed": 1797011957.750481
+    },
+    "5febde91713679f9869f733d": {
+      "normalized": "at scene of kyiv car bomb attack that killed ukrainian military chiefs",
+      "observed": 1797011957.750481
+    },
+    "2187d1e97408fb3741014e18": {
+      "normalized": "what to know about the new us ban on popular hemp products",
+      "observed": 1797011957.750481
+    },
+    "6b737a3e1210d617ccf8e4c6": {
+      "normalized": "cyclone lashes maldives after triggering floods in sri lanka",
+      "observed": 1797011957.750481
+    },
+    "361c4350749d33c8586744c9": {
+      "normalized": "bill gates says cyberattacks will be happening every week as ai proliferates",
+      "observed": 1797011957.750481
+    },
+    "592b5462a9986b95794ab4db": {
+      "normalized": "price of supermarket christmas dinner slashed to 1 as chains accused of race to bottom",
+      "observed": 1797011957.750481
+    },
+    "b39327720cf950cacaa3891a": {
+      "normalized": "russian strike on ukraine bus kills 20 as senior general dies in kyiv car bombing",
+      "observed": 1797011957.750481
+    },
+    "bc0ae23d2e0d2ed71c6d0fd1": {
+      "normalized": "bird that has fathered up to 70 chicks becomes oldest tit on record in uk",
+      "observed": 1797011957.750481
+    },
+    "7ede64d34d9ded9953ef33e0": {
+      "normalized": "russian strikes on zaporizhzhia buses kill 25 as ukrainian general killed in kyiv as it happened",
+      "observed": 1797011957.750481
+    },
+    "28b2f581f0200d5c533b9fd7": {
+      "normalized": "william the conqueror s thigh bone to be unearthed for his 1 000th birthday",
+      "observed": 1797011957.750481
+    },
+    "66d291eeb3698a429ed1640d": {
+      "normalized": "states brace to pay bigger share of food aid as millions kicked off snap program",
+      "observed": 1797011957.750481
+    },
+    "a4fae6533d9d224118f5cd77": {
+      "normalized": "burnham faces growing calls within labour to delay bbc funding announcement",
+      "observed": 1797011957.750481
+    },
+    "60288e53bdfb0ad316dfcb41": {
+      "normalized": "germany s christian democrats vote to expel member for taking role under afd state leader",
+      "observed": 1797011957.750481
+    },
+    "c85221922369c031ff393ae5": {
+      "normalized": "a level and gcse exams could feature more multiple choice questions",
+      "observed": 1797011957.750481
+    },
+    "6f381778a08f2503de9e549f": {
+      "normalized": "elon musk building 64ft wall around data center campus after noise complaints reports",
+      "observed": 1797011957.750481
+    },
+    "1630f42e5234bb70a78bce61": {
+      "normalized": "b q wickes and travis perkins websites shut in apparent cyber attack",
+      "observed": 1797011957.750481
+    },
+    "5e0d602fd7bbc4b12e610a7a": {
+      "normalized": "federal ban on hemp derived products throws thc edibles and beverage industry into turmoil",
+      "observed": 1797011957.750481
+    },
+    "6cddd1814304b1c41e5fa862": {
+      "normalized": "us senate advances short term funding bill to avert government shutdown",
+      "observed": 1797011957.750481
+    },
+    "3fbb41ad1f01af4f108018be": {
+      "normalized": "senate races to pass funding bill ahead of government shutdown deadline farm bill passes house us politics live",
+      "observed": 1797011957.750481
     }
   },
   "pending": []
