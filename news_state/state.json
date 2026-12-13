@@ -27,66 +27,6 @@
     }
   },
   "seen": {
-    "d9249370f2cd014716751700": {
-      "normalized": "mixed emotions as bed poverty charity makes 20 000th delivery",
-      "observed": 1796546669.435454
-    },
-    "d4e9abd7807cf43f0629c6e2": {
-      "normalized": "two british men freed after 18 years in dubai prison",
-      "observed": 1796546669.435454
-    },
-    "e49c5e64c3f0b225e82d60f9": {
-      "normalized": "hamas military chief killed in overnight gaza strike says idf",
-      "observed": 1796546669.435454
-    },
-    "6c9f1ee200a816e713708558": {
-      "normalized": "ai is changing engineering s grunt work could that help solve its skills shortage",
-      "observed": 1796546669.435454
-    },
-    "19dfd98f0775f16d5e899fb0": {
-      "normalized": "from drugmakers to ivf clinics cyberattacks put sensitive patient data at risk",
-      "observed": 1796546669.435454
-    },
-    "fb48c197e6eb699d1587aa6d": {
-      "normalized": "uk s israel sanctions will not work pro palestinian experts warn ed miliband",
-      "observed": 1796546669.435454
-    },
-    "af169e2a34d3c4ba6ddf7c46": {
-      "normalized": "more than 1 5m meta accounts removed in first year of australia s under 16s social media ban company says",
-      "observed": 1796546669.435454
-    },
-    "52b6a70c1ed7e102e0e77954": {
-      "normalized": "fortnum mason boss vows to double down on absolutely critical diversity initiatives",
-      "observed": 1796546669.435454
-    },
-    "fd9b452f0e7a8eacd32d2559": {
-      "normalized": "heatwaves intensify in queensland and wa as bushfire risk spikes in australia s south east",
-      "observed": 1796546669.435454
-    },
-    "68b74baaf2b75a7a46723f67": {
-      "normalized": "uk prosecution of ousted myanmar ambassador undermines icj genocide ruling",
-      "observed": 1796546669.435454
-    },
-    "7c96043f9941c1937e202114": {
-      "normalized": "surfer in his 20s killed in suspected shark attack on nsw south coast",
-      "observed": 1796546669.435454
-    },
-    "037c57e328f1ba54a193a374": {
-      "normalized": "marlyne barrett chicago med actor dies at 48",
-      "observed": 1796546669.435454
-    },
-    "b831e5d379b48c279bffecc8": {
-      "normalized": "stab in the back sellers close shops on etsy in key christmas period over new ai policy",
-      "observed": 1796546669.435454
-    },
-    "1eea691b6917de997615b18b": {
-      "normalized": "it s a money making scheme campaigners welcome investigation into birmingham supported housing",
-      "observed": 1796546669.435454
-    },
-    "b7b1d587954943985a1c7ea0": {
-      "normalized": "you do not stand alone albanese addresses crowd gathered at sydney s bondi beach to honour terror attack victims",
-      "observed": 1796546669.435454
-    },
     "f181b136df0bcf4361733818": {
       "normalized": "democratic senate leader chuck schumer will not seek re election in 2028",
       "observed": 1796579285.54044
@@ -966,6 +906,50 @@
     "301df9653d8af356d1b3d92e": {
       "normalized": "huge blast at serbian explosives factory kills at least 11 people",
       "observed": 1797125399.758696
+    },
+    "734b2f5bb6f6b8f5ad104af6": {
+      "normalized": "is the us economy struggling or booming depends on your subway stop",
+      "observed": 1797173913.6641386
+    },
+    "6c81589b27cc5b21f81fa644": {
+      "normalized": "the rise and fall of uncle nearest inside the alleged fraud of the billion dollar whiskey brand",
+      "observed": 1797173913.6641386
+    },
+    "e2b8ce1059c770e924e855f1": {
+      "normalized": "reform apologises for attack on tory mp who missed eu vote to attend mother s funeral",
+      "observed": 1797173913.6641386
+    },
+    "4775083543a852142102182e": {
+      "normalized": "unions clash with business lobby over proposed talks on zero hours contract ban",
+      "observed": 1797173913.6641386
+    },
+    "5b7c251de390ebbf307a2a97": {
+      "normalized": "putin to join g20 by video link says kremlin as trump prepares to host miami summit",
+      "observed": 1797173913.6641386
+    },
+    "4d1dce401e849127bd1b9b1a": {
+      "normalized": "serbia begins three days of mourning after deadly blast at explosives factory",
+      "observed": 1797173913.6641386
+    },
+    "26b363cde1afe4a26ac4f31f": {
+      "normalized": "public inquiry orders new analysis of graphic images of afghans killed in sas raids",
+      "observed": 1797173913.6641386
+    },
+    "cbbe0f59e3c1973d0c9ab3db": {
+      "normalized": "trump s approval of 1m datacenters in space without environmental review is reckless experts say",
+      "observed": 1797173913.6641386
+    },
+    "bbfc9e97f99954e2a40701f4": {
+      "normalized": "violence and chants of death to arabs break out at israeli anti government protest",
+      "observed": 1797173913.6641386
+    },
+    "76ed8b399c92c8378ae04840": {
+      "normalized": "richer areas to take in more asylum seekers under burnham plan to tackle hmo britain",
+      "observed": 1797173913.6641386
+    },
+    "ce4092a97ab69acbbf73e3f5": {
+      "normalized": "death toll rises to 13 as serbia seeks causes of deadly blast at explosive factory latest updates",
+      "observed": 1797173913.6641386
     }
   },
   "pending": []
