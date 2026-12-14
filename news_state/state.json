@@ -27,102 +27,6 @@
     }
   },
   "seen": {
-    "f181b136df0bcf4361733818": {
-      "normalized": "democratic senate leader chuck schumer will not seek re election in 2028",
-      "observed": 1796579285.54044
-    },
-    "b6ff428abd7421cbf84f338b": {
-      "normalized": "new yorkers march to honour immigrant chef killed in subway attack",
-      "observed": 1796579285.54044
-    },
-    "fc151a1095528864e54aac02": {
-      "normalized": "iran says women can ride motorcycles but only if they wear a hijab",
-      "observed": 1796579285.54044
-    },
-    "b911b73e69efe70e5e2de1c0": {
-      "normalized": "dozens killed in attacks in nigerian plateau local group says",
-      "observed": 1796579285.54044
-    },
-    "8693b9b4165d974bc2f6e9f4": {
-      "normalized": "french presidential hopeful le pen joins italy s meloni for right wing festival",
-      "observed": 1796579285.54044
-    },
-    "e05c532dbedcd2c99e5b11d0": {
-      "normalized": "new york police search for man who punched one year old at brooklyn mall",
-      "observed": 1796579285.54044
-    },
-    "b130d439ab287e39b768867b": {
-      "normalized": "chuck schumer to retire in 2028 after bid to oust him as senate leader",
-      "observed": 1796579285.54044
-    },
-    "f23d44d1481771962d1a23c7": {
-      "normalized": "gulf mediators urge us democrats not to let iran think pressure is lifting",
-      "observed": 1796579285.54044
-    },
-    "fd25b697c2a3c49b188e984b": {
-      "normalized": "targeted neighbourhood recovery teams in england would stop billions in waste report says",
-      "observed": 1796579285.54044
-    },
-    "1b298ae4854493659fa7c3f9": {
-      "normalized": "nearly 5 million under tornado watch in us amid severe weather in south",
-      "observed": 1796579285.54044
-    },
-    "80220651d45844810737115e": {
-      "normalized": "dodging rounds and ditching impulse buys three ways to save in december",
-      "observed": 1796601959.919839
-    },
-    "7a6f409606db714567ee0695": {
-      "normalized": "watch destruction as tornadoes hit southern us states",
-      "observed": 1796601959.919839
-    },
-    "eb3e517efb675b7e1beb1182": {
-      "normalized": "eisenkot says he s ready to form israeli government",
-      "observed": 1796601959.919839
-    },
-    "ef520119985637ce0533faed": {
-      "normalized": "watch what hurdles remain before a new israeli government forms",
-      "observed": 1796601959.919839
-    },
-    "1d386ffb96ae8267a132afca": {
-      "normalized": "tories risk throwing grenade at uk eu relations with plan to leave echr says labour",
-      "observed": 1796601959.919839
-    },
-    "dbf70a26f63e844be44c87b4": {
-      "normalized": "uk s online creators risk losing audience trust by flouting ad rules report warns",
-      "observed": 1796601959.919839
-    },
-    "0bd042114775bda29fa92cba": {
-      "normalized": "naza how and where to watch the guardian s acclaimed gaza documentary",
-      "observed": 1796601959.919839
-    },
-    "c414347aeb276eb7895056e9": {
-      "normalized": "nhs s worst corridor care offenders to be named and shamed in effort to tackle crisis",
-      "observed": 1796601959.919839
-    },
-    "2e2cadf60743bd1b337f0d37": {
-      "normalized": "i see buildings fall like lightning named best british independent film",
-      "observed": 1796601959.919839
-    },
-    "7af4224bd6244909019a65e8": {
-      "normalized": "israel s eisenkot announces formation of new government to oust netanyahu as it happened",
-      "observed": 1796601959.919839
-    },
-    "a435d62d711c8614ef746a0e": {
-      "normalized": "f 16 fighter jet went down after incorrect targeting by us aircraft military says",
-      "observed": 1796601959.919839
-    },
-    "7da2e378335d4d601c7949f4": {
-      "normalized": "us military kills 2 in strike on alleged drug boat in caribbean",
-      "observed": 1796601959.919839
-    },
-    "4b26015948e0351bde01075d": {
-      "normalized": "last year it was the site of australia s worst terror attack this year bondi beach saw tears laughter and defiance",
-      "observed": 1796601959.919839
-    },
-    "a77cbb120b68dfe3b2b1f7d9": {
-      "normalized": "nsw man with possible ebola to be transported to biocontainment facility for testing",
-      "observed": 1796601959.919839
-    },
     "acd3563d46ccf1371a0788bb": {
       "normalized": "i save 10k a year in childcare by crossing the border",
       "observed": 1796630137.3184218
@@ -950,6 +854,54 @@
     "ce4092a97ab69acbbf73e3f5": {
       "normalized": "death toll rises to 13 as serbia seeks causes of deadly blast at explosive factory latest updates",
       "observed": 1797173913.6641386
+    },
+    "3c261650cbdc1c56f44d1e43": {
+      "normalized": "bp agrees 3 6bn deal to exit north sea after 60 years",
+      "observed": 1797226528.213254
+    },
+    "dc0b5ef0f0f2652785539d98": {
+      "normalized": "anthropic boss says we don t know how ai models work",
+      "observed": 1797226528.213254
+    },
+    "4d2337042f0186dc15b9c154": {
+      "normalized": "microsoft president warns lack of public trust could hold back ai innovation",
+      "observed": 1797226528.213254
+    },
+    "5643352c59a8f393339fce10": {
+      "normalized": "woman 32 allegedly linked to islamic state granted bail in sydney",
+      "observed": 1797226528.213254
+    },
+    "e283ca240105c07e07ace0c0": {
+      "normalized": "an insult traditional owners not told about plan to rename k gari to fraser island k gari",
+      "observed": 1797226528.213254
+    },
+    "8cd9e2281624e8ca0de45d42": {
+      "normalized": "woolworths suffers 180m hit after cyber attack as australia post stolen customer data offered for sale online",
+      "observed": 1797226528.213254
+    },
+    "b9a3be7547f2f2f5055c6ad4": {
+      "normalized": "china earthquake kills at least 39 as rescuers race to find survivors in sub zero temperatures",
+      "observed": 1797226528.213254
+    },
+    "44c9d585ab3e3d6e1a35f721": {
+      "normalized": "uk made munition apparently used in deadly saudi airstrike on yemen",
+      "observed": 1797226528.213254
+    },
+    "d7dfdf5a4b3c8de0adbeed56": {
+      "normalized": "human rights must not be afterthought in dealings with gulf states eu told",
+      "observed": 1797226528.213254
+    },
+    "041991ecd8cefcc2d791a15d": {
+      "normalized": "uk house prices could fall by 1 in 2027 rightmove says",
+      "observed": 1797226528.213254
+    },
+    "80569737af9e639c5f6bc4cd": {
+      "normalized": "gambling with our survival greens call for urgent ai controls as albanese meets with openai and anthropic",
+      "observed": 1797226528.213254
+    },
+    "2ee43cf53eef13cecf04781a": {
+      "normalized": "bondi anniversary latest updates minns says we can t go back to normal marles vows to rapidly deliver outcomes of antisemitism royal commission",
+      "observed": 1797226528.213254
     }
   },
   "pending": []
