@@ -27,78 +27,6 @@
     }
   },
   "seen": {
-    "376f2a1941818835da816848": {
-      "normalized": "can you trim your christmas food bill",
-      "observed": 1796890342.0005662
-    },
-    "345c0568ee323bb4bd3bcbd3": {
-      "normalized": "what jensen huang s 1 nvidia salary actually means",
-      "observed": 1796890342.0005662
-    },
-    "c4ec3ad68edbdceb43605f41": {
-      "normalized": "israeli parliament expected to approve new government with eisenkot replacing netanyahu as pm",
-      "observed": 1796890342.0005662
-    },
-    "a30705f04b87d2ef7d363086": {
-      "normalized": "gunmen kill teacher and abduct 25 students in nigeria school raid",
-      "observed": 1796890342.0005662
-    },
-    "0cf25c9ed2091c840edeba68": {
-      "normalized": "mamdani backed amazon delivery bill faces vote next week targeting tech giant s nyc network",
-      "observed": 1796890342.0005662
-    },
-    "ef39eddaf6487af22413cdcd": {
-      "normalized": "tsmc s november sales jump as ai chip demand stays strong",
-      "observed": 1796890342.0005662
-    },
-    "b46f8d349cb7062bd12d9ce5": {
-      "normalized": "machine speed defense fbi warns hackers can strike in under three hours as ai speeds up attacks",
-      "observed": 1796890342.0005662
-    },
-    "77622127040e7aafb532a082": {
-      "normalized": "former supermicro sales director sues alleging he was fired after flagging a china deal involving nvidia chips",
-      "observed": 1796890342.0005662
-    },
-    "5775741355cca85b33d9b10f": {
-      "normalized": "insane unusually close twin tropical storms straddle equator sending cyclone experts into a spin",
-      "observed": 1796890342.0005662
-    },
-    "745e17e789754a3360eee640": {
-      "normalized": "meet the toktokkie the fog basking beetle teaching researchers to harvest water",
-      "observed": 1796890342.0005662
-    },
-    "d52b500de2624c9c58232dbb": {
-      "normalized": "top retailers sold real ostrich feathers labelled as fake investigation finds",
-      "observed": 1796890342.0005662
-    },
-    "5103683d24e80805a9f236e5": {
-      "normalized": "uae tried to bully un investigator over link to arms smuggled into sudan",
-      "observed": 1796890342.0005662
-    },
-    "e9a8f34dd06245ae4eb3e54e": {
-      "normalized": "law firm flags class action over woolworths breach as hacking crisis expands as it happened",
-      "observed": 1796890342.0005662
-    },
-    "eea79e1eee1620318a2f4c3a": {
-      "normalized": "thursday briefing in one german state the far right afd is now in power what happens next",
-      "observed": 1796890342.0005662
-    },
-    "12383d7dc957c4160202ce7b": {
-      "normalized": "david attenborough working on first children s book about the real world",
-      "observed": 1796890342.0005662
-    },
-    "c4b78260715ef3c51d2c6665": {
-      "normalized": "salmon farms supplying uk supermarkets increase antibiotic use by 52",
-      "observed": 1796890342.0005662
-    },
-    "eddd7815a7a9600d98113194": {
-      "normalized": "sadiq khan launches pro london campaign to challenge trump s disinformation",
-      "observed": 1796890342.0005662
-    },
-    "f7606bfb0633e91a8848f294": {
-      "normalized": "bunnings becomes latest australian company hit by cyber attack as woolworths faces class action threat",
-      "observed": 1796890342.0005662
-    },
     "36502d9b8a819f974e8820a5": {
       "normalized": "drivers charged up to 12p more per litre for petrol in blackspots",
       "observed": 1796954210.8342645
@@ -942,6 +870,138 @@
     "dbd91502a35b6738fe1d6053": {
       "normalized": "russian attack on ukrainian museum destroys three priceless 18th century warships",
       "observed": 1797491201.9949462
+    },
+    "f03cc3e63748071df418e6a2": {
+      "normalized": "interest rates held at 4 in knife edge vote but february rise possible",
+      "observed": 1797516944.6800816
+    },
+    "609f611eacf77f3f5a21fb2c": {
+      "normalized": "staff and customers relieved budget retailer poundland saved",
+      "observed": 1797516944.6800816
+    },
+    "0a26cfe580167479ad9d2e9e": {
+      "normalized": "what s happening to uk interest rates and what does it mean for mortgages",
+      "observed": 1797516944.6800816
+    },
+    "97f04dccb74deccab6e82996": {
+      "normalized": "tiktok fined 1 9bn and told to stop addictive features",
+      "observed": 1797516944.6800816
+    },
+    "c68c35ec6dd1de8a824d42bc": {
+      "normalized": "poundland rescued in last minute deal that will save more than 10 000 jobs",
+      "observed": 1797516944.6800816
+    },
+    "6c3401e5daac2efdcd6d0653": {
+      "normalized": "sara duterte ousted as philippines vice president and banned from politics",
+      "observed": 1797516944.6800816
+    },
+    "9579d466c6433521b7b1a6e6": {
+      "normalized": "seven missing after fire breaks out on tanker off djibouti s coast",
+      "observed": 1797516944.6800816
+    },
+    "5823dcf8d9aab32f39494036": {
+      "normalized": "teacher fined for taping children s mouths in swedish preschool class",
+      "observed": 1797516944.6800816
+    },
+    "694f3342556ac49e563a6c35": {
+      "normalized": "congress to vote on overriding trump after he vetoes new epstein bill",
+      "observed": 1797516944.6800816
+    },
+    "8ef57227764358fbd2ab5d8e": {
+      "normalized": "tiktok fined 2 billion by eu over harmful addictive app design",
+      "observed": 1797516944.6800816
+    },
+    "11bff8090c1585e6dc472c1b": {
+      "normalized": "senate banking chair tim scott to ask lutnick if u s was too slow to stop advanced nvidia chips from reaching china",
+      "observed": 1797516944.6800816
+    },
+    "1bfc08dfe9cec09a7b694392": {
+      "normalized": "chip stocks rally ahead of lutnick s nvidia grilling",
+      "observed": 1797516944.6800816
+    },
+    "509fcdce5508a3d13dd49198": {
+      "normalized": "new york city council votes on delivery bill amazon has fought for months",
+      "observed": 1797516944.6800816
+    },
+    "f1222cd547f1b1df5be0b433": {
+      "normalized": "fired apple employees set up worker owned rival to company s genius bar",
+      "observed": 1797516944.6800816
+    },
+    "2526b477e378ecb4bf5112ea": {
+      "normalized": "tiktok hit with record 1 9bn eu fine over impact of slot machine like app",
+      "observed": 1797516944.6800816
+    },
+    "82a00c45ace947185ca0ea12": {
+      "normalized": "eu prosecutors raid madrid hq of far right vox party amid fraud inquiry",
+      "observed": 1797516944.6800816
+    },
+    "a4c3e3cdce596bee348eaea1": {
+      "normalized": "congress looks set to overturn trump s veto on more epstein disclosures first thing",
+      "observed": 1797516944.6800816
+    },
+    "1c7b2c94027fb94bb1060050": {
+      "normalized": "danish police seize seven reindeer from van and launch search for owner",
+      "observed": 1797516944.6800816
+    },
+    "2cef5afca2a5e2ea0353a3e8": {
+      "normalized": "lords to be scrapped and replaced with elected senate by 2030 under burnham s 10 year plan",
+      "observed": 1797516944.6800816
+    },
+    "bf288d460ed91b4ac5523988": {
+      "normalized": "bank of england leaves interest rates on hold at 4",
+      "observed": 1797516944.6800816
+    },
+    "c7b92485eb521743eb6bc0d1": {
+      "normalized": "totally intact shipwreck found in lake superior after nearly 150 years",
+      "observed": 1797516944.6800816
+    },
+    "cc104253553913e8f32eefb1": {
+      "normalized": "venezuela s nicolás maduro returns to us court to press immunity claim",
+      "observed": 1797516944.6800816
+    },
+    "97faaffcc3ef6b126cfc5e0a": {
+      "normalized": "hsbc prevents ai agents from accessing customer accounts",
+      "observed": 1797516944.6800816
+    },
+    "6d440e58b0017b332ff26d92": {
+      "normalized": "pennsylvania records two more measles deaths as outbreak worsens",
+      "observed": 1797516944.6800816
+    },
+    "cac03923447d55db4211f80c": {
+      "normalized": "conman who killed and dismembered friend jailed for at least 35 years",
+      "observed": 1797516944.6800816
+    },
+    "f9133b3c69007fbaa74050e3": {
+      "normalized": "harvey goldsmith concert promoter behind live aid and hundreds of major events dies aged 80",
+      "observed": 1797516944.6800816
+    },
+    "b14eb48de9882967fbcd9fdf": {
+      "normalized": "one nation candidate donated 400 000 to his own victorian election campaign but failed to win a seat",
+      "observed": 1797516944.6800816
+    },
+    "5164cb01717e66fc9105cc07": {
+      "normalized": "a disabled 13 year old has been locked in a brisbane house for 18 months queensland authorities have fought to keep him there",
+      "observed": 1797516944.6800816
+    },
+    "633bd7843b39b33689d52853": {
+      "normalized": "us forest service buys vast lake tahoe plot in landmark conservation deal",
+      "observed": 1797516944.6800816
+    },
+    "8b8872d78fdd9088159140b6": {
+      "normalized": "the uk and new zealand are telling people to stockpile essentials why isn t australia doing the same",
+      "observed": 1797516944.6800816
+    },
+    "c91548b927d215b21158990f": {
+      "normalized": "eu formalises 22nd sanctions package against russia as zelenskyy visits brussels europe live",
+      "observed": 1797516944.6800816
+    },
+    "a892c1eb84fb927adc94b7c8": {
+      "normalized": "house of lords to be replaced by indirectly elected senate says burnham as he sets out 10 year plan uk politics live",
+      "observed": 1797516944.6800816
+    },
+    "cb453596c76f4fd6e9d2026c": {
+      "normalized": "trump doubles down on his last minute veto of epstein bill as house moves toward override vote live",
+      "observed": 1797516944.6800816
     }
   },
   "pending": []
