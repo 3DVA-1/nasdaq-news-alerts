@@ -27,82 +27,6 @@
     }
   },
   "seen": {
-    "0cbb199e9e1ea81dbff1f1c1": {
-      "normalized": "children allowed to keep gold jewellery worth 28 000 found in german woods",
-      "observed": 1797011957.750481
-    },
-    "5febde91713679f9869f733d": {
-      "normalized": "at scene of kyiv car bomb attack that killed ukrainian military chiefs",
-      "observed": 1797011957.750481
-    },
-    "2187d1e97408fb3741014e18": {
-      "normalized": "what to know about the new us ban on popular hemp products",
-      "observed": 1797011957.750481
-    },
-    "6b737a3e1210d617ccf8e4c6": {
-      "normalized": "cyclone lashes maldives after triggering floods in sri lanka",
-      "observed": 1797011957.750481
-    },
-    "361c4350749d33c8586744c9": {
-      "normalized": "bill gates says cyberattacks will be happening every week as ai proliferates",
-      "observed": 1797011957.750481
-    },
-    "592b5462a9986b95794ab4db": {
-      "normalized": "price of supermarket christmas dinner slashed to 1 as chains accused of race to bottom",
-      "observed": 1797011957.750481
-    },
-    "b39327720cf950cacaa3891a": {
-      "normalized": "russian strike on ukraine bus kills 20 as senior general dies in kyiv car bombing",
-      "observed": 1797011957.750481
-    },
-    "bc0ae23d2e0d2ed71c6d0fd1": {
-      "normalized": "bird that has fathered up to 70 chicks becomes oldest tit on record in uk",
-      "observed": 1797011957.750481
-    },
-    "7ede64d34d9ded9953ef33e0": {
-      "normalized": "russian strikes on zaporizhzhia buses kill 25 as ukrainian general killed in kyiv as it happened",
-      "observed": 1797011957.750481
-    },
-    "28b2f581f0200d5c533b9fd7": {
-      "normalized": "william the conqueror s thigh bone to be unearthed for his 1 000th birthday",
-      "observed": 1797011957.750481
-    },
-    "66d291eeb3698a429ed1640d": {
-      "normalized": "states brace to pay bigger share of food aid as millions kicked off snap program",
-      "observed": 1797011957.750481
-    },
-    "a4fae6533d9d224118f5cd77": {
-      "normalized": "burnham faces growing calls within labour to delay bbc funding announcement",
-      "observed": 1797011957.750481
-    },
-    "60288e53bdfb0ad316dfcb41": {
-      "normalized": "germany s christian democrats vote to expel member for taking role under afd state leader",
-      "observed": 1797011957.750481
-    },
-    "c85221922369c031ff393ae5": {
-      "normalized": "a level and gcse exams could feature more multiple choice questions",
-      "observed": 1797011957.750481
-    },
-    "6f381778a08f2503de9e549f": {
-      "normalized": "elon musk building 64ft wall around data center campus after noise complaints reports",
-      "observed": 1797011957.750481
-    },
-    "1630f42e5234bb70a78bce61": {
-      "normalized": "b q wickes and travis perkins websites shut in apparent cyber attack",
-      "observed": 1797011957.750481
-    },
-    "5e0d602fd7bbc4b12e610a7a": {
-      "normalized": "federal ban on hemp derived products throws thc edibles and beverage industry into turmoil",
-      "observed": 1797011957.750481
-    },
-    "6cddd1814304b1c41e5fa862": {
-      "normalized": "us senate advances short term funding bill to avert government shutdown",
-      "observed": 1797011957.750481
-    },
-    "3fbb41ad1f01af4f108018be": {
-      "normalized": "senate races to pass funding bill ahead of government shutdown deadline farm bill passes house us politics live",
-      "observed": 1797011957.750481
-    },
     "cf932107d5ade560ef352189": {
       "normalized": "mechanics warn social media diy car repairs can be dangerous",
       "observed": 1797067457.2866328
@@ -1322,6 +1246,90 @@
     "f52aaf8b8eb6d917c6170c5b": {
       "normalized": "trump says he has nothing to hide as congress overrides veto on release of epstein files us politics live",
       "observed": 1797605837.0239213
+    },
+    "b5bb7a5e8bb4782f0c4573a4": {
+      "normalized": "ukraine strikes russian bridge to crimea russia says",
+      "observed": 1797622816.5962956
+    },
+    "0b8e8f424db18de3cf00403e": {
+      "normalized": "black man stopped by police nearly a dozen times wins landmark canada court case",
+      "observed": 1797622816.5962956
+    },
+    "693f5d3e7a4c8c4c5b9c9a91": {
+      "normalized": "commerce blacklists megaspeed indonesia dozens more entities after lutnick senate hearing",
+      "observed": 1797622816.5962956
+    },
+    "efc16a2dddb52a79a4551710": {
+      "normalized": "google launches gemini helium ai model that can cut coding costs",
+      "observed": 1797622816.5962956
+    },
+    "f273315918682491a01d7af0": {
+      "normalized": "ranulph fiennes s wife has lasting power of attorney suspended",
+      "observed": 1797622816.5962956
+    },
+    "73a6f0e1f1f6af551b98e483": {
+      "normalized": "gadi eisenkot accuses israeli far right of inciting racist violence after attacks on palestinians",
+      "observed": 1797622816.5962956
+    },
+    "9f4c92b410bc3e1bf276cdda": {
+      "normalized": "get on with delivering 5bn leeds tram rachel reeves tells ministers",
+      "observed": 1797622816.5962956
+    },
+    "a7bf6dd85840d1b84f1325bb": {
+      "normalized": "miliband warns us against renewing hostilities against iran",
+      "observed": 1797622816.5962956
+    },
+    "ef40eb43f1358ec37b186d1a": {
+      "normalized": "canada s top court cites racial profiling in forbidding arbitrary police stops",
+      "observed": 1797622816.5962956
+    },
+    "328a9da9aec38972d219ffc1": {
+      "normalized": "andy burnham stands his ground over plan to abolish lords despite charles s intervention",
+      "observed": 1797622816.5962956
+    },
+    "70c5a42fb835a80b1542a276": {
+      "normalized": "uk politics i sent 10 year plan to the king in advance says burnham as it happened",
+      "observed": 1797622816.5962956
+    },
+    "fd97b6cd8d3de97fb7e254f6": {
+      "normalized": "guardian publishes us government records on rfk jr s trip to samoa",
+      "observed": 1797622816.5962956
+    },
+    "4daee18b41f0d53acad06f53": {
+      "normalized": "glasgow indoor carnival evacuated after people injured on ride",
+      "observed": 1797622816.5962956
+    },
+    "8e64f2698fdd2e7de042e563": {
+      "normalized": "family of olivia kim quinn call for charges against off duty cbp officer who shot her",
+      "observed": 1797622816.5962956
+    },
+    "08639d7f6d0c169e160ed053": {
+      "normalized": "first showings of dune part three in china reportedly cancelled after dalai lama comment",
+      "observed": 1797622816.5962956
+    },
+    "ab88e6fe2d3f6bd47854ed4f": {
+      "normalized": "us brands nihilist manic murder cult as foreign terrorist organization",
+      "observed": 1797622816.5962956
+    },
+    "22448e94698472c3e797199a": {
+      "normalized": "first edition copy of copernicus s landmark 1543 book found 30 years after being stolen",
+      "observed": 1797622816.5962956
+    },
+    "8149e7e4b410c14c97111e80": {
+      "normalized": "eleven former officials sue trump administration for revoking security clearances",
+      "observed": 1797622816.5962956
+    },
+    "1e268350268239245e878a12": {
+      "normalized": "landslide kills 20 in peru as el niño continues to devastate latin america",
+      "observed": 1797622816.5962956
+    },
+    "74188e855e34767456962479": {
+      "normalized": "trump s epstein bill veto was worst thing he could have done for country party and himself says critic thomas massie us politics live",
+      "observed": 1797622816.5962956
+    },
+    "9afccb7fa5e0819a9c39d986": {
+      "normalized": "luigi mangione sentencing updates brian thompson s family gives emotional impact statements live",
+      "observed": 1797622816.5962956
     }
   },
   "pending": []
