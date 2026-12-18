@@ -27,74 +27,6 @@
     }
   },
   "seen": {
-    "36502d9b8a819f974e8820a5": {
-      "normalized": "drivers charged up to 12p more per litre for petrol in blackspots",
-      "observed": 1796954210.8342645
-    },
-    "88201e45138c18e9baf5a9d6": {
-      "normalized": "should you always go to work socials",
-      "observed": 1796954210.8342645
-    },
-    "ee9508171d6f3cd788124065": {
-      "normalized": "why packaging is becoming collectable",
-      "observed": 1796954210.8342645
-    },
-    "636013ced05e3d16e5129cdf": {
-      "normalized": "huang says nvidia will overhaul chip sales model amid smuggling concerns",
-      "observed": 1796954210.8342645
-    },
-    "e937f0c8d859cefb95d61576": {
-      "normalized": "netanyahu ousted as israel s pm after gadi eisenkot wins confidence vote",
-      "observed": 1796954210.8342645
-    },
-    "ecb455a3f44ac52822ca6aac": {
-      "normalized": "trump cyber director nominee kirsten davies says threat level greatest in history",
-      "observed": 1796954210.8342645
-    },
-    "78365f55537d8dad441077d7": {
-      "normalized": "jim cramer explains what drove thursday s sell off and why he sees a buying opportunity",
-      "observed": 1796954210.8342645
-    },
-    "3974c2ac8825a2b5c435041d": {
-      "normalized": "thomas markle meghan s father pleads not guilty to child sexual abuse material charges",
-      "observed": 1796954210.8342645
-    },
-    "eb707cc93c3157bcc232707f": {
-      "normalized": "healey refuses to pledge public sector pay rises in line with inflation next year",
-      "observed": 1796954210.8342645
-    },
-    "e4c2ed13e2457afa883c227c": {
-      "normalized": "jim chalmers announces myefo budget cuts to infrastructure ndis and home battery programs as part of 13bn in savings",
-      "observed": 1796954210.8342645
-    },
-    "885bfefe61f88e6bc2bfc2c1": {
-      "normalized": "us house passes fourth war powers resolution in effort to end iran war",
-      "observed": 1796954210.8342645
-    },
-    "0bed06ccf62ef30c905136b1": {
-      "normalized": "australian attorney general s department hit by cyber attack as woolworths remains offline",
-      "observed": 1796954210.8342645
-    },
-    "9fefb0bcb9e54dc3ba65b406": {
-      "normalized": "cost of palantir s nhs data contract triples to 570m",
-      "observed": 1796954210.8342645
-    },
-    "f617689ce03a3c342ed54d32": {
-      "normalized": "florida governor ron desantis crosses grim milestone of 50 executions in office",
-      "observed": 1796954210.8342645
-    },
-    "1e3ffc04705824c1f4b82853": {
-      "normalized": "world leaders welcome eisenkot s election as israeli prime minister after he ousts netanyahu in knesset vote live",
-      "observed": 1796954210.8342645
-    },
-    "0e14a0b98645dcc2d04d4430": {
-      "normalized": "australia cyber attacks live pm to address nation on hacking crisis that has spread to government latest news",
-      "observed": 1796954210.8342645
-    },
-    "e9996c2ed353c37dc5e361e5": {
-      "normalized": "house passes war powers act directing trump to withdraw us forces from iran conflict us politics live",
-      "observed": 1796954210.8342645
-    },
     "0cbb199e9e1ea81dbff1f1c1": {
       "normalized": "children allowed to keep gold jewellery worth 28 000 found in german woods",
       "observed": 1797011957.750481
@@ -1154,6 +1086,66 @@
     "d536195bfad7d301a6b0e6fe": {
       "normalized": "epstein survivors sue doj and todd blanche as bill becomes law trump doubles down on decision to veto live",
       "observed": 1797548456.415251
+    },
+    "961f5ca781de861de210dd7e": {
+      "normalized": "why some cyclists run red lights and what could stop them",
+      "observed": 1797559587.844963
+    },
+    "273412294413dffaffe55539": {
+      "normalized": "amazon versus walmart the race for faster delivery",
+      "observed": 1797559587.844963
+    },
+    "362c8c8e6e32cb35028f53a1": {
+      "normalized": "his death is still in my mind survivors recount horror of nigeria communal attacks",
+      "observed": 1797559587.844963
+    },
+    "474f55cbc8a8b74b46b7f604": {
+      "normalized": "chaos phase of cyber security is here how one ai tool is supercharging hacking",
+      "observed": 1797559587.844963
+    },
+    "bbf9467a9e799d3503efaad7": {
+      "normalized": "tragedy of a social media moderator in spain and her family s fight for justice",
+      "observed": 1797559587.844963
+    },
+    "df80b2c75abacd7fde16bf3a": {
+      "normalized": "analysis trump faces onslaught from congress in preview of what s to come",
+      "observed": 1797559587.844963
+    },
+    "edffc4b2e37a5ccb3656094a": {
+      "normalized": "board of peace and cairo sign deal to train new gaza police force in egypt",
+      "observed": 1797559587.844963
+    },
+    "b081eff3af6cbf730b7b6c49": {
+      "normalized": "jim cramer steer clear of these two rideshare stocks as robotaxi competition heats up",
+      "observed": 1797559587.844963
+    },
+    "4e91a2cb81cfbf87d7b14541": {
+      "normalized": "louisiana immigrant detention center failed to provide prenatal care federal watchdog finds",
+      "observed": 1797559587.844963
+    },
+    "7389362882c22fc3fb032c1c": {
+      "normalized": "coles urges christmas grocery shopping be done by monday amid fears over already stretched supply lines",
+      "observed": 1797559587.844963
+    },
+    "396b54d93f3beecadf745498": {
+      "normalized": "us to ban chinese car sales until at least 2042 if trump signs bill into law",
+      "observed": 1797559587.844963
+    },
+    "dff77c5fa2ce61140d256692": {
+      "normalized": "two iranian men jailed for spying on uk based journalists",
+      "observed": 1797559587.844963
+    },
+    "04e2f261f450e6eeba75c744": {
+      "normalized": "no reasonable basis to suggest intelligence failings led to bondi beach terror attack royal commission finds",
+      "observed": 1797559587.844963
+    },
+    "6045421f8db9b4e811dded25": {
+      "normalized": "gavin newsom to commute 166 death sentences while waiting for court ruling",
+      "observed": 1797559587.844963
+    },
+    "bf39a854c8c45e0d8a7af125": {
+      "normalized": "justin timberlake i was abused as a toddler by daycare centre pastor",
+      "observed": 1797559587.844963
     }
   },
   "pending": []
