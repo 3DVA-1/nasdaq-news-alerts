@@ -27,42 +27,6 @@
     }
   },
   "seen": {
-    "74931b2d7e2a9be02433b519": {
-      "normalized": "500 applications and no luck a top student s battle to find a job in china",
-      "observed": 1797125399.758696
-    },
-    "a0ca72fc6fed09669a39b68f": {
-      "normalized": "family of slain chef liang jie cai calls for unity as rallies honour him across us",
-      "observed": 1797125399.758696
-    },
-    "b86dc915208b46efb41b6916": {
-      "normalized": "it was never my intention to be patriarchal karan johar on kabhi khushi kabhie gham at 25",
-      "observed": 1797125399.758696
-    },
-    "97c72ac98ce4c5886f11805c": {
-      "normalized": "burnham pledges youth clubs libraries and green spaces for deprived english towns",
-      "observed": 1797125399.758696
-    },
-    "23f6962653234f4e19398027": {
-      "normalized": "two dead and three others critical after epik dance music festival in sydney",
-      "observed": 1797125399.758696
-    },
-    "823c6c74656f12106c6fb862": {
-      "normalized": "woolworths warns of pre christmas produce gaps as fallout from cyber attacks continues",
-      "observed": 1797125399.758696
-    },
-    "06decb8ba02f5d964247baf3": {
-      "normalized": "brother of security guard killed at milwaukee mosque that was my baby",
-      "observed": 1797125399.758696
-    },
-    "0c52357661cc2a6ce1147cff": {
-      "normalized": "jd vance warns ceos that growing economic inequality will lead to us socialism",
-      "observed": 1797125399.758696
-    },
-    "301df9653d8af356d1b3d92e": {
-      "normalized": "huge blast at serbian explosives factory kills at least 11 people",
-      "observed": 1797125399.758696
-    },
     "734b2f5bb6f6b8f5ad104af6": {
       "normalized": "is the us economy struggling or booming depends on your subway stop",
       "observed": 1797173913.6641386
@@ -1538,6 +1502,26 @@
     "b2e9ab9102fae6cc0dad14bb": {
       "normalized": "home affairs aldi kmart among latest affected by cyber attacks as australia braces for more",
       "observed": 1797727661.3669465
+    },
+    "f726b845514d76217c50c437": {
+      "normalized": "vance calls out hecklers as he s booed at conservative conference",
+      "observed": 1797746818.6711152
+    },
+    "88cb401d142713bdacb724ac": {
+      "normalized": "australia s home affairs department hit in latest wave of cyber attacks",
+      "observed": 1797746818.6711152
+    },
+    "6266988ee4aa5e9c9f3966a9": {
+      "normalized": "dozens injured as israel anti government protests turn violent",
+      "observed": 1797746818.6711152
+    },
+    "7eb22376b21bfb65a476f27e": {
+      "normalized": "prince william set to visit australia for first time in 13 years as sydney named earthshot prize host",
+      "observed": 1797746818.6711152
+    },
+    "a3ede0fbb2e081f34fda74e8": {
+      "normalized": "christmas flights cancelled as regional pilots battle qantas over pay and conditions",
+      "observed": 1797746818.6711152
     }
   },
   "pending": []
