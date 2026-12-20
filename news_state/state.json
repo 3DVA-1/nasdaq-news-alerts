@@ -27,50 +27,6 @@
     }
   },
   "seen": {
-    "734b2f5bb6f6b8f5ad104af6": {
-      "normalized": "is the us economy struggling or booming depends on your subway stop",
-      "observed": 1797173913.6641386
-    },
-    "6c81589b27cc5b21f81fa644": {
-      "normalized": "the rise and fall of uncle nearest inside the alleged fraud of the billion dollar whiskey brand",
-      "observed": 1797173913.6641386
-    },
-    "e2b8ce1059c770e924e855f1": {
-      "normalized": "reform apologises for attack on tory mp who missed eu vote to attend mother s funeral",
-      "observed": 1797173913.6641386
-    },
-    "4775083543a852142102182e": {
-      "normalized": "unions clash with business lobby over proposed talks on zero hours contract ban",
-      "observed": 1797173913.6641386
-    },
-    "5b7c251de390ebbf307a2a97": {
-      "normalized": "putin to join g20 by video link says kremlin as trump prepares to host miami summit",
-      "observed": 1797173913.6641386
-    },
-    "4d1dce401e849127bd1b9b1a": {
-      "normalized": "serbia begins three days of mourning after deadly blast at explosives factory",
-      "observed": 1797173913.6641386
-    },
-    "26b363cde1afe4a26ac4f31f": {
-      "normalized": "public inquiry orders new analysis of graphic images of afghans killed in sas raids",
-      "observed": 1797173913.6641386
-    },
-    "cbbe0f59e3c1973d0c9ab3db": {
-      "normalized": "trump s approval of 1m datacenters in space without environmental review is reckless experts say",
-      "observed": 1797173913.6641386
-    },
-    "bbfc9e97f99954e2a40701f4": {
-      "normalized": "violence and chants of death to arabs break out at israeli anti government protest",
-      "observed": 1797173913.6641386
-    },
-    "76ed8b399c92c8378ae04840": {
-      "normalized": "richer areas to take in more asylum seekers under burnham plan to tackle hmo britain",
-      "observed": 1797173913.6641386
-    },
-    "ce4092a97ab69acbbf73e3f5": {
-      "normalized": "death toll rises to 13 as serbia seeks causes of deadly blast at explosive factory latest updates",
-      "observed": 1797173913.6641386
-    },
     "3c261650cbdc1c56f44d1e43": {
       "normalized": "bp agrees 3 6bn deal to exit north sea after 60 years",
       "observed": 1797226528.213254
@@ -1558,6 +1514,46 @@
     "e98555e1a20b8b38709e2eda": {
       "normalized": "israel security minister accuses netanyahu of fuelling violence and chaos after protesters injure police latest updates",
       "observed": 1797768108.1439939
+    },
+    "354d3a9624e89989c4727e5a": {
+      "normalized": "fresh strikes on putin s crimean bridge halt rail traffic ukraine says",
+      "observed": 1797786729.9877326
+    },
+    "2bb5baf6c9ec600bde2daa7b": {
+      "normalized": "tens of thousands of hezbollah supporters stage mass protest in central beirut",
+      "observed": 1797786729.9877326
+    },
+    "00ba8aee52482adf5bc4b3bf": {
+      "normalized": "israeli pm eisenkot condemns violence at rightwing protests as 43 police injured",
+      "observed": 1797786729.9877326
+    },
+    "cb27d339b6509a2e88fc9871": {
+      "normalized": "christmas day temperatures in uk could hit 15c says met office",
+      "observed": 1797786729.9877326
+    },
+    "f80090fd490886dc23bf2acc": {
+      "normalized": "ukraine launches fresh attack on kerch bridge as russia europe tensions rise",
+      "observed": 1797786729.9877326
+    },
+    "72bcf567bbeccd340cbc7f14": {
+      "normalized": "haley stevens says she would consider working for trump despite being a democrat",
+      "observed": 1797786729.9877326
+    },
+    "22561e519ae2b6832e28cae6": {
+      "normalized": "thousands of jaguar owners face ev charging limit over battery fire fears",
+      "observed": 1797786729.9877326
+    },
+    "b172b65ed3a76ca1aa13a074": {
+      "normalized": "israel security minister accuses netanyahu of inciting hatred against police amid anti government protests as it happened",
+      "observed": 1797786729.9877326
+    },
+    "005a7140ef197a9786832a2b": {
+      "normalized": "ranulph fiennes stepson calls for overhaul of power of attorney system",
+      "observed": 1797786729.9877326
+    },
+    "dadc25503f8c9c8adf327a4f": {
+      "normalized": "trump says us report on election fraud and foreign interference submitted",
+      "observed": 1797786729.9877326
     }
   },
   "pending": []
