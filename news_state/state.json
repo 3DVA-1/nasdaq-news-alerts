@@ -27,54 +27,6 @@
     }
   },
   "seen": {
-    "3c261650cbdc1c56f44d1e43": {
-      "normalized": "bp agrees 3 6bn deal to exit north sea after 60 years",
-      "observed": 1797226528.213254
-    },
-    "dc0b5ef0f0f2652785539d98": {
-      "normalized": "anthropic boss says we don t know how ai models work",
-      "observed": 1797226528.213254
-    },
-    "4d2337042f0186dc15b9c154": {
-      "normalized": "microsoft president warns lack of public trust could hold back ai innovation",
-      "observed": 1797226528.213254
-    },
-    "5643352c59a8f393339fce10": {
-      "normalized": "woman 32 allegedly linked to islamic state granted bail in sydney",
-      "observed": 1797226528.213254
-    },
-    "e283ca240105c07e07ace0c0": {
-      "normalized": "an insult traditional owners not told about plan to rename k gari to fraser island k gari",
-      "observed": 1797226528.213254
-    },
-    "8cd9e2281624e8ca0de45d42": {
-      "normalized": "woolworths suffers 180m hit after cyber attack as australia post stolen customer data offered for sale online",
-      "observed": 1797226528.213254
-    },
-    "b9a3be7547f2f2f5055c6ad4": {
-      "normalized": "china earthquake kills at least 39 as rescuers race to find survivors in sub zero temperatures",
-      "observed": 1797226528.213254
-    },
-    "44c9d585ab3e3d6e1a35f721": {
-      "normalized": "uk made munition apparently used in deadly saudi airstrike on yemen",
-      "observed": 1797226528.213254
-    },
-    "d7dfdf5a4b3c8de0adbeed56": {
-      "normalized": "human rights must not be afterthought in dealings with gulf states eu told",
-      "observed": 1797226528.213254
-    },
-    "041991ecd8cefcc2d791a15d": {
-      "normalized": "uk house prices could fall by 1 in 2027 rightmove says",
-      "observed": 1797226528.213254
-    },
-    "80569737af9e639c5f6bc4cd": {
-      "normalized": "gambling with our survival greens call for urgent ai controls as albanese meets with openai and anthropic",
-      "observed": 1797226528.213254
-    },
-    "2ee43cf53eef13cecf04781a": {
-      "normalized": "bondi anniversary latest updates minns says we can t go back to normal marles vows to rapidly deliver outcomes of antisemitism royal commission",
-      "observed": 1797226528.213254
-    },
     "070ab48094b57fa1532de99d": {
       "normalized": "morocco appoints first ambassador to israel after eisenkot becomes pm",
       "observed": 1797290450.492252
@@ -1606,6 +1558,58 @@
     "13e5e0cec0e3a85f3b5d2485": {
       "normalized": "christmas pudding rises to the occasion as lighter options get their just deserts",
       "observed": 1797812457.8184476
+    },
+    "7d595cdbaf04fd03a5ca9b18": {
+      "normalized": "hundreds given free meals at christmas event",
+      "observed": 1797833485.2200866
+    },
+    "b9caf51b44483e76477e53fd": {
+      "normalized": "thai police launch trafficking probe as 240 foreigners found on islands",
+      "observed": 1797833485.2200866
+    },
+    "59fab6e8a9ea0d8ce580dc6c": {
+      "normalized": "nvidia customer megaspeed could face further action in singapore",
+      "observed": 1797833485.2200866
+    },
+    "4c43662a687f78219589ed01": {
+      "normalized": "frankie valli frontman with vocal group the four seasons dies aged 92",
+      "observed": 1797833485.2200866
+    },
+    "8f487a8f41156f44160255ff": {
+      "normalized": "extremely serious anglo american mine still spilling contaminated water into chile river official says",
+      "observed": 1797833485.2200866
+    },
+    "17dba43b5c2c3942b6b216e9": {
+      "normalized": "disgraceful uk researchers condemn new residency rules as threat to science",
+      "observed": 1797833485.2200866
+    },
+    "b400341de8eae5c59a8e25fd": {
+      "normalized": "medicine supply crisis putting patients at risk in england pharmacists warn",
+      "observed": 1797833485.2200866
+    },
+    "18346c5b27b5d01a5589aa98": {
+      "normalized": "what s the latest on the woolworths cyber attack and how is coles coping with pre christmas demand",
+      "observed": 1797833485.2200866
+    },
+    "eb3163b769ef2e9a903b397d": {
+      "normalized": "china confirms first mers virus cases since 2015 including one death",
+      "observed": 1797833485.2200866
+    },
+    "d56f201bef9951066f38151b": {
+      "normalized": "in kyiv the show goes on ukrainian ballet offers hope on christmas eve",
+      "observed": 1797833485.2200866
+    },
+    "57ff5adc4ed73f7e5ca9666a": {
+      "normalized": "drivers in great britain given right to challenge rip off private parking fines",
+      "observed": 1797833485.2200866
+    },
+    "2533731111c133f2f7d5f23a": {
+      "normalized": "frontline staff cast doubt on viability of andy burnham s rough sleeper pledge",
+      "observed": 1797833485.2200866
+    },
+    "bcd914d7a93622c513123614": {
+      "normalized": "blaring youtube shorts and conversations on loudspeaker australians are fed up with poor public transport etiquette",
+      "observed": 1797833485.2200866
     }
   },
   "pending": []
