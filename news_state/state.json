@@ -27,58 +27,6 @@
     }
   },
   "seen": {
-    "070ab48094b57fa1532de99d": {
-      "normalized": "morocco appoints first ambassador to israel after eisenkot becomes pm",
-      "observed": 1797290450.492252
-    },
-    "a055efc2833fbeb6152795cf": {
-      "normalized": "teenager pleads not guilty to murder of chef in new york subway attack",
-      "observed": 1797290450.492252
-    },
-    "d37dd948b3a9f3f1333f4f6e": {
-      "normalized": "bp announces 3 6bn deal to exit north sea after more than 60 years",
-      "observed": 1797290450.492252
-    },
-    "fe26db29dbd790384c23610c": {
-      "normalized": "it needs to end now albanese joins chorus of g20 leaders demanding putin stop ukraine war",
-      "observed": 1797290450.492252
-    },
-    "ac7dd4a426cecf5cc349c75b": {
-      "normalized": "eight states sue trump administration over 1 1bn deal to cancel offshore wind lease",
-      "observed": 1797290450.492252
-    },
-    "2513987e9ce7f00c5a67a877": {
-      "normalized": "two people dead after hostage standoff and police shooting in san francisco",
-      "observed": 1797290450.492252
-    },
-    "fc71337e1dda98eec9606563": {
-      "normalized": "hacking of woolworths and other businesses in australia your cyber attack questions answered",
-      "observed": 1797290450.492252
-    },
-    "3a1409c931456de646ed61c1": {
-      "normalized": "morocco appoints first ambassador to israel to deepen ties",
-      "observed": 1797290450.492252
-    },
-    "4cf10449acd17aca437e14cf": {
-      "normalized": "burnham begins push for g20 deal on ai but says getting us and china onboard will be challenge",
-      "observed": 1797290450.492252
-    },
-    "01b9f021df7864115f0fdc41": {
-      "normalized": "g20 live updates trump says it takes two to tango on ending russia ukraine war as zelenskyy thanks kyiv s allies",
-      "observed": 1797290450.492252
-    },
-    "e34c820f3d9218c9ce5adf68": {
-      "normalized": "we are devastated texas plaintiffs in ten commandments in schools case condemn us supreme court decision live",
-      "observed": 1797290450.492252
-    },
-    "663c762a734d37fdd13af9af": {
-      "normalized": "caesareans under general anaesthetic 60 more likely in deprived areas",
-      "observed": 1797290450.492252
-    },
-    "62bbd296aed9a88daa17252c": {
-      "normalized": "rogue pilot who dropped leaflets over cuba located and arrested in florida",
-      "observed": 1797290450.492252
-    },
     "325dcd490e24323f93685c2d": {
       "normalized": "tesla s self driving system approved for whole of eu",
       "observed": 1797353972.341032
@@ -1778,6 +1726,22 @@
     "81237e6042e2536b34c41d59": {
       "normalized": "us lawmakers celebrate overwhelming passage of ai chip export bill as trump s support for measure uncertain live",
       "observed": 1797893897.5151455
+    },
+    "64d0324a85d40f406e1de840": {
+      "normalized": "us passes bill to ban prediction market bets on death and war",
+      "observed": 1797911412.8360133
+    },
+    "a4cab6b041d71aba252d7bb3": {
+      "normalized": "thousands without power in northwest us as winter storm threatens christmas travel",
+      "observed": 1797911412.8360133
+    },
+    "931ca04a724283cebbd136c6": {
+      "normalized": "sydney swans players foreshadow defamation action against sexual assault accusers and their lawyers",
+      "observed": 1797911412.8360133
+    },
+    "5142f1bec44eec6735c3f01c": {
+      "normalized": "emergency bushfire warnings near ballarat as power cut for 11 000 in south australia amid catastrophic conditions",
+      "observed": 1797911412.8360133
     }
   },
   "pending": []
