@@ -27,122 +27,6 @@
     }
   },
   "seen": {
-    "871cd3a8369fb35dc1192f92": {
-      "normalized": "two arrested in fraud investigation at evri",
-      "observed": 1797447095.2997446
-    },
-    "0f7924c6e3aa14e986b69fdd": {
-      "normalized": "new bbc licence fee plan for every household set out by nandy",
-      "observed": 1797447095.2997446
-    },
-    "0958e32be3bba3c0258b1cbc": {
-      "normalized": "us states sue openai anthropic and google to stop ultrahazardous ai",
-      "observed": 1797447095.2997446
-    },
-    "0b1947b847b5083349a775f7": {
-      "normalized": "israel pm condemns racist attacks on arabs at anti government protest",
-      "observed": 1797447095.2997446
-    },
-    "4ca3a78f1673e53ceddca832": {
-      "normalized": "us supreme court agrees to hear trump s appeal in e jean carroll case",
-      "observed": 1797447095.2997446
-    },
-    "d1fb962dceb1b95747f91e24": {
-      "normalized": "cuba says it is releasing more than 700 prisoners ahead of christmas",
-      "observed": 1797447095.2997446
-    },
-    "1448c3faa06351d30a41bdf1": {
-      "normalized": "florida couple charged after pet raccoon kills baby at nursery",
-      "observed": 1797447095.2997446
-    },
-    "119f0e66cf25ed5583dd7ec4": {
-      "normalized": "two un peacekeepers killed by israeli artillery in southern syria guterres says",
-      "observed": 1797447095.2997446
-    },
-    "00b5b3c00e01183a43f6a5fe": {
-      "normalized": "us prosecutors re file child sex abuse charges against actor timothy busfield",
-      "observed": 1797447095.2997446
-    },
-    "fba00eb2cca72bb7456cec26": {
-      "normalized": "samsung ups texas investment to 133 billion will build three more chip fabs",
-      "observed": 1797447095.2997446
-    },
-    "1df6570229b07b63e86b14b1": {
-      "normalized": "google launches its most powerful cyber ai model as rival labs weigh hacking risks",
-      "observed": 1797447095.2997446
-    },
-    "2e3a4a771fc93ddf6ed4cff0": {
-      "normalized": "apple announces 8 5 billion deal with micron for memory",
-      "observed": 1797447095.2997446
-    },
-    "1347530f04123b1c95e44750": {
-      "normalized": "200 million worth of nvidia chips found in stolen tractor trailers in california",
-      "observed": 1797447095.2997446
-    },
-    "883c15b4affcb5bfee0894fd": {
-      "normalized": "trump made a fortune in crypto now billions in family wealth are evaporating",
-      "observed": 1797447095.2997446
-    },
-    "235e25f6761ae5df3161a1af": {
-      "normalized": "anthropic openai meta spacex alphabet sued by four states over safety concerns",
-      "observed": 1797447095.2997446
-    },
-    "64fb22d114a17aa70b87377f": {
-      "normalized": "jeffries releases ai bill of rights laying out democrats plan to regulate the technology",
-      "observed": 1797447095.2997446
-    },
-    "2ab27767217c19b0c5a4f874": {
-      "normalized": "supreme court to review 83m verdict that trump defamed e jean carroll",
-      "observed": 1797447095.2997446
-    },
-    "a53b87c611018be5212dc199": {
-      "normalized": "uk diplomats call for release of un report on uae s role in sudan civil war",
-      "observed": 1797447095.2997446
-    },
-    "c7afd127e6fdcf5c31743243": {
-      "normalized": "bread products recalled in 12 us states over aluminum contamination fears",
-      "observed": 1797447095.2997446
-    },
-    "2ddc01b291378f3060c6d8dd": {
-      "normalized": "israel inadvertently kills two un peacekeepers in strike in southern syria",
-      "observed": 1797447095.2997446
-    },
-    "7f9fcbc05606beb16cc08b92": {
-      "normalized": "chipotle to ditch teflon grills and cookware after social media backlash",
-      "observed": 1797447095.2997446
-    },
-    "47e8efe59856cab07ab9d83b": {
-      "normalized": "swedish teacher fined for taping shut mouths of six year old pupils",
-      "observed": 1797447095.2997446
-    },
-    "987fb64ca75bc00142add6c7": {
-      "normalized": "us homebuilders confidence falls to 15 year low in warning for 2027 economy",
-      "observed": 1797447095.2997446
-    },
-    "9cc7940b4de128b1695c1556": {
-      "normalized": "the range homebase and wilko hit by cybersecurity incident",
-      "observed": 1797447095.2997446
-    },
-    "692a2746db1b213809a8edaa": {
-      "normalized": "terrorist who plotted to behead soldier and attack royals jailed for 20 years",
-      "observed": 1797447095.2997446
-    },
-    "9af1d8137fde7047bd5cf488": {
-      "normalized": "two arrests in leeds as serious fraud office investigates courier firm evri",
-      "observed": 1797447095.2997446
-    },
-    "f8c55a086028d793997bede1": {
-      "normalized": "former labour mp found guilty of sexually assaulting parliament staff member",
-      "observed": 1797447095.2997446
-    },
-    "375194d4109e3bc60205c948": {
-      "normalized": "us justice department accuses major banks of debanking trump and businesses aligned with president live",
-      "observed": 1797447095.2997446
-    },
-    "b22ffa226b0e6af028590086": {
-      "normalized": "bbc scrambles to work out if it will be better off with new 150 universal licence fee",
-      "observed": 1797447095.2997446
-    },
     "9e1c6c314a3a97235a0ce2ab": {
       "normalized": "burnham to unveil 10 year plan to put power back into people s hands",
       "observed": 1797468764.5812657
@@ -1962,6 +1846,58 @@
     "aea0a4fb0591e049a46e60ec": {
       "normalized": "woman arrested after two alleged bleach attacks on new york subway",
       "observed": 1798048284.826247
+    },
+    "7dfc63594d5472d62aafdd90": {
+      "normalized": "severe weather sweeps across us on busiest travel day before christmas",
+      "observed": 1798066171.9741209
+    },
+    "8e2c98ff60349174bb013c96": {
+      "normalized": "bitcoin s four year cycle faces a major test in 2027 as rate hikes quantum concerns challenge institutional demand",
+      "observed": 1798066171.9741209
+    },
+    "b731688287314f80d0fe6796": {
+      "normalized": "altimeter s gerstner got back into buying nvidia and coreweave after stocks got too cheap to ignore",
+      "observed": 1798066171.9741209
+    },
+    "56868107301d01826650250f": {
+      "normalized": "spacex says it found extensive unauthorized drone use by ukraine after starlink speed limits",
+      "observed": 1798066171.9741209
+    },
+    "8d29e6e8fb38b1e780113059": {
+      "normalized": "u s china extend trade truce by six months as trump weighs ai chip export bill",
+      "observed": 1798066171.9741209
+    },
+    "e8695f9ad700dd939acdda07": {
+      "normalized": "farage says tax authorities are all over him prompting fresh speculation of hmrc investigation",
+      "observed": 1798066171.9741209
+    },
+    "c552468b0ce2593fb22f8d60": {
+      "normalized": "top uae official offloads 49 stake in trump family s world liberty financial",
+      "observed": 1798066171.9741209
+    },
+    "96951682f46063f3fd229cff": {
+      "normalized": "trump administration blocked from deporting somali immigrants admitted as refugees",
+      "observed": 1798066171.9741209
+    },
+    "398582a61f4da5bc75d392df": {
+      "normalized": "ice fires immigration agent who fatally shot colombian man in maine",
+      "observed": 1798066171.9741209
+    },
+    "22f06b1aefa3b2f95639961f": {
+      "normalized": "democratic senators call on eisenkot to lift ban on medical evacuation for ill palestinians",
+      "observed": 1798066171.9741209
+    },
+    "bb50b856dd25eb82e068cb4b": {
+      "normalized": "millions in california brace for king tides and flooding amid cold snap",
+      "observed": 1798066171.9741209
+    },
+    "87f3f544f016f94264ecfa44": {
+      "normalized": "sydney on track for coolest christmas in more than a decade as heatwave gives way to severe storms",
+      "observed": 1798066171.9741209
+    },
+    "6ee8a99260b2d885941fdf11": {
+      "normalized": "ohio governor calls for sweeping changes to child protection services",
+      "observed": 1798066171.9741209
     }
   },
   "pending": []
