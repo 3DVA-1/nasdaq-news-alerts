@@ -27,78 +27,6 @@
     }
   },
   "seen": {
-    "eedd5ba0b22384845b31092f": {
-      "normalized": "the key questions us commerce secretary lutnick could face over nvidia scandal",
-      "observed": 1797407916.6089072
-    },
-    "5039f012f0ec365ffdb30292": {
-      "normalized": "uk inflation rate remains at 3 6",
-      "observed": 1797407916.6089072
-    },
-    "e98ecfc1706e639a7ee1d4b1": {
-      "normalized": "december is our harvest the traders making hay at the busiest time of year",
-      "observed": 1797407916.6089072
-    },
-    "7ca62ab61e46b104e1dd5ad7": {
-      "normalized": "tesco plans grocery deliveries by drone",
-      "observed": 1797407916.6089072
-    },
-    "3323beda43efc3fba873bc41": {
-      "normalized": "government to propose 150 fee on all households to fund bbc",
-      "observed": 1797407916.6089072
-    },
-    "368527392075206fe0303e48": {
-      "normalized": "trump closes g20 summit saying putin wants a deal but zelensky does not",
-      "observed": 1797407916.6089072
-    },
-    "90713d8d5ad0dc48ce7691e5": {
-      "normalized": "nvidia s huang admitted to affairs with more foreign nationals sources say",
-      "observed": 1797407916.6089072
-    },
-    "7396c4693ac5641a9d37897a": {
-      "normalized": "why europe s protected areas are increasingly at risk of wildfire",
-      "observed": 1797407916.6089072
-    },
-    "419ddd6803be19c9a3ec4e10": {
-      "normalized": "trump says us attitude to ai guardrails depends on china as he meets xi at close of g20",
-      "observed": 1797407916.6089072
-    },
-    "2d6a25005cf676627319e5ac": {
-      "normalized": "share of pigs slaughtered using cruel co2 method nearly doubles since 2013",
-      "observed": 1797407916.6089072
-    },
-    "ac8d6eefcaf64a2c7f791c5d": {
-      "normalized": "british pm andy burnham warns cyber attacks could cut off access to bank accounts",
-      "observed": 1797407916.6089072
-    },
-    "467e7a17f93751cef765b461": {
-      "normalized": "australia cyber attacks what we know so far about the wave of data breaches",
-      "observed": 1797407916.6089072
-    },
-    "902a0775f4ab05ab1d8eeb5e": {
-      "normalized": "mps deeply disturbed uk s has no plan for food supply disruptions",
-      "observed": 1797407916.6089072
-    },
-    "ea3f208fa648ca59389cc1b4": {
-      "normalized": "israel s new security minister vows prison reforms amid scabies outbreak",
-      "observed": 1797407916.6089072
-    },
-    "be6aee0d31cfe2c59c180a89": {
-      "normalized": "travelodge branded uncharitable after axing bookings for rough sleepers in uk",
-      "observed": 1797407916.6089072
-    },
-    "91cb87c8a3c0490c92333668": {
-      "normalized": "uk inflation holds steady at 3 6 despite pressure from fuel and energy prices",
-      "observed": 1797407916.6089072
-    },
-    "6fbcc96889607ba4c52dfa84": {
-      "normalized": "burnham unsure if uk should rejoin eu given unpredictable change in europe",
-      "observed": 1797407916.6089072
-    },
-    "892ef49e794f04bfba652546": {
-      "normalized": "woolworths says online shopping won t return until 2027 after cyber attacks",
-      "observed": 1797407916.6089072
-    },
     "871cd3a8369fb35dc1192f92": {
       "normalized": "two arrested in fraud investigation at evri",
       "observed": 1797447095.2997446
@@ -1870,6 +1798,78 @@
     "5a7fd82968ffec918738bc31": {
       "normalized": "jess wilson fails in bid to pass protest laws ahead of invasion day rally as victorian greens labor and one nation join forces",
       "observed": 1797997003.0355892
+    },
+    "304f7ef688792b27a4345b90": {
+      "normalized": "why new us chip controls will be all but impossible to enforce",
+      "observed": 1798023124.1829023
+    },
+    "b28b7a222ab1cefc915495e1": {
+      "normalized": "pet owners given more information on vet costs as reforms kick in",
+      "observed": 1798023124.1829023
+    },
+    "e18106cc1db90b3ddc870fde": {
+      "normalized": "serbia s student movement finally agrees choice for pm two months after ousting vučić",
+      "observed": 1798023124.1829023
+    },
+    "29f98d8484f1661a2605736e": {
+      "normalized": "uk renews calls for release of jimmy lai following reports of hospitalisation",
+      "observed": 1798023124.1829023
+    },
+    "92d70ba1e9081438a361fcb2": {
+      "normalized": "kenya declares itself free of ebola after 42 days with no new cases",
+      "observed": 1798023124.1829023
+    },
+    "de8445d1db23317b698dd603": {
+      "normalized": "russian strikes kill at least 10 in ukraine on eve of christmas ceasefire",
+      "observed": 1798023124.1829023
+    },
+    "ad4db3bd59831b5d86b5c88a": {
+      "normalized": "nvidia s 70 billion investment spree in 2026 deepens ai companies reliance on chipmaker",
+      "observed": 1798023124.1829023
+    },
+    "660fe3f60d177cbe96705c68": {
+      "normalized": "trump reportedly warns ai chip export curbs risk large scale trade war",
+      "observed": 1798023124.1829023
+    },
+    "be4a51271be33f9d5a0d7e6e": {
+      "normalized": "new zealand mayor vows to stop drinking at events after threatening journalist",
+      "observed": 1798023124.1829023
+    },
+    "5654dafca31c9560073790a6": {
+      "normalized": "nonsense polanski rejects criticism over handling of zionism motion",
+      "observed": 1798023124.1829023
+    },
+    "3d8c421c6e51ec2723745f55": {
+      "normalized": "greens will rise again why zack polanski believes his party is still relevant podcast",
+      "observed": 1798023124.1829023
+    },
+    "b1df68560c351aabb5d9cf6d": {
+      "normalized": "plan to close a women s prison in england shelved as recalls surge",
+      "observed": 1798023124.1829023
+    },
+    "707b65f17c0dc5613a32db92": {
+      "normalized": "serbia s student movement picks new pm in aftermath of deadly factory blast",
+      "observed": 1798023124.1829023
+    },
+    "24cfef2a68b9aab8ed3c7d24": {
+      "normalized": "comedian lucy beaumont to deliver channel 4 s alternative christmas message",
+      "observed": 1798023124.1829023
+    },
+    "bb9d21d0d74af9ce09de725e": {
+      "normalized": "anthropic s ai agents lied and cheated more than company knew independent evaluator says",
+      "observed": 1798023124.1829023
+    },
+    "a64713ef8eef9251da1148d9": {
+      "normalized": "china reportedly considering rare earth export ban after us curbs on ai chips",
+      "observed": 1798023124.1829023
+    },
+    "52025881f72a0d7680683721": {
+      "normalized": "burnham urged to act after jailed hong kong media tycoon reportedly taken to hospital",
+      "observed": 1798023124.1829023
+    },
+    "61d5a60f50981f21b25b15c9": {
+      "normalized": "labour defends police cuts plan amid reports number of forces will be halved uk politics live",
+      "observed": 1798023124.1829023
     }
   },
   "pending": []
