@@ -27,82 +27,6 @@
     }
   },
   "seen": {
-    "be25eff5a57529226e8196fa": {
-      "normalized": "the moment i realised i couldn t feed my family",
-      "observed": 1797491201.9949462
-    },
-    "bedbdf808fd8b4adf40734a3": {
-      "normalized": "rising food prices deepen pressure on families",
-      "observed": 1797491201.9949462
-    },
-    "6abac3a25bbbb273add4242c": {
-      "normalized": "india and eu sign mother of all deals as trump reshapes global trade",
-      "observed": 1797491201.9949462
-    },
-    "780b414efd484c74f7398289": {
-      "normalized": "life saver soft play centres close as costs rise",
-      "observed": 1797491201.9949462
-    },
-    "9f7ec508aaf56870e70214bc": {
-      "normalized": "four un peacekeepers killed by israeli artillery in southern syria agency says",
-      "observed": 1797491201.9949462
-    },
-    "3caf82a6916b4e1721acb0be": {
-      "normalized": "trump vetoes epstein files bill minutes before deadline",
-      "observed": 1797491201.9949462
-    },
-    "451ceaa72496623c8adfd387": {
-      "normalized": "small businesses are betting against their own losses here s how it could pay off",
-      "observed": 1797491201.9949462
-    },
-    "48f9a69bb6a61a4b20295a76": {
-      "normalized": "wall street is growing wary of ai debt here s what it will still finance",
-      "observed": 1797491201.9949462
-    },
-    "aa759212e070a4ab589f2b4b": {
-      "normalized": "beijing distorting us position on taiwan after trump xi meeting taipei claims",
-      "observed": 1797491201.9949462
-    },
-    "6c368c4b8ac6bcb19b4650e7": {
-      "normalized": "peruvians living with flood risk begin latest climate litigation against german energy company",
-      "observed": 1797491201.9949462
-    },
-    "ba2e4cb6ae0e0f4a36125d29": {
-      "normalized": "uk mosques warned to stay vigilant after emailed bomb threats",
-      "observed": 1797491201.9949462
-    },
-    "51d0a359a9842c9a62685193": {
-      "normalized": "australian net migration figures fall to lowest point in four years",
-      "observed": 1797491201.9949462
-    },
-    "b1e0d2743fe584cb724ffb14": {
-      "normalized": "us house rejects defense policy bill raising prospect of its first ever failure",
-      "observed": 1797491201.9949462
-    },
-    "408f6ef859c2df2db5f7a4b5": {
-      "normalized": "australians should only buy what they require to avoid shortages after cyber attacks tony burke says",
-      "observed": 1797491201.9949462
-    },
-    "0090eb556d6f53108cb8cbc9": {
-      "normalized": "australians urged to only buy what you need and resist panic buying amid challenging shortages as it happened",
-      "observed": 1797491201.9949462
-    },
-    "5e51b93c09a3b16614c355eb": {
-      "normalized": "treasury committee demands powers to veto appointment of fca chair",
-      "observed": 1797491201.9949462
-    },
-    "a6454fd557dd591cf5cecec9": {
-      "normalized": "mini fracked gas could power yorkshire datacentre despite fracking ban",
-      "observed": 1797491201.9949462
-    },
-    "f42b848d6d7cf2d88cf18b22": {
-      "normalized": "blair was advised to tell sinn féin he had turned a blind eye to ira activity documents suggest",
-      "observed": 1797491201.9949462
-    },
-    "dbd91502a35b6738fe1d6053": {
-      "normalized": "russian attack on ukrainian museum destroys three priceless 18th century warships",
-      "observed": 1797491201.9949462
-    },
     "f03cc3e63748071df418e6a2": {
       "normalized": "interest rates held at 4 in knife edge vote but february rise possible",
       "observed": 1797516944.6800816
@@ -1834,6 +1758,50 @@
     "7b2595c4a6494e132c5bff14": {
       "normalized": "ousted bangladesh pm sheikh hasina plans to return home on saturday her aide says",
       "observed": 1798081765.4456072
+    },
+    "2b16ea04f990a5844904dc0c": {
+      "normalized": "chris mason how a chart about disposable income helps explain politics now",
+      "observed": 1798109523.5067658
+    },
+    "cc20c42a8796b8a1467377bf": {
+      "normalized": "two day christmas ceasefire between ukraine and russia in force after heavy bombardment",
+      "observed": 1798109523.5067658
+    },
+    "af455614d89f0f1675ac5dad": {
+      "normalized": "tobacco group imperial brands minded to recommend fifth takeover offer from rivals",
+      "observed": 1798109523.5067658
+    },
+    "7e11e9c4fca2bd3cdb0cd342": {
+      "normalized": "bodies of three children found in search for missing boat off tasmania s east coast",
+      "observed": 1798109523.5067658
+    },
+    "c72bdcefad0bccc980f54f4c": {
+      "normalized": "russia summons former uk defence secretary ben wallace to military court",
+      "observed": 1798109523.5067658
+    },
+    "39316e470151ef96f9d2dc59": {
+      "normalized": "collective independence how one uk department store has bucked the trend to thrive",
+      "observed": 1798109523.5067658
+    },
+    "87f9355ddc2dfd0e1a3d617a": {
+      "normalized": "zelenskyy calls for two week christmas ceasefire between ukraine and russia",
+      "observed": 1798109523.5067658
+    },
+    "9b2acbee505f86a2e919d5a1": {
+      "normalized": "labour mp hopes justice will descend on thieves who stole his military service medals",
+      "observed": 1798109523.5067658
+    },
+    "93487a1dda0498614e1c1321": {
+      "normalized": "it should be easier for women to have more babies says minister uk politics live",
+      "observed": 1798109523.5067658
+    },
+    "9b0bbcbb8dae87cae1d4fe8f": {
+      "normalized": "ukraine russia christmas ceasefire takes effect as kyiv calls for extended truce europe live",
+      "observed": 1798109523.5067658
+    },
+    "92770e28a5fa0dab6751e32e": {
+      "normalized": "us china trade truce extended amid chip law tension first thing",
+      "observed": 1798109523.5067658
     }
   },
   "pending": []
