@@ -27,90 +27,6 @@
     }
   },
   "seen": {
-    "b5bb7a5e8bb4782f0c4573a4": {
-      "normalized": "ukraine strikes russian bridge to crimea russia says",
-      "observed": 1797622816.5962956
-    },
-    "0b8e8f424db18de3cf00403e": {
-      "normalized": "black man stopped by police nearly a dozen times wins landmark canada court case",
-      "observed": 1797622816.5962956
-    },
-    "693f5d3e7a4c8c4c5b9c9a91": {
-      "normalized": "commerce blacklists megaspeed indonesia dozens more entities after lutnick senate hearing",
-      "observed": 1797622816.5962956
-    },
-    "efc16a2dddb52a79a4551710": {
-      "normalized": "google launches gemini helium ai model that can cut coding costs",
-      "observed": 1797622816.5962956
-    },
-    "f273315918682491a01d7af0": {
-      "normalized": "ranulph fiennes s wife has lasting power of attorney suspended",
-      "observed": 1797622816.5962956
-    },
-    "73a6f0e1f1f6af551b98e483": {
-      "normalized": "gadi eisenkot accuses israeli far right of inciting racist violence after attacks on palestinians",
-      "observed": 1797622816.5962956
-    },
-    "9f4c92b410bc3e1bf276cdda": {
-      "normalized": "get on with delivering 5bn leeds tram rachel reeves tells ministers",
-      "observed": 1797622816.5962956
-    },
-    "a7bf6dd85840d1b84f1325bb": {
-      "normalized": "miliband warns us against renewing hostilities against iran",
-      "observed": 1797622816.5962956
-    },
-    "ef40eb43f1358ec37b186d1a": {
-      "normalized": "canada s top court cites racial profiling in forbidding arbitrary police stops",
-      "observed": 1797622816.5962956
-    },
-    "328a9da9aec38972d219ffc1": {
-      "normalized": "andy burnham stands his ground over plan to abolish lords despite charles s intervention",
-      "observed": 1797622816.5962956
-    },
-    "70c5a42fb835a80b1542a276": {
-      "normalized": "uk politics i sent 10 year plan to the king in advance says burnham as it happened",
-      "observed": 1797622816.5962956
-    },
-    "fd97b6cd8d3de97fb7e254f6": {
-      "normalized": "guardian publishes us government records on rfk jr s trip to samoa",
-      "observed": 1797622816.5962956
-    },
-    "4daee18b41f0d53acad06f53": {
-      "normalized": "glasgow indoor carnival evacuated after people injured on ride",
-      "observed": 1797622816.5962956
-    },
-    "8e64f2698fdd2e7de042e563": {
-      "normalized": "family of olivia kim quinn call for charges against off duty cbp officer who shot her",
-      "observed": 1797622816.5962956
-    },
-    "08639d7f6d0c169e160ed053": {
-      "normalized": "first showings of dune part three in china reportedly cancelled after dalai lama comment",
-      "observed": 1797622816.5962956
-    },
-    "ab88e6fe2d3f6bd47854ed4f": {
-      "normalized": "us brands nihilist manic murder cult as foreign terrorist organization",
-      "observed": 1797622816.5962956
-    },
-    "22448e94698472c3e797199a": {
-      "normalized": "first edition copy of copernicus s landmark 1543 book found 30 years after being stolen",
-      "observed": 1797622816.5962956
-    },
-    "8149e7e4b410c14c97111e80": {
-      "normalized": "eleven former officials sue trump administration for revoking security clearances",
-      "observed": 1797622816.5962956
-    },
-    "1e268350268239245e878a12": {
-      "normalized": "landslide kills 20 in peru as el niño continues to devastate latin america",
-      "observed": 1797622816.5962956
-    },
-    "74188e855e34767456962479": {
-      "normalized": "trump s epstein bill veto was worst thing he could have done for country party and himself says critic thomas massie us politics live",
-      "observed": 1797622816.5962956
-    },
-    "9afccb7fa5e0819a9c39d986": {
-      "normalized": "luigi mangione sentencing updates brian thompson s family gives emotional impact statements live",
-      "observed": 1797622816.5962956
-    },
     "733d1efd8ae81bb16d7e8455": {
       "normalized": "gas bills to rise by 237 a year from january",
       "observed": 1797636871.9187453
@@ -1454,6 +1370,26 @@
     "44db41227a9bb5a4db502afa": {
       "normalized": "hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
       "observed": 1798219327.0539553
+    },
+    "f24e430f32e6bf071723151e": {
+      "normalized": "christmas truce between russia and ukraine ends with no reports of major strikes",
+      "observed": 1798236562.7446067
+    },
+    "8ef69dba461a39b9b70c2fa6": {
+      "normalized": "us storms leave thousands without power and travel disrupted on christmas day",
+      "observed": 1798236562.7446067
+    },
+    "6f79e3f9b1ad615decc91195": {
+      "normalized": "kept in the dark family of woman shot dead by oregon police demand answers",
+      "observed": 1798236562.7446067
+    },
+    "00fc5f7dfb23b91d85ce1149": {
+      "normalized": "new york governor extends moratorium on datacenters until end of 2027",
+      "observed": 1798236562.7446067
+    },
+    "b182ebb8136f60b7a1755e38": {
+      "normalized": "russia and ukraine ceasefire ends with accusations of breaches but no major strikes",
+      "observed": 1798236562.7446067
     }
   },
   "pending": []
