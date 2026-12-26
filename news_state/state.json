@@ -27,46 +27,6 @@
     }
   },
   "seen": {
-    "56228d5938f1ce1d2642f84e": {
-      "normalized": "ukraine says it has identified suspect in kyiv car bomb that killed senior general",
-      "observed": 1797705963.5153782
-    },
-    "3ae7cc508aad47c3b2fef5c9": {
-      "normalized": "romania accuses russia of attacking three cargo ships in nato country s waters",
-      "observed": 1797705963.5153782
-    },
-    "c4d97732d9a339164aa06644": {
-      "normalized": "from market rout to rally how we navigated wall street s wild week in stocks",
-      "observed": 1797705963.5153782
-    },
-    "a7b79d6be7dd876c93e48291": {
-      "normalized": "trump administration reportedly moves to send israel 7bn in offensive weapons",
-      "observed": 1797705963.5153782
-    },
-    "9e6c16ebe610c38fdf2d1373": {
-      "normalized": "rubio says somali refugees in us without permanent residence status can be deported",
-      "observed": 1797705963.5153782
-    },
-    "dd295e0deb8c8610eda60f7b": {
-      "normalized": "california church leader who called himself new age moses faces 20 year sentence in 3 3m wire fraud case",
-      "observed": 1797705963.5153782
-    },
-    "3803661f6900cf727b1dacd6": {
-      "normalized": "everyone is a target now ai enabled hacks leave cybersecurity firms maxed out",
-      "observed": 1797705963.5153782
-    },
-    "05b88270510405adeb14f566": {
-      "normalized": "at least 12 dead in ecuador after catastrophic rains fuelled by el niño",
-      "observed": 1797705963.5153782
-    },
-    "ebeed9048de2c4c9e30b391c": {
-      "normalized": "ukraine charges man over kyiv car bomb that killed military commander",
-      "observed": 1797705963.5153782
-    },
-    "d9e25da67f62cbba2f7a1458": {
-      "normalized": "memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn t commit",
-      "observed": 1797705963.5153782
-    },
     "656b577ee0ec00af2e8e9d0c": {
       "normalized": "anglo american copper mine in chile ordered to suspend operations after spill",
       "observed": 1797717614.8983934
@@ -1330,6 +1290,26 @@
     "bdb10eada5a885311cd05def": {
       "normalized": "water upgrade delays holding up 67 000 new homes in england and wales survey finds",
       "observed": 1798299523.5240254
+    },
+    "77d6c5929d30136d187f1e21": {
+      "normalized": "boxing day sales footfall down 11 year on year",
+      "observed": 1798315437.5527434
+    },
+    "44e59924a401f165bb0e4a28": {
+      "normalized": "crowd crush kills 21 people waiting for food and christmas gifts in nigeria",
+      "observed": 1798315437.5527434
+    },
+    "9ac334f87e57da8e1a32fe29": {
+      "normalized": "hezbollah protests hit airport again after christmas pause in beirut",
+      "observed": 1798315437.5527434
+    },
+    "4c144e5cc2064f28a9893294": {
+      "normalized": "turkey put hamas chief under protection over israel assassination fears palestinian official tells bbc",
+      "observed": 1798315437.5527434
+    },
+    "23ffd65edfbb73541d49e2b2": {
+      "normalized": "democrats ramp up pressure on doj to release additional epstein documents",
+      "observed": 1798315437.5527434
     }
   },
   "pending": []
