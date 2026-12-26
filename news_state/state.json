@@ -27,46 +27,6 @@
     }
   },
   "seen": {
-    "59ac70162cf0e27da1027e2a": {
-      "normalized": "dune distributor apologises for costume designer s comments after china premiere cancelled",
-      "observed": 1797690876.5082066
-    },
-    "1db263bacd84591f071dfdcf": {
-      "normalized": "sydney to host william s environmental earthshot prize in 2027",
-      "observed": 1797690876.5082066
-    },
-    "a94ece56b07135d13e0db192": {
-      "normalized": "julie walters criticises samaritans decision to close 100 branches",
-      "observed": 1797690876.5082066
-    },
-    "ce42cf8796e44fe6b1674329": {
-      "normalized": "what the iowa lead detonation reveals about misinformation and trust in the trump age",
-      "observed": 1797690876.5082066
-    },
-    "07d87227e6dfe0b862a8c5be": {
-      "normalized": "three die in derry house fire",
-      "observed": 1797690876.5082066
-    },
-    "a3c1aa58357fa3c361fc9c0e": {
-      "normalized": "married at first sight uk contestants demand wider investigation into show s welfare",
-      "observed": 1797690876.5082066
-    },
-    "d1a13ea11a49b35c8e5b1e49": {
-      "normalized": "joe and lauren have jobs waiting in australia but thanks to visa go slow they re stuck in immigration limbo",
-      "observed": 1797690876.5082066
-    },
-    "0905829fbb2574b5a1a8bc2c": {
-      "normalized": "modelling agencies urge fashion brands to disclose use of ai generated models",
-      "observed": 1797690876.5082066
-    },
-    "9cf990ef0ac141943ad4a5d6": {
-      "normalized": "refugee in hull filmed beng kicked in face launches legal bid after police shut case",
-      "observed": 1797690876.5082066
-    },
-    "8b8c772daa0ff67edd0e2725": {
-      "normalized": "san francisco hunger striker nears fourth week outside anthropic it s empowering",
-      "observed": 1797690876.5082066
-    },
     "56228d5938f1ce1d2642f84e": {
       "normalized": "ukraine says it has identified suspect in kyiv car bomb that killed senior general",
       "observed": 1797705963.5153782
@@ -1322,6 +1282,54 @@
     "807b2cbfa01ff841ef0912cb": {
       "normalized": "this is going to take longer than christmas how homelessness charities met burnham s rough sleeper challenge",
       "observed": 1798275682.8598847
+    },
+    "2f00ebc2bc6ccc5a8d664423": {
+      "normalized": "boxing day sales off to steady start early data suggests",
+      "observed": 1798299523.5240254
+    },
+    "012cb3d88f7444f6bab11869": {
+      "normalized": "russia resumes strikes across ukraine after ceasefire ends",
+      "observed": 1798299523.5240254
+    },
+    "25f8bb06adbbc5b5f739c5fa": {
+      "normalized": "finland accuses russia of new airspace violation days after shooting down suspected missile",
+      "observed": 1798299523.5240254
+    },
+    "98842aa9575ee930d12a7485": {
+      "normalized": "us storm continues to disrupt holiday travel",
+      "observed": 1798299523.5240254
+    },
+    "174a36b82366855e1bc14e9b": {
+      "normalized": "if ai is so good why is no one using it eduardo porter",
+      "observed": 1798299523.5240254
+    },
+    "a17f447440ece52e1b3cd471": {
+      "normalized": "they spew hate texas muslims on edge after mosque attacks and islamophobic threats",
+      "observed": 1798299523.5240254
+    },
+    "0e32e5acd2ac5d80c1a9caec": {
+      "normalized": "pakistan bans al jazeera from operating in country in move that undermines press freedom",
+      "observed": 1798299523.5240254
+    },
+    "cadf682544c51b141ba3faa6": {
+      "normalized": "police investigate nine new allegations against rapist and murderer simon levy",
+      "observed": 1798299523.5240254
+    },
+    "4cf25408afeb95f3d5854d99": {
+      "normalized": "king charles wins christmas day tv ratings battle",
+      "observed": 1798299523.5240254
+    },
+    "94b7bc62abdbee22f7fe6ade": {
+      "normalized": "kyiv hit with missiles shortly after christmas ceasefire ends mayor says",
+      "observed": 1798299523.5240254
+    },
+    "f047efca7f06dae1f0ba06d4": {
+      "normalized": "uk warned immigration overhaul will leave country out of step with europe",
+      "observed": 1798299523.5240254
+    },
+    "bdb10eada5a885311cd05def": {
+      "normalized": "water upgrade delays holding up 67 000 new homes in england and wales survey finds",
+      "observed": 1798299523.5240254
     }
   },
   "pending": []
