@@ -27,34 +27,6 @@
     }
   },
   "seen": {
-    "656b577ee0ec00af2e8e9d0c": {
-      "normalized": "anglo american copper mine in chile ordered to suspend operations after spill",
-      "observed": 1797717614.8983934
-    },
-    "cc88ffe5815b3ca1d0adde97": {
-      "normalized": "top democrat outraged by us plan to ship 6bn in arms to israel",
-      "observed": 1797717614.8983934
-    },
-    "901dd6e9b2134e3878defdd2": {
-      "normalized": "first lady melania trump calls anti trump republican s epstein allegations lies",
-      "observed": 1797717614.8983934
-    },
-    "24c01242e9f5f442af74616c": {
-      "normalized": "tasmania s ancient pines reveal 2 000 years of summer temperatures and a dramatic recent rise",
-      "observed": 1797717614.8983934
-    },
-    "08c42effcf1bbd5cb8325d40": {
-      "normalized": "glasgow indoor carnival to shut for winter after woman critically injured on ride",
-      "observed": 1797717614.8983934
-    },
-    "2b64adb8b00bc8635691b696": {
-      "normalized": "police and courts crack down on france s pre christmas protests",
-      "observed": 1797717614.8983934
-    },
-    "e120491ae1fcc34a23cb92f8": {
-      "normalized": "burnham demands anonymous briefings against king charles stop immediately",
-      "observed": 1797717614.8983934
-    },
     "db669b483ff7f2d14a24c10a": {
       "normalized": "his stunning exam results sparked suspicions of ai cheating then he was found dead",
       "observed": 1797727661.3669465
@@ -1310,6 +1282,34 @@
     "23ffd65edfbb73541d49e2b2": {
       "normalized": "democrats ramp up pressure on doj to release additional epstein documents",
       "observed": 1798315437.5527434
+    },
+    "1a044f5f32afc36998cf5c91": {
+      "normalized": "hezbollah s top military commander targeted in air strike israel says",
+      "observed": 1798328164.3306983
+    },
+    "b2a47e9aaf09065c406e5e8e": {
+      "normalized": "beirut suspends all flights as protests block roads again after christmas pause",
+      "observed": 1798328164.3306983
+    },
+    "05b3362c51a6dd0e9f72cabc": {
+      "normalized": "korean food is having a global moment but is struggling at home",
+      "observed": 1798328164.3306983
+    },
+    "524c8fc18e9d70373f2f8223": {
+      "normalized": "watch korean food is disappearing across the country the bbc cooks some to find out why",
+      "observed": 1798328164.3306983
+    },
+    "915aeaa9aac5401ba6414fdd": {
+      "normalized": "pro netanyahu protesters clash with israeli police leaving 13 officers injured",
+      "observed": 1798328164.3306983
+    },
+    "fb2c8334f13877f397828aeb": {
+      "normalized": "israel hits military target near beirut in worst breach of june ceasefire",
+      "observed": 1798328164.3306983
+    },
+    "b7f96de619618d8d068531ab": {
+      "normalized": "three people die in ice custody in december marking grim record",
+      "observed": 1798328164.3306983
     }
   },
   "pending": []
