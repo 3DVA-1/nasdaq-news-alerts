@@ -27,70 +27,6 @@
     }
   },
   "seen": {
-    "5bba3aa1bce2440633fe90bc": {
-      "normalized": "a little boy s thank you letter takes this indian film to oscars",
-      "observed": 1797647809.0127437
-    },
-    "9806c97d85110c144249facc": {
-      "normalized": "emotional testimony and an apology inside luigi mangione s sentencing",
-      "observed": 1797647809.0127437
-    },
-    "f365c1933428dfd12cb7eee5": {
-      "normalized": "i feel like a beggar the financial burden cancer patients face in kenya",
-      "observed": 1797647809.0127437
-    },
-    "544b304c1366c3d4d7a239d5": {
-      "normalized": "spirit just fell out of my body rihanna details crawling on floor as gunfire hit la home in new testimony",
-      "observed": 1797647809.0127437
-    },
-    "0dfe99291dead2daa4bb5452": {
-      "normalized": "luigi mangione s sentencing marks end of two year saga that shocked america",
-      "observed": 1797647809.0127437
-    },
-    "5b152115bdcc155adc2aa172": {
-      "normalized": "bibles babies borders and bullets pete hegseth sums up worldview in bizarre turning point speech",
-      "observed": 1797647809.0127437
-    },
-    "463f98ccaf5ca5911d37ad98": {
-      "normalized": "trump tells south korean president us troops will be pulled unless trade deficit reduced",
-      "observed": 1797647809.0127437
-    },
-    "87057dfc7d04c46e1596495b": {
-      "normalized": "trump claims his epstein bill veto was popular with republican lawmakers who called to thank him live",
-      "observed": 1797647809.0127437
-    },
-    "c631a1b9c6286e39b3aa9c7c": {
-      "normalized": "what s your total christmas present spend",
-      "observed": 1797669176.1290405
-    },
-    "811b8a7cc54a8ae451f724e4": {
-      "normalized": "flat owners complain about unfair service charges",
-      "observed": 1797669176.1290405
-    },
-    "159093d6655eb7857093681f": {
-      "normalized": "is it still affordable to study in bristol",
-      "observed": 1797669176.1290405
-    },
-    "2a34b923fc8bf219e9e3d16d": {
-      "normalized": "us says thousands of somali refugees could be deported",
-      "observed": 1797669176.1290405
-    },
-    "aeb23f62884227bab061a356": {
-      "normalized": "chinese premiere of dune part three cancelled",
-      "observed": 1797669176.1290405
-    },
-    "f2f60e330d4098d9548b44ea": {
-      "normalized": "countries are racing to build small nuclear reactors they disagree on who should pay",
-      "observed": 1797669176.1290405
-    },
-    "aaad5f035d829ec3340121bb": {
-      "normalized": "british man deported from sweden ended up sleeping rough in uk",
-      "observed": 1797669176.1290405
-    },
-    "8cdb2dc9d73d3d53de2ed9a5": {
-      "normalized": "landslide kills 21 in peru as el niño causes havoc in latin america",
-      "observed": 1797669176.1290405
-    },
     "59ac70162cf0e27da1027e2a": {
       "normalized": "dune distributor apologises for costume designer s comments after china premiere cancelled",
       "observed": 1797690876.5082066
@@ -1342,6 +1278,50 @@
     "b03a4d9b123c5c0fafdc47fa": {
       "normalized": "iran designates australian navy as terrorist organisation in political retaliation",
       "observed": 1798252543.4802957
+    },
+    "4b90c67be57982bf951dd299": {
+      "normalized": "are influencers changing the way we see car boot sales",
+      "observed": 1798275682.8598847
+    },
+    "dfba493a7bf13572ff622842": {
+      "normalized": "al jazeera network banned from operating in pakistan",
+      "observed": 1798275682.8598847
+    },
+    "5afc07ae92b41d3d09f59664": {
+      "normalized": "russia strikes leave much of kyiv without water after christmas truce ends says mayor",
+      "observed": 1798275682.8598847
+    },
+    "53d72eefbc47044d419a6ef7": {
+      "normalized": "boko haram kills 56 chad soldiers near niger border army says",
+      "observed": 1798275682.8598847
+    },
+    "b8133ec553101ce19544bd8d": {
+      "normalized": "fewer shoppers expected on uk high streets for boxing day sales as households squeezed",
+      "observed": 1798275682.8598847
+    },
+    "dfc22d51c9dba32000642565": {
+      "normalized": "boko haram kills 56 chadian soldiers amid surge in jihadist violence",
+      "observed": 1798275682.8598847
+    },
+    "1a4ac05f1958c6ba3ff6108f": {
+      "normalized": "ecuador landslides kill at least 17 as mudslide death toll in peru climbs over 70",
+      "observed": 1798275682.8598847
+    },
+    "ab692fac2030280aad9aaa01": {
+      "normalized": "my house blew into the mangrove rebuilding the lives torn apart by hurricane melissa",
+      "observed": 1798275682.8598847
+    },
+    "41f57c9f5c2da39820896835": {
+      "normalized": "western public opinion towards ai defined by distrust survey finds",
+      "observed": 1798275682.8598847
+    },
+    "65df0ecb54c50d5bc75533a6": {
+      "normalized": "the great italian wine heist who stole 30 000 bottles from high end winery",
+      "observed": 1798275682.8598847
+    },
+    "807b2cbfa01ff841ef0912cb": {
+      "normalized": "this is going to take longer than christmas how homelessness charities met burnham s rough sleeper challenge",
+      "observed": 1798275682.8598847
     }
   },
   "pending": []
