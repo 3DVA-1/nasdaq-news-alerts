@@ -27,82 +27,6 @@
     }
   },
   "seen": {
-    "354d3a9624e89989c4727e5a": {
-      "normalized": "fresh strikes on putin s crimean bridge halt rail traffic ukraine says",
-      "observed": 1797786729.9877326
-    },
-    "2bb5baf6c9ec600bde2daa7b": {
-      "normalized": "tens of thousands of hezbollah supporters stage mass protest in central beirut",
-      "observed": 1797786729.9877326
-    },
-    "00ba8aee52482adf5bc4b3bf": {
-      "normalized": "israeli pm eisenkot condemns violence at rightwing protests as 43 police injured",
-      "observed": 1797786729.9877326
-    },
-    "cb27d339b6509a2e88fc9871": {
-      "normalized": "christmas day temperatures in uk could hit 15c says met office",
-      "observed": 1797786729.9877326
-    },
-    "f80090fd490886dc23bf2acc": {
-      "normalized": "ukraine launches fresh attack on kerch bridge as russia europe tensions rise",
-      "observed": 1797786729.9877326
-    },
-    "72bcf567bbeccd340cbc7f14": {
-      "normalized": "haley stevens says she would consider working for trump despite being a democrat",
-      "observed": 1797786729.9877326
-    },
-    "22561e519ae2b6832e28cae6": {
-      "normalized": "thousands of jaguar owners face ev charging limit over battery fire fears",
-      "observed": 1797786729.9877326
-    },
-    "b172b65ed3a76ca1aa13a074": {
-      "normalized": "israel security minister accuses netanyahu of inciting hatred against police amid anti government protests as it happened",
-      "observed": 1797786729.9877326
-    },
-    "005a7140ef197a9786832a2b": {
-      "normalized": "ranulph fiennes stepson calls for overhaul of power of attorney system",
-      "observed": 1797786729.9877326
-    },
-    "dadc25503f8c9c8adf327a4f": {
-      "normalized": "trump says us report on election fraud and foreign interference submitted",
-      "observed": 1797786729.9877326
-    },
-    "c49171516c4415f26d8611d4": {
-      "normalized": "anthropic to block claude from being used to pretrain new ai models",
-      "observed": 1797799278.0626724
-    },
-    "316f801913969f995cf8f4f3": {
-      "normalized": "senate approves ai chip export control bills amid nvidia scandal sends to house",
-      "observed": 1797799278.0626724
-    },
-    "7445fbc7a439c4051f6fb82f": {
-      "normalized": "spacex prepares to launch new test flight of starship largest rocket ever flown",
-      "observed": 1797799278.0626724
-    },
-    "b1c5376ff9ac0151cbab608d": {
-      "normalized": "labour peers push back on burnham plan to scrap house of lords",
-      "observed": 1797799278.0626724
-    },
-    "162c542576cfbb2e735681d4": {
-      "normalized": "can andy burnham s house of lords reforms succeed where others have failed",
-      "observed": 1797799278.0626724
-    },
-    "36fc2f62366f83805252796f": {
-      "normalized": "fears england s world first plan to force retailers to sell healthier food could be scrapped",
-      "observed": 1797799278.0626724
-    },
-    "47287f8663a04696562855ec": {
-      "normalized": "mike johnson defends decision to override trump veto of epstein files bill",
-      "observed": 1797799278.0626724
-    },
-    "88147b1fccd3e829d8b611b4": {
-      "normalized": "pre christmas heatwave warnings for five australian states with temperatures set to climb past 40c",
-      "observed": 1797799278.0626724
-    },
-    "39ae3fed67f841901eb40470": {
-      "normalized": "new white house staffer caroline wren publicly mocked trump in 2012 tweets",
-      "observed": 1797799278.0626724
-    },
     "e35dd6bde0fc0ea382bda60f": {
       "normalized": "spacex aborts starship test flight due to fuel leak",
       "observed": 1797812457.8184476
@@ -1346,6 +1270,38 @@
     "0fcc62280150775c01298214": {
       "normalized": "at least 21 killed in stadium crush before french rapper s cameroon show",
       "observed": 1798390497.256292
+    },
+    "28dc5a764c30f62cc80711e9": {
+      "normalized": "astronauts complete six hour spacewalk to fix faulty pump on iss",
+      "observed": 1798406573.421069
+    },
+    "d010f658364a8176e98f0b5a": {
+      "normalized": "serbia s student led movement declares victory in presidential election",
+      "observed": 1798406573.421069
+    },
+    "dd20ac2b054473f1f37278aa": {
+      "normalized": "man charged with racially aggravated criminal damage over incidents at east london mosque",
+      "observed": 1798406573.421069
+    },
+    "6b9253874da59fdc436a7617": {
+      "normalized": "minnesota man arrested in suspected road rage shooting that killed 19 year old",
+      "observed": 1798406573.421069
+    },
+    "52880a42bfc4a2f5b376e962": {
+      "normalized": "caribbean countries offer to mediate talks between cuba and the us",
+      "observed": 1798406573.421069
+    },
+    "f8ddef6543195ba2ff95dddb": {
+      "normalized": "trump jr says campaigning for the republican party has become harder",
+      "observed": 1798406573.421069
+    },
+    "d63d43ffcc0c1f40110a66ae": {
+      "normalized": "powerful storm poised to hit us east coast amid busy holiday travel season",
+      "observed": 1798406573.421069
+    },
+    "e54b82f4dd9a01559fd57e04": {
+      "normalized": "serbia s saičić set to win presidential election exit polls suggest",
+      "observed": 1798406573.421069
     }
   },
   "pending": []
