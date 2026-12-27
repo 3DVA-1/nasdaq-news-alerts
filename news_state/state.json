@@ -27,38 +27,6 @@
     }
   },
   "seen": {
-    "db669b483ff7f2d14a24c10a": {
-      "normalized": "his stunning exam results sparked suspicions of ai cheating then he was found dead",
-      "observed": 1797727661.3669465
-    },
-    "db714b1fce05db3bba0b2d7f": {
-      "normalized": "vance fights through jeers and boos to give populist speech at turning point convention",
-      "observed": 1797727661.3669465
-    },
-    "b3bcf4668b8bc3773faf256d": {
-      "normalized": "twenty nine police injured during tel aviv protests against new israeli government",
-      "observed": 1797727661.3669465
-    },
-    "e9a115841281184bbbb37159": {
-      "normalized": "us strike on alleged drug vessel in pacific ocean leaves three survivors",
-      "observed": 1797727661.3669465
-    },
-    "7c52efef6dcf5b2cb5c738f2": {
-      "normalized": "king charles to give christmas message from highgrove home for first time",
-      "observed": 1797727661.3669465
-    },
-    "a5630a390aceb2611da123c2": {
-      "normalized": "prince william names sydney as host of 2027 earthshot prize with region rising to meet challenges facing planet",
-      "observed": 1797727661.3669465
-    },
-    "d28b08e82ce6ada38ca11924": {
-      "normalized": "how far back in time do you have to go to find an australia as hot as 2026 ancient trees offer clues",
-      "observed": 1797727661.3669465
-    },
-    "b2e9ab9102fae6cc0dad14bb": {
-      "normalized": "home affairs aldi kmart among latest affected by cyber attacks as australia braces for more",
-      "observed": 1797727661.3669465
-    },
     "f726b845514d76217c50c437": {
       "normalized": "vance calls out hecklers as he s booed at conservative conference",
       "observed": 1797746818.6711152
@@ -1310,6 +1278,26 @@
     "b7f96de619618d8d068531ab": {
       "normalized": "three people die in ice custody in december marking grim record",
       "observed": 1798328164.3306983
+    },
+    "330640e1d50da878cf552f90": {
+      "normalized": "party people nigerians find ways to enjoy detty december despite economic woes",
+      "observed": 1798339792.1329439
+    },
+    "cf990f55dcd5180533a8975a": {
+      "normalized": "scores injured as pro netanyahu protesters clash with israeli police",
+      "observed": 1798339792.1329439
+    },
+    "14619c3640499c2c8e5f5e68": {
+      "normalized": "first cyclone of the season heads for queensland as victoria and sa brace for catastrophic bushfire danger",
+      "observed": 1798339792.1329439
+    },
+    "b076a165cb6a80212451b04d": {
+      "normalized": "large protest against new government in israel erupts into severe violence",
+      "observed": 1798339792.1329439
+    },
+    "6e11ee0316ae8663af915627": {
+      "normalized": "electrolux reveals 18 000 online shoppers credit card details may have been exposed in cyber breach",
+      "observed": 1798339792.1329439
     }
   },
   "pending": []
