@@ -27,26 +27,6 @@
     }
   },
   "seen": {
-    "f726b845514d76217c50c437": {
-      "normalized": "vance calls out hecklers as he s booed at conservative conference",
-      "observed": 1797746818.6711152
-    },
-    "88cb401d142713bdacb724ac": {
-      "normalized": "australia s home affairs department hit in latest wave of cyber attacks",
-      "observed": 1797746818.6711152
-    },
-    "6266988ee4aa5e9c9f3966a9": {
-      "normalized": "dozens injured as israel anti government protests turn violent",
-      "observed": 1797746818.6711152
-    },
-    "7eb22376b21bfb65a476f27e": {
-      "normalized": "prince william set to visit australia for first time in 13 years as sydney named earthshot prize host",
-      "observed": 1797746818.6711152
-    },
-    "a3ede0fbb2e081f34fda74e8": {
-      "normalized": "christmas flights cancelled as regional pilots battle qantas over pay and conditions",
-      "observed": 1797746818.6711152
-    },
     "4ca1747cfbd7e0bbc7ca851f": {
       "normalized": "iran bans sale of gta 6 over violence and nudity",
       "observed": 1797768108.1439939
@@ -1298,6 +1278,38 @@
     "6e11ee0316ae8663af915627": {
       "normalized": "electrolux reveals 18 000 online shoppers credit card details may have been exposed in cyber breach",
       "observed": 1798339792.1329439
+    },
+    "e5486a99bad38601f9320f93": {
+      "normalized": "the parkour coach helping children find their courage",
+      "observed": 1798365797.2273958
+    },
+    "de2247fa1052df5d506ecc75": {
+      "normalized": "the woman who went from bankruptcy to helping others with money woes",
+      "observed": 1798365797.2273958
+    },
+    "259e73acb806fcef344a7586": {
+      "normalized": "nine people killed in crush at cameroon stadium before tiakola concert",
+      "observed": 1798365797.2273958
+    },
+    "ef96fbd1389ce8cdf0c56891": {
+      "normalized": "us ambassador says cuba s regime is shaky as military activity draws attention",
+      "observed": 1798365797.2273958
+    },
+    "bd21e8172938da5b301757d2": {
+      "normalized": "beirut flights to resume after street protests stopped air travel",
+      "observed": 1798365797.2273958
+    },
+    "e8097d117e2d941bbb454f3a": {
+      "normalized": "bangladesh s ousted pm sheikh hasina faces immediate arrest if she returns monday prosecutor warns",
+      "observed": 1798365797.2273958
+    },
+    "2f6dafbd98c83d895c231741": {
+      "normalized": "vinyl revival uk record sales on track to have risen by up to 10 this year",
+      "observed": 1798365797.2273958
+    },
+    "88eb59d669373c97de005505": {
+      "normalized": "israeli minister to hold emergency meeting with pm after latest night of violent protests",
+      "observed": 1798365797.2273958
     }
   },
   "pending": []
