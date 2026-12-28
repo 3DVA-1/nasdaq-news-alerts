@@ -27,22 +27,6 @@
     }
   },
   "seen": {
-    "e35dd6bde0fc0ea382bda60f": {
-      "normalized": "spacex aborts starship test flight due to fuel leak",
-      "observed": 1797812457.8184476
-    },
-    "eba780712a2f4bf3c75f666d": {
-      "normalized": "trump sued over renaming lake ontario lake america in a fit of pique",
-      "observed": 1797812457.8184476
-    },
-    "d5e2b505cc1c1a176cf00a75": {
-      "normalized": "thousands protest against victorian coalition s plan to tear up australia s first treaty with indigenous people",
-      "observed": 1797812457.8184476
-    },
-    "13e5e0cec0e3a85f3b5d2485": {
-      "normalized": "christmas pudding rises to the occasion as lighter options get their just deserts",
-      "observed": 1797812457.8184476
-    },
     "7d595cdbaf04fd03a5ca9b18": {
       "normalized": "hundreds given free meals at christmas event",
       "observed": 1797833485.2200866
@@ -1302,6 +1286,42 @@
     "e54b82f4dd9a01559fd57e04": {
       "normalized": "serbia s saičić set to win presidential election exit polls suggest",
       "observed": 1798406573.421069
+    },
+    "9495474c9589fcb57f74da63": {
+      "normalized": "trump says he will not sign bill that puts tight limits on ai chip exports",
+      "observed": 1798421779.0546446
+    },
+    "e407149c96b52f879f21bf88": {
+      "normalized": "you don t need a receipt your rights to return christmas presents",
+      "observed": 1798421779.0546446
+    },
+    "59fab3f4a0d3f7c306ae4a88": {
+      "normalized": "trump says he will let export control bill become law without his signature",
+      "observed": 1798421779.0546446
+    },
+    "3cafec89694f976d957638fa": {
+      "normalized": "us family killed in crash while driving wrongfully accused son home from jail",
+      "observed": 1798421779.0546446
+    },
+    "9ec1fe0403dfae617b6afe69": {
+      "normalized": "queensland tropical low downgraded and now unlikely to form first cyclone of season",
+      "observed": 1798421779.0546446
+    },
+    "140192f32ed73bea66e224d8": {
+      "normalized": "tony blair believed sinn féin knew about 2004 northern bank robbery irish archives reveal",
+      "observed": 1798421779.0546446
+    },
+    "b5d5b3a25e939c73d11d9e94": {
+      "normalized": "obesity crisis fuelled by food firms addictive products uk s top children s doctor says",
+      "observed": 1798421779.0546446
+    },
+    "40ed9856cb5a3fff1ef22367": {
+      "normalized": "tuc government cannot solve cost of living crisis by giving workers real terms pay cuts",
+      "observed": 1798421779.0546446
+    },
+    "4c7abb11150f00fb8ca667be": {
+      "normalized": "vietjet puts qantas and virgin on notice as it seeks to shake up domestic flights in australia",
+      "observed": 1798421779.0546446
     }
   },
   "pending": []
