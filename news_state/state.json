@@ -27,58 +27,6 @@
     }
   },
   "seen": {
-    "7d595cdbaf04fd03a5ca9b18": {
-      "normalized": "hundreds given free meals at christmas event",
-      "observed": 1797833485.2200866
-    },
-    "b9caf51b44483e76477e53fd": {
-      "normalized": "thai police launch trafficking probe as 240 foreigners found on islands",
-      "observed": 1797833485.2200866
-    },
-    "59fab6e8a9ea0d8ce580dc6c": {
-      "normalized": "nvidia customer megaspeed could face further action in singapore",
-      "observed": 1797833485.2200866
-    },
-    "4c43662a687f78219589ed01": {
-      "normalized": "frankie valli frontman with vocal group the four seasons dies aged 92",
-      "observed": 1797833485.2200866
-    },
-    "8f487a8f41156f44160255ff": {
-      "normalized": "extremely serious anglo american mine still spilling contaminated water into chile river official says",
-      "observed": 1797833485.2200866
-    },
-    "17dba43b5c2c3942b6b216e9": {
-      "normalized": "disgraceful uk researchers condemn new residency rules as threat to science",
-      "observed": 1797833485.2200866
-    },
-    "b400341de8eae5c59a8e25fd": {
-      "normalized": "medicine supply crisis putting patients at risk in england pharmacists warn",
-      "observed": 1797833485.2200866
-    },
-    "18346c5b27b5d01a5589aa98": {
-      "normalized": "what s the latest on the woolworths cyber attack and how is coles coping with pre christmas demand",
-      "observed": 1797833485.2200866
-    },
-    "eb3163b769ef2e9a903b397d": {
-      "normalized": "china confirms first mers virus cases since 2015 including one death",
-      "observed": 1797833485.2200866
-    },
-    "d56f201bef9951066f38151b": {
-      "normalized": "in kyiv the show goes on ukrainian ballet offers hope on christmas eve",
-      "observed": 1797833485.2200866
-    },
-    "57ff5adc4ed73f7e5ca9666a": {
-      "normalized": "drivers in great britain given right to challenge rip off private parking fines",
-      "observed": 1797833485.2200866
-    },
-    "2533731111c133f2f7d5f23a": {
-      "normalized": "frontline staff cast doubt on viability of andy burnham s rough sleeper pledge",
-      "observed": 1797833485.2200866
-    },
-    "bcd914d7a93622c513123614": {
-      "normalized": "blaring youtube shorts and conversations on loudspeaker australians are fed up with poor public transport etiquette",
-      "observed": 1797833485.2200866
-    },
     "50f72850e398e2c09cad6e0a": {
       "normalized": "openai shuts down ai model after it created virtual world for wedding",
       "observed": 1797869073.048545
@@ -1322,6 +1270,42 @@
     "4c7abb11150f00fb8ca667be": {
       "normalized": "vietjet puts qantas and virgin on notice as it seeks to shake up domestic flights in australia",
       "observed": 1798421779.0546446
+    },
+    "8055943466749fe54dfff3c7": {
+      "normalized": "japan executes man who stabbed 19 people in a care home",
+      "observed": 1798447801.8939054
+    },
+    "ed979a614083be189214f2ac": {
+      "normalized": "land of fire and drought how extreme weather affected uk wildlife in 2026",
+      "observed": 1798447801.8939054
+    },
+    "30187f7bd3986ae9035743cd": {
+      "normalized": "extreme heat and catastrophic fire danger forecast in parts of australia with melbourne to hit 40c",
+      "observed": 1798447801.8939054
+    },
+    "02352f31cda896f0e5293e1b": {
+      "normalized": "sheikh hasina arrives at india border as ousted ex pm vows to return to bangladesh",
+      "observed": 1798447801.8939054
+    },
+    "0cbc049d12c19f97a22aef23": {
+      "normalized": "monday briefing it doesn t feel like a ceasefire the reality of daily life in gaza",
+      "observed": 1798447801.8939054
+    },
+    "171d42745c1fdc4507d6ab28": {
+      "normalized": "popularity of japanese anime and manga surges among british teenagers",
+      "observed": 1798447801.8939054
+    },
+    "db3b3ef22c097c4e514b0764": {
+      "normalized": "us launches precision strike against cuba trump says",
+      "observed": 1798447801.8939054
+    },
+    "51f5b20a88bb3ddb968d078c": {
+      "normalized": "ousted prime minister sheikh hasina denied entry into bangladesh",
+      "observed": 1798447801.8939054
+    },
+    "cac85ff7adbce635d7f2097e": {
+      "normalized": "sikh temple shooting in northern california injures at least six",
+      "observed": 1798447801.8939054
     }
   },
   "pending": []
