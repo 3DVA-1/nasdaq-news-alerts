@@ -27,22 +27,6 @@
     }
   },
   "seen": {
-    "64d0324a85d40f406e1de840": {
-      "normalized": "us passes bill to ban prediction market bets on death and war",
-      "observed": 1797911412.8360133
-    },
-    "a4cab6b041d71aba252d7bb3": {
-      "normalized": "thousands without power in northwest us as winter storm threatens christmas travel",
-      "observed": 1797911412.8360133
-    },
-    "931ca04a724283cebbd136c6": {
-      "normalized": "sydney swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-      "observed": 1797911412.8360133
-    },
-    "5142f1bec44eec6735c3f01c": {
-      "normalized": "emergency bushfire warnings near ballarat as power cut for 11 000 in south australia amid catastrophic conditions",
-      "observed": 1797911412.8360133
-    },
     "545e26d6e526e4cf9d19a2d4": {
       "normalized": "hmrc denies covering up hack stealing 8 5 million people s data",
       "observed": 1797938528.7724884
@@ -1214,6 +1198,54 @@
     "aae81501a5f4947450fda81b": {
       "normalized": "body found in search for missing hawthorn afl player jarman impey after boat capsizes",
       "observed": 1798512839.2622702
+    },
+    "8609f2e5ff795e1f967c871b": {
+      "normalized": "ukrainian pilot among four killed in plane crash near nigerian airport",
+      "observed": 1798541115.0531635
+    },
+    "b34309784f9e0c201db4c290": {
+      "normalized": "pro cuba rallies held across australia to denounce us military strikes",
+      "observed": 1798541115.0531635
+    },
+    "a29be7a25c181f5219b4a79a": {
+      "normalized": "witnesses describe war zone like moment jetski ploughed into swimmers at melbourne beach killing two",
+      "observed": 1798541115.0531635
+    },
+    "c6c6f644d351a9801aabb718": {
+      "normalized": "uk can t support us strikes against cuba ed miliband says",
+      "observed": 1798541115.0531635
+    },
+    "8a0d9d5733b09cb57fc64a8d": {
+      "normalized": "widespread power outages in victorian tourism hotspots as bushfire danger makes way for wild winds",
+      "observed": 1798541115.0531635
+    },
+    "65315a2d10b666cd10a35869": {
+      "normalized": "special educational needs overhaul in england is postcode lottery minister says",
+      "observed": 1798541115.0531635
+    },
+    "c69d5bcd7f8a7bdfe1cbb8c4": {
+      "normalized": "cuba shows war is lame duck trump s hallmark despite what us voters want",
+      "observed": 1798541115.0531635
+    },
+    "0d495e36a12952ee12bc3610": {
+      "normalized": "odd man out vance keeps low profile over trump s cuba attack",
+      "observed": 1798541115.0531635
+    },
+    "e9802795ed6a5dcc5d6f3804": {
+      "normalized": "google pranksters trick tourists into visiting puddle in manchester",
+      "observed": 1798541115.0531635
+    },
+    "6e7296cb4a205c6cb1f1d728": {
+      "normalized": "uk jobs being devoured by ai says boss of recruitment firm reed",
+      "observed": 1798541115.0531635
+    },
+    "fd161a0f9a95f883145bb35b": {
+      "normalized": "uk can t support us attack on cuba as trump threatens further strikes live",
+      "observed": 1798541115.0531635
+    },
+    "b74e42b85ad6f8c7a9cbfe77": {
+      "normalized": "great britain s grid operator to spend almost 5bn to keep lights on in 2026",
+      "observed": 1798541115.0531635
     }
   },
   "pending": []
