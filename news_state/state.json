@@ -27,50 +27,6 @@
     }
   },
   "seen": {
-    "1e8e320c3f62f443a0ae1c79": {
-      "normalized": "dunesday lifts hollywood box office past 10bn for first time since pandemic",
-      "observed": 1797997003.0355892
-    },
-    "a77b1aa0c89356cd6ef19ea5": {
-      "normalized": "trump confirms deal to sell historic property near white house to his library foundation",
-      "observed": 1797997003.0355892
-    },
-    "d868b74d74d501323428d98e": {
-      "normalized": "chile charges anglo american executives over copper mine river spill",
-      "observed": 1797997003.0355892
-    },
-    "489214f887b14bcfe40a0338": {
-      "normalized": "us homeland security orders somali refugees to leave country or be deported",
-      "observed": 1797997003.0355892
-    },
-    "e699753ea239692795268969": {
-      "normalized": "trump says no immediate plan for iran action after first meeting with eisenkot",
-      "observed": 1797997003.0355892
-    },
-    "7723243ef9a4e61caf5136e2": {
-      "normalized": "trump says no immediate iran plan after private meeting with israel s new prime minister gadi eisenkot as it happened",
-      "observed": 1797997003.0355892
-    },
-    "6070a7a2802f42d15a58c2ea": {
-      "normalized": "former oakland mayor sheng thao found guilty of bribery",
-      "observed": 1797997003.0355892
-    },
-    "9196ce479fe54e1dce71a9f7": {
-      "normalized": "justin timberlake reflects further on alleged abuse as a toddler i was having destructive thoughts",
-      "observed": 1797997003.0355892
-    },
-    "00261acba7251f3b1e33f7f6": {
-      "normalized": "clint eastwood colossus of american cinema over eight decades dies aged 96",
-      "observed": 1797997003.0355892
-    },
-    "49971707940e1666340febe2": {
-      "normalized": "australian government bodies shut down online services over christmas break amid cyber attack crisis",
-      "observed": 1797997003.0355892
-    },
-    "5a7fd82968ffec918738bc31": {
-      "normalized": "jess wilson fails in bid to pass protest laws ahead of invasion day rally as victorian greens labor and one nation join forces",
-      "observed": 1797997003.0355892
-    },
     "304f7ef688792b27a4345b90": {
       "normalized": "why new us chip controls will be all but impossible to enforce",
       "observed": 1798023124.1829023
@@ -1142,6 +1098,62 @@
     "2101322c0803355a26832964": {
       "normalized": "uk population could shrink in 2027 for first time in more than 40 years says thinktank",
       "observed": 1798590294.6938274
+    },
+    "fb6c6a663afd01020bda744b": {
+      "normalized": "young people have important part in politics",
+      "observed": 1798614522.1080847
+    },
+    "4d872e6367aea9f238122e1d": {
+      "normalized": "singapore charges man with assaulting elderly stall owner who patted his daughter s head",
+      "observed": 1798614522.1080847
+    },
+    "b3a6a4d4583b0efa8e8c1b63": {
+      "normalized": "adoption rights campaigner philomena lee dies",
+      "observed": 1798614522.1080847
+    },
+    "4e51786deab5f23540e262c4": {
+      "normalized": "ai allegations against award winning australian writer prompt magazine to remove stories",
+      "observed": 1798614522.1080847
+    },
+    "b2224c5ec342f87fcee2283d": {
+      "normalized": "the space mission that s kept me awake at night",
+      "observed": 1798614522.1080847
+    },
+    "ae65564fdccc4f096f8e2692": {
+      "normalized": "cuba should have democracy at all costs fidel castro s exiled daughter tells bbc",
+      "observed": 1798614522.1080847
+    },
+    "d2f2d990be9b5fd125102d00": {
+      "normalized": "trump suggests iran could have supplied weaponry to cuba after us faces criticism at un",
+      "observed": 1798614522.1080847
+    },
+    "1b7474d28b97ee3cf9c1636e": {
+      "normalized": "claude desktop privacy backlash tests anthropic s safety pitch",
+      "observed": 1798614522.1080847
+    },
+    "c387adf079d6c76e916b47de": {
+      "normalized": "oracle lines up to 15 7 billion from broadcom for openai chips report says",
+      "observed": 1798614522.1080847
+    },
+    "bff74bf5b891405c2522af93": {
+      "normalized": "asian bank cyberattacks led to 20 million in unauthorized transfers customers could face longer waits",
+      "observed": 1798614522.1080847
+    },
+    "61cff0cabdf27ef51cdafa50": {
+      "normalized": "the boldest bitcoin predictions for 2027 are in from 25 000 to 150 000",
+      "observed": 1798614522.1080847
+    },
+    "43b68d3561db8dfcc1080eae": {
+      "normalized": "sydney swelters ahead of cool change as bom forecasts chilly jacket weather for many on new year s eve",
+      "observed": 1798614522.1080847
+    },
+    "640dab7fb4becf1d61b2fa3f": {
+      "normalized": "lebanon s video game developers on a quest to remake their country",
+      "observed": 1798614522.1080847
+    },
+    "fe76094fc8433c079b085105": {
+      "normalized": "dune part three gets china release despite row over dalai lama remarks",
+      "observed": 1798614522.1080847
     }
   },
   "pending": []
