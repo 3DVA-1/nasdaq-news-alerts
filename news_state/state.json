@@ -27,34 +27,6 @@
     }
   },
   "seen": {
-    "385c2d73d90a1b4ec94b0d76": {
-      "normalized": "the silence frightens us ceasefire brings uneasy christmas calm for ukrainians",
-      "observed": 1798152302.1876924
-    },
-    "1a0e9a9751cceb94e999efc5": {
-      "normalized": "christmas eve spacewalk disrupted by finicky connector on international space station",
-      "observed": 1798152302.1876924
-    },
-    "86c15690a79a0459a037be05": {
-      "normalized": "we re on constant combat alert uneasy christmas near ukraine front line as ceasefire begins",
-      "observed": 1798152302.1876924
-    },
-    "f827f6e287ee4d538f3adba3": {
-      "normalized": "christmas eve storms bring flight chaos and flood warnings to us",
-      "observed": 1798152302.1876924
-    },
-    "a16d0e4bb6549230ef931362": {
-      "normalized": "uae spy sheikh gives up 49 stake in trump family s proposed crypto bank source says",
-      "observed": 1798152302.1876924
-    },
-    "2629c8496b709698c2dc8302": {
-      "normalized": "pedestrian 18 dies after being hit by marked police car in south london",
-      "observed": 1798152302.1876924
-    },
-    "9b9ed1c2287c59fd3f38775c": {
-      "normalized": "trump says he will approve crackdown on chinese access to advanced ai chips",
-      "observed": 1798152302.1876924
-    },
     "6c1b3190735a92aa945e21b4": {
       "normalized": "tech ceo s top interview tip be ready to explain how you caught ai mistakes",
       "observed": 1798167558.7788517
@@ -1094,6 +1066,30 @@
     "bfbc1e5835322d402c4c05d2": {
       "normalized": "one million brave the rain for sydney s new year celebrations",
       "observed": 1798739350.058313
+    },
+    "813e68c70246bef16f751a75": {
+      "normalized": "the toughest year for cubans bbc reports from havana",
+      "observed": 1798759554.6601965
+    },
+    "0e043c2f4cdb0be5b309ef5f": {
+      "normalized": "trump says us working to get stranded americans out of cuba",
+      "observed": 1798759554.6601965
+    },
+    "b9932d2efd85b398e45fee85": {
+      "normalized": "fireworks drones and bell tolling at new year celebrations across the world",
+      "observed": 1798759554.6601965
+    },
+    "a120eeedfdbd253a55f413b3": {
+      "normalized": "trump raises us auto tariffs on canada in trade war escalation",
+      "observed": 1798759554.6601965
+    },
+    "a4352ce2b9d1cff53db709c7": {
+      "normalized": "mary bell who killed two boys in 1968 when she was 11 dies",
+      "observed": 1798759554.6601965
+    },
+    "d0462315f13ff57351d7c1e5": {
+      "normalized": "trump names epa chief lee zeldin as acting us ambassador to un",
+      "observed": 1798759554.6601965
     }
   },
   "pending": []
