@@ -27,30 +27,6 @@
     }
   },
   "seen": {
-    "4c28531e1ff9d209f1b688a6": {
-      "normalized": "us and china agree to extend trade truce by six months",
-      "observed": 1798081765.4456072
-    },
-    "10720d6a709975e7dbeaf23a": {
-      "normalized": "tom lee defends 188 million bitmine pay package as shares and ether suffer steep losses",
-      "observed": 1798081765.4456072
-    },
-    "f49351aa83f8612d03c74db0": {
-      "normalized": "isla bell s former accused killer admits hiding melbourne teen s remains and lying to police about death",
-      "observed": 1798081765.4456072
-    },
-    "a98af59d5cdb21756ad0a700": {
-      "normalized": "venezuelan man shot by ice in texas released from federal custody",
-      "observed": 1798081765.4456072
-    },
-    "100e96071736ba57ed5a3044": {
-      "normalized": "victoria s coalition is ditching the ban on gas appliances but that won t fix the state s looming energy problem",
-      "observed": 1798081765.4456072
-    },
-    "7b2595c4a6494e132c5bff14": {
-      "normalized": "ousted bangladesh pm sheikh hasina plans to return home on saturday her aide says",
-      "observed": 1798081765.4456072
-    },
     "2b16ea04f990a5844904dc0c": {
       "normalized": "chris mason how a chart about disposable income helps explain politics now",
       "observed": 1798109523.5067658
@@ -1114,6 +1090,66 @@
     "b8882dcfcdba2474e38fd877": {
       "normalized": "woolworths announces 1bn in lost sales from cyber attacks",
       "observed": 1798684104.0486834
+    },
+    "2bbd3526701f5e188ac82939": {
+      "normalized": "trump signs legislation to ban chinese cars from us market",
+      "observed": 1798710495.5260158
+    },
+    "6073fe519ffba29612d8c51b": {
+      "normalized": "bet365 boss gets 276m payout but profits fall",
+      "observed": 1798710495.5260158
+    },
+    "b813f5b69c2971a1bd9420dc": {
+      "normalized": "household energy bills forecast to fall in spring but by just 1",
+      "observed": 1798710495.5260158
+    },
+    "c9ea1e4ef5df131ef40c3b6c": {
+      "normalized": "former liberia vice president ordered back to prison over drug charges",
+      "observed": 1798710495.5260158
+    },
+    "5c6146741fe4dd233ad3feb6": {
+      "normalized": "new year ceasefire between russia and ukraine appears to be holding",
+      "observed": 1798710495.5260158
+    },
+    "524dbca6d93e915515bfd0f9": {
+      "normalized": "nigerian singer seyi vibez apologises to fans after concert no show sparks deadly rampage",
+      "observed": 1798710495.5260158
+    },
+    "689b8c192f702596b42eae47": {
+      "normalized": "cubans tell bbc in havana they want lives to improve but question whether us strikes will help",
+      "observed": 1798710495.5260158
+    },
+    "a7019924cb32d32733956d82": {
+      "normalized": "dozens feared dead after avalanche buries kashmir village",
+      "observed": 1798710495.5260158
+    },
+    "d87833a35e279150c6880040": {
+      "normalized": "tour bus cliff crash kills 23 tourists in eastern turkey",
+      "observed": 1798710495.5260158
+    },
+    "4507fae46ceac0986ae2b35d": {
+      "normalized": "wildcats breed in english countryside for first time in more than a century",
+      "observed": 1798710495.5260158
+    },
+    "fec7c32196771d63cf05d906": {
+      "normalized": "scientists taking ingenious steps in search for aliens",
+      "observed": 1798710495.5260158
+    },
+    "69b761248156af52a5b78723": {
+      "normalized": "cold health alert for all england as storm eric to bring snow and high winds to uk",
+      "observed": 1798710495.5260158
+    },
+    "29f51f96031fd9a22a5ea6b8": {
+      "normalized": "crack open a tinnie canned cocktail and premixed drink sales leap 28",
+      "observed": 1798710495.5260158
+    },
+    "3d47492372c5f7b57a37ccd4": {
+      "normalized": "about 60 feared dead in kashmir avalanche amid heaviest snowfall in decades",
+      "observed": 1798710495.5260158
+    },
+    "ccb740dcf24afe3c579f1be9": {
+      "normalized": "households warned energy bills will not drop much in april over cost of grid upgrades",
+      "observed": 1798710495.5260158
     }
   },
   "pending": []
