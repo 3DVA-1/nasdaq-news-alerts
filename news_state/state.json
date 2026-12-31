@@ -27,58 +27,6 @@
     }
   },
   "seen": {
-    "7dfc63594d5472d62aafdd90": {
-      "normalized": "severe weather sweeps across us on busiest travel day before christmas",
-      "observed": 1798066171.9741209
-    },
-    "8e2c98ff60349174bb013c96": {
-      "normalized": "bitcoin s four year cycle faces a major test in 2027 as rate hikes quantum concerns challenge institutional demand",
-      "observed": 1798066171.9741209
-    },
-    "b731688287314f80d0fe6796": {
-      "normalized": "altimeter s gerstner got back into buying nvidia and coreweave after stocks got too cheap to ignore",
-      "observed": 1798066171.9741209
-    },
-    "56868107301d01826650250f": {
-      "normalized": "spacex says it found extensive unauthorized drone use by ukraine after starlink speed limits",
-      "observed": 1798066171.9741209
-    },
-    "8d29e6e8fb38b1e780113059": {
-      "normalized": "u s china extend trade truce by six months as trump weighs ai chip export bill",
-      "observed": 1798066171.9741209
-    },
-    "e8695f9ad700dd939acdda07": {
-      "normalized": "farage says tax authorities are all over him prompting fresh speculation of hmrc investigation",
-      "observed": 1798066171.9741209
-    },
-    "c552468b0ce2593fb22f8d60": {
-      "normalized": "top uae official offloads 49 stake in trump family s world liberty financial",
-      "observed": 1798066171.9741209
-    },
-    "96951682f46063f3fd229cff": {
-      "normalized": "trump administration blocked from deporting somali immigrants admitted as refugees",
-      "observed": 1798066171.9741209
-    },
-    "398582a61f4da5bc75d392df": {
-      "normalized": "ice fires immigration agent who fatally shot colombian man in maine",
-      "observed": 1798066171.9741209
-    },
-    "22f06b1aefa3b2f95639961f": {
-      "normalized": "democratic senators call on eisenkot to lift ban on medical evacuation for ill palestinians",
-      "observed": 1798066171.9741209
-    },
-    "bb50b856dd25eb82e068cb4b": {
-      "normalized": "millions in california brace for king tides and flooding amid cold snap",
-      "observed": 1798066171.9741209
-    },
-    "87f3f544f016f94264ecfa44": {
-      "normalized": "sydney on track for coolest christmas in more than a decade as heatwave gives way to severe storms",
-      "observed": 1798066171.9741209
-    },
-    "6ee8a99260b2d885941fdf11": {
-      "normalized": "ohio governor calls for sweeping changes to child protection services",
-      "observed": 1798066171.9741209
-    },
     "4c28531e1ff9d209f1b688a6": {
       "normalized": "us and china agree to extend trade truce by six months",
       "observed": 1798081765.4456072
@@ -1122,6 +1070,50 @@
     "bff90d18ad20a21276572545": {
       "normalized": "cuba s foreign minister criticizes trump s shield of americas meeting as buying complicity",
       "observed": 1798666672.7292902
+    },
+    "8b648399adcf22f90000c7a9": {
+      "normalized": "rising costs and fears of blackouts inside the battle to keep britain s lights on",
+      "observed": 1798684104.0486834
+    },
+    "30f419fc46bb455190319e69": {
+      "normalized": "australian supermarket giant woolworths says cyber attack cost it 647m",
+      "observed": 1798684104.0486834
+    },
+    "268e1cdde09f8b9915eca29c": {
+      "normalized": "california s rose parade postponed for first time ever over relentless storm",
+      "observed": 1798684104.0486834
+    },
+    "c3f8cbbbb7dbeb4e33b5c985": {
+      "normalized": "inside india newsletter gold s worst drop since 2013 puts india s booming loan industry at risk",
+      "observed": 1798684104.0486834
+    },
+    "d2eb3b30ca032d0fc770c604": {
+      "normalized": "uk study finds black and asian women much less likely to have successful ivf",
+      "observed": 1798684104.0486834
+    },
+    "fa88a923250227af80b23147": {
+      "normalized": "millions of workers to gain stronger unfair dismissal rights from friday",
+      "observed": 1798684104.0486834
+    },
+    "0305194ba8f2b4193969f27e": {
+      "normalized": "rose parade postponed as potentially life threatening storm to hit southern california",
+      "observed": 1798684104.0486834
+    },
+    "3358fc6e60c8d2580cb7e1ff": {
+      "normalized": "judge rejects google meta and tiktok bid to block california youth social media law",
+      "observed": 1798684104.0486834
+    },
+    "93c451c0aab656b3909cf501": {
+      "normalized": "a day of reckoning landmark report condemns failures to investigate abuse at epstein s new mexico ranch",
+      "observed": 1798684104.0486834
+    },
+    "51fcf89a3062214b4fd03426": {
+      "normalized": "ute driver charged with murder after alleged hit and run that killed motorcyclist in nsw",
+      "observed": 1798684104.0486834
+    },
+    "b8882dcfcdba2474e38fd877": {
+      "normalized": "woolworths announces 1bn in lost sales from cyber attacks",
+      "observed": 1798684104.0486834
     }
   },
   "pending": []
