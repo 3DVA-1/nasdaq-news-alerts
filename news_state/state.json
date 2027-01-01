@@ -27,18 +27,6 @@
     }
   },
   "seen": {
-    "6c1b3190735a92aa945e21b4": {
-      "normalized": "tech ceo s top interview tip be ready to explain how you caught ai mistakes",
-      "observed": 1798167558.7788517
-    },
-    "1d2df2756fa02b579fe479e1": {
-      "normalized": "two men found dead after bodies of three children located in search for missing boat off tasmania",
-      "observed": 1798167558.7788517
-    },
-    "9109eb7ba631826284166cd6": {
-      "normalized": "people should stay well away strong winds dangerous surf and high tides usher in a wet christmas for south east australia",
-      "observed": 1798167558.7788517
-    },
     "95134c2d5b7476fc6b354185": {
       "normalized": "christmas shows our fears can be met with hope beyond measure",
       "observed": 1798193712.2230446
@@ -1090,6 +1078,46 @@
     "d0462315f13ff57351d7c1e5": {
       "normalized": "trump names epa chief lee zeldin as acting us ambassador to un",
       "observed": 1798759554.6601965
+    },
+    "f0c9c83da9d1fa6e1a1e4aa9": {
+      "normalized": "four things to consider as energy prices soar",
+      "observed": 1798775911.4525638
+    },
+    "529857b1ede509e2c4a2b433": {
+      "normalized": "will i get the 100 energy payment and when will i receive it",
+      "observed": 1798775911.4525638
+    },
+    "4fdc438ce4e7a61a2f3218c8": {
+      "normalized": "actor kiefer sutherland facing charges in alleged assault on uber driver",
+      "observed": 1798775911.4525638
+    },
+    "4905f58cca6d4b629329497a": {
+      "normalized": "at least 60 dead after avalanche buries kashmir village",
+      "observed": 1798775911.4525638
+    },
+    "7bccdaddd4acb032bac2d7fd": {
+      "normalized": "tornado hits la as powerful storm upends california new year celebrations",
+      "observed": 1798775911.4525638
+    },
+    "a8e29c361b68bf3c8502a02f": {
+      "normalized": "trump seeks use of 1950s anti communist law to target supporters of cuban government",
+      "observed": 1798775911.4525638
+    },
+    "34921dfe4c52c9cceadf8291": {
+      "normalized": "potentially catastrophic new year storm bears down on california",
+      "observed": 1798775911.4525638
+    },
+    "bf29e5b62fd9d863f2a1dce6": {
+      "normalized": "completely and totally inappropriate taipans nbl coach facing ban after foul mouthed rant at official",
+      "observed": 1798775911.4525638
+    },
+    "695b320ea531c9c8b1edd379": {
+      "normalized": "jarman impey s speedboat death to be examined by victoria police s marine investigation unit",
+      "observed": 1798775911.4525638
+    },
+    "319675b8b1d462c21712301d": {
+      "normalized": "kiefer sutherland charged with three misdemeanors after alleged assault of uber driver",
+      "observed": 1798775911.4525638
     }
   },
   "pending": []
