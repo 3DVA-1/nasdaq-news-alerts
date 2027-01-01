@@ -27,42 +27,6 @@
     }
   },
   "seen": {
-    "710d636e9167feafd741c11d": {
-      "normalized": "why are tensions high between the us and cuba right now",
-      "observed": 1798219327.0539553
-    },
-    "0a8eafc49fed458cd775dd07": {
-      "normalized": "pope leo prays for children in ukraine gaza and sudan in christmas blessing",
-      "observed": 1798219327.0539553
-    },
-    "68f2d1b058041e837bfa8cc5": {
-      "normalized": "us storms leave over 200 000 without power and travel disrupted on christmas day",
-      "observed": 1798219327.0539553
-    },
-    "3cce7487a8a65e51def82f5e": {
-      "normalized": "south african influencer sbahle mpisane 33 found dead in johannesburg",
-      "observed": 1798219327.0539553
-    },
-    "2f3db13bf41bea38d51310e4": {
-      "normalized": "pope leo laments darkness of wars and warns of ai risks in christmas message",
-      "observed": 1798219327.0539553
-    },
-    "7d9699b0eb6cf24bc4f550a8": {
-      "normalized": "potent us christmas storm knocks out power and disrupts travel",
-      "observed": 1798219327.0539553
-    },
-    "7797c4a3876d2e24a58f0494": {
-      "normalized": "king s christmas address warns against letting white heat of ai eclipse light of humanity",
-      "observed": 1798219327.0539553
-    },
-    "fa8b71764696b7f5c548787f": {
-      "normalized": "wham s last christmas becomes uk christmas no 1 for third time",
-      "observed": 1798219327.0539553
-    },
-    "44db41227a9bb5a4db502afa": {
-      "normalized": "hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-      "observed": 1798219327.0539553
-    },
     "f24e430f32e6bf071723151e": {
       "normalized": "christmas truce between russia and ukraine ends with no reports of major strikes",
       "observed": 1798236562.7446067
@@ -1158,6 +1122,46 @@
     "f696bd94e9d47af9122fb9c8": {
       "normalized": "us school group that educates children using ai prepares to open london branch",
       "observed": 1798807021.788856
+    },
+    "e346bb1cc6902b2671ce092e": {
+      "normalized": "kashmir villagers tell bbc they dug for avalanche survivors for days",
+      "observed": 1798835313.805496
+    },
+    "d1cd659feaf6c10e7b69013c": {
+      "normalized": "cuba says drones targeted in us strikes were for defensive use",
+      "observed": 1798835313.805496
+    },
+    "66f3a6cbd1fa0fbf978a2429": {
+      "normalized": "staff temporarily pulled out of uk embassy in iran says foreign office",
+      "observed": 1798835313.805496
+    },
+    "1d2a2c51c0c688fd6c593833": {
+      "normalized": "truck explosion in new york city injures eight people",
+      "observed": 1798835313.805496
+    },
+    "0420a4e428a1f031259aac75": {
+      "normalized": "celebratory gunfire during texas new year celebrations leaves one dead and eight hurt",
+      "observed": 1798835313.805496
+    },
+    "d803a1d95fa1e9d1c3a109e5": {
+      "normalized": "israeli attacks kill 18 palestinians in gaza medics and witnesses say",
+      "observed": 1798835313.805496
+    },
+    "543d00e71c82ef5f74aac132": {
+      "normalized": "virginia governor declares state of emergency to tackle cyber threats",
+      "observed": 1798835313.805496
+    },
+    "8c0da2af6314a62e83ecf8c5": {
+      "normalized": "deep snow hampers rescue efforts in avalanche hit kashmir region",
+      "observed": 1798835313.805496
+    },
+    "38e976d7efe203774ac5067d": {
+      "normalized": "california starts new year drenched by powerful winter storm",
+      "observed": 1798835313.805496
+    },
+    "e0a23d95eba33324b2142c9e": {
+      "normalized": "five people rushed to hospital after truck explodes on manhattan street",
+      "observed": 1798835313.805496
     }
   },
   "pending": []
