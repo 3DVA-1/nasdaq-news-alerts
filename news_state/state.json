@@ -27,14 +27,6 @@
     }
   },
   "seen": {
-    "e3b98109e902d60ad25a46eb": {
-      "normalized": "russia launches missile attack on kyiv after christmas ceasefire expires",
-      "observed": 1798252543.4802957
-    },
-    "b03a4d9b123c5c0fafdc47fa": {
-      "normalized": "iran designates australian navy as terrorist organisation in political retaliation",
-      "observed": 1798252543.4802957
-    },
     "4b90c67be57982bf951dd299": {
       "normalized": "are influencers changing the way we see car boot sales",
       "observed": 1798275682.8598847
@@ -1166,6 +1158,38 @@
     "b4ed2259468dbb1c61aec34d": {
       "normalized": "middle east crisis live trump says us conducted major strikes on iran",
       "observed": 1798853597.9619565
+    },
+    "b194cedabafe8a28e4065cf1": {
+      "normalized": "david miliband says 2027 shaping up to be year of living dangerously",
+      "observed": 1798878335.385122
+    },
+    "f563e7328ec7570cad0ee29c": {
+      "normalized": "watch moment strikes hit iran sending clouds of smoke into sky",
+      "observed": 1798878335.385122
+    },
+    "cb10a020c0755d9c3ec8b54d": {
+      "normalized": "what we know about us and israel s latest strikes on iran",
+      "observed": 1798878335.385122
+    },
+    "ef662fc8592656b9258d7f33": {
+      "normalized": "trump s fresh attempt to wipe out iran s leadership appears to be a second stab at the same goal",
+      "observed": 1798878335.385122
+    },
+    "fcdc6b8143d497718244e1e6": {
+      "normalized": "police must talk to people labelled extremist says west midlands chief constable",
+      "observed": 1798878335.385122
+    },
+    "1fd6f4273968cf86de91472f": {
+      "normalized": "burnham urged trump to consider alternatives to iran attacks in call",
+      "observed": 1798878335.385122
+    },
+    "8ae020e7ca36dd378484b3a9": {
+      "normalized": "rich countries holding up global treaty to tax oil and gas profits greenpeace says",
+      "observed": 1798878335.385122
+    },
+    "18e11bb3f0e8368436bd1cee": {
+      "normalized": "trump says 50 50 chance iran s supreme leader killed as us and israel launch wave of attacks live",
+      "observed": 1798878335.385122
     }
   },
   "pending": []
