@@ -27,26 +27,6 @@
     }
   },
   "seen": {
-    "f24e430f32e6bf071723151e": {
-      "normalized": "christmas truce between russia and ukraine ends with no reports of major strikes",
-      "observed": 1798236562.7446067
-    },
-    "8ef69dba461a39b9b70c2fa6": {
-      "normalized": "us storms leave thousands without power and travel disrupted on christmas day",
-      "observed": 1798236562.7446067
-    },
-    "6f79e3f9b1ad615decc91195": {
-      "normalized": "kept in the dark family of woman shot dead by oregon police demand answers",
-      "observed": 1798236562.7446067
-    },
-    "00fc5f7dfb23b91d85ce1149": {
-      "normalized": "new york governor extends moratorium on datacenters until end of 2027",
-      "observed": 1798236562.7446067
-    },
-    "b182ebb8136f60b7a1755e38": {
-      "normalized": "russia and ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "observed": 1798236562.7446067
-    },
     "e3b98109e902d60ad25a46eb": {
       "normalized": "russia launches missile attack on kyiv after christmas ceasefire expires",
       "observed": 1798252543.4802957
@@ -1162,6 +1142,30 @@
     "e0a23d95eba33324b2142c9e": {
       "normalized": "five people rushed to hospital after truck explodes on manhattan street",
       "observed": 1798835313.805496
+    },
+    "5147fb3ff35a137c0511f018": {
+      "normalized": "burnham urged alternative to iran strikes in trump call no 10 says",
+      "observed": 1798853597.9619565
+    },
+    "ed185dc2629c362a060eb8fa": {
+      "normalized": "trump reportedly meets with aides to discuss options for new strikes on iran",
+      "observed": 1798853597.9619565
+    },
+    "5712e1ed918679d2212f0569": {
+      "normalized": "jetblue plane slides partially off florida runway after nose gear failure",
+      "observed": 1798853597.9619565
+    },
+    "64bd9bf5b078d63fe87a6d1b": {
+      "normalized": "democrats denounce latest us attack on iran a pathetic exercise in political distraction",
+      "observed": 1798853597.9619565
+    },
+    "c77fea142307910056c4d43e": {
+      "normalized": "us and israel launch airstrikes against iran as trump reignites conflict",
+      "observed": 1798853597.9619565
+    },
+    "b4ed2259468dbb1c61aec34d": {
+      "normalized": "middle east crisis live trump says us conducted major strikes on iran",
+      "observed": 1798853597.9619565
     }
   },
   "pending": []
